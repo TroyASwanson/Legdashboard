@@ -464,5 +464,47 @@
   "effect": "Students at public community colleges, including the 14 colleges, if Illinois chose to participate.",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee.",
   "nextDate": ""
+ },
+ {
+  "number": "H.R. 9917",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "AI Kill Switch Act",
+  "status": "In committee",
+  "lastAction": "Introduced in House; referred to the Committee on Homeland Security",
+  "lastActionDate": "2026-07-23",
+  "committee": "House Homeland Security",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/9917",
+  "topics": [
+   "fed-5"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would amend the Homeland Security Act to require companies with at least $500 million in revenue that operate or offer covered AI systems to keep the technical ability to stop, suspend or shut those systems down. It gives the Homeland Security Secretary emergency authority after covered incidents, with audits, reporting and civil penalties. The text does not preempt state AI laws.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the House Homeland Security Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "H.R. 9925",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "FRONTIER Act (Frontier Risk Oversight, National Transparency, Independent Evaluation, and Reporting Act)",
+  "status": "In committee",
+  "lastAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Science, Space, and Technology",
+  "lastActionDate": "2026-07-23",
+  "committee": "House Energy and Commerce; House Science, Space, and Technology",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/9925",
+  "topics": [
+   "fed-5"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would set up federal oversight of the most advanced (frontier) AI models, with required risk disclosures, licensed independent auditors and incident reporting for large developers. It would let the Commerce Secretary temporarily suspend or limit a model that poses an imminent catastrophic risk. According to a published bill analysis, it would also bar states from adding new requirements on AI developers in those same areas.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the House Energy and Commerce Committee (also referred to Science, Space, and Technology). The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
  }
 ]

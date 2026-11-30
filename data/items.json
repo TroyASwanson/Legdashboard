@@ -1,5 +1,48 @@
 [
  {
+  "id": "bbb-20261126-lieu-ai-kill-switch-bill",
+  "headline": "Rep. Ted Lieu Carries an AI Kill Switch Bill Into House Democratic Leadership",
+  "outlet": "Broadband Breakfast",
+  "pubDate": "2026-11-26",
+  "url": "https://broadbandbreakfast.com/rep-ted-lieu-carries-an-ai-kill-switch-bill-into-house-democratic-leadership/",
+  "summary": "Reports that the author of H.R. 9917, the AI Kill Switch Act, wants Congress to pass it before the session ends. The bill would have the Department of Homeland Security require large frontier AI developers to keep the ability to stop or slow their systems. The article also describes a separate bipartisan House bill, the FRONTIER Act (H.R. 9925), that would limit states from placing certain new obligations on AI developers.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "H.R. 9917",
+   "H.R. 9925"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-30",
+  "tier": 3
+ },
+ {
+  "id": "ir-20261123-governors-press-congress-ai-framework",
+  "headline": "Federal AI Framework: Why Governors Are Pressing Congress Now",
+  "outlet": "Intelligence Report",
+  "pubDate": "2026-11-23",
+  "url": "https://intelligencereport.org/2026/11/23/federal-ai-framework-governors-congress/",
+  "summary": "Explains bipartisan principles the National Governors Association released Nov. 22 asking Congress to set national AI rules while keeping state authority. It contrasts them with a March 2026 White House framework that would preempt state AI laws seen as burdensome, and notes a House author's statement that the Great American AI Act could pass before year-end, though how that bill treats state laws is unclear.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-30",
+  "tier": 3
+ },
+ {
   "id": "stateweek-20261120-illinois-finances",
   "headline": "State Week: A dark cloud looming for Illinois' finances",
   "outlet": "State Week (NPR Illinois)",
@@ -16,48 +59,6 @@
   ],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-11-21",
-  "tier": 1
- },
- {
-  "id": "abc7-20261120-house-vote-striking-workers-unemployment",
-  "headline": "Illinois House to vote on bill allowing striking workers to receive unemployment benefits",
-  "outlet": "ABC7 Chicago",
-  "pubDate": "2026-11-20",
-  "url": "https://abc7chicago.com/post/illinois-house-vote-bill-allowing-striking-workers-receive-unemployment-benefits-dont-support/20060848/",
-  "summary": "The Illinois House is expected to vote on a bill that would let striking workers collect unemployment insurance once a strike lasts more than two weeks; the description matches HB2565. The report lays out the arguments of supporters and of manufacturing and retail groups over cost and strike length, and notes the bill would go to the Senate in January if it passes the House.",
-  "itemType": "news report",
-  "topics": [
-   "il-9"
-  ],
-  "bills": [
-   "HB2565"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-22",
-  "tier": 1
- },
- {
-  "id": "ihe-20261120-programmatic-accreditation-rule",
-  "headline": "New Rule Changes the Future of Programmatic Accreditation",
-  "outlet": "Inside Higher Ed",
-  "pubDate": "2026-11-20",
-  "url": "https://www.insidehighered.com/news/governance/accreditation/2026/11/20/how-will-trumps-new-rule-change-programmatic-accreditation",
-  "summary": "A new U.S. Department of Education rule requires programmatic accreditors to show they are independent of related professional trade groups in funding, staffing, office space and volunteer decision-making, starting in July. The article weighs whether the change addresses concerns about trade-group influence over program accreditation.",
-  "itemType": "news report",
-  "topics": [
-   "fed-7"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": true,
   "dateCaptured": "2026-11-21",
   "tier": 1
  },
@@ -81,6 +82,48 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-11-21",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261120-programmatic-accreditation-rule",
+  "headline": "New Rule Changes the Future of Programmatic Accreditation",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-11-20",
+  "url": "https://www.insidehighered.com/news/governance/accreditation/2026/11/20/how-will-trumps-new-rule-change-programmatic-accreditation",
+  "summary": "A new U.S. Department of Education rule requires programmatic accreditors to show they are independent of related professional trade groups in funding, staffing, office space and volunteer decision-making, starting in July. The article weighs whether the change addresses concerns about trade-group influence over program accreditation.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-11-21",
+  "tier": 1
+ },
+ {
+  "id": "abc7-20261120-house-vote-striking-workers-unemployment",
+  "headline": "Illinois House to vote on bill allowing striking workers to receive unemployment benefits",
+  "outlet": "ABC7 Chicago",
+  "pubDate": "2026-11-20",
+  "url": "https://abc7chicago.com/post/illinois-house-vote-bill-allowing-striking-workers-receive-unemployment-benefits-dont-support/20060848/",
+  "summary": "The Illinois House is expected to vote on a bill that would let striking workers collect unemployment insurance once a strike lasts more than two weeks; the description matches HB2565. The report lays out the arguments of supporters and of manufacturing and retail groups over cost and strike length, and notes the bill would go to the Senate in January if it passes the House.",
+  "itemType": "news report",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-22",
   "tier": 1
  },
  {
@@ -148,6 +191,48 @@
   "tier": 1
  },
  {
+  "id": "tci-20261118-durbin-borrower-bill-of-rights",
+  "headline": "Durbin's Student Loan Borrower Bill Of Rights: What It Would Change For Borrowers",
+  "outlet": "The College Investor",
+  "pubDate": "2026-11-18",
+  "url": "https://thecollegeinvestor.com/92694/durbin-student-loan-borrower-bill-of-rights/",
+  "summary": "The article explains the Student Loan Borrower Bill of Rights, which Sen. Durbin and 11 Democratic cosponsors reintroduced in the Senate in November 2026. It describes proposed servicing standards for federal and private loans, including rules on how payments are applied, removing a default from credit records once it is resolved, and discharging private loans when a borrower dies or becomes disabled.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-23",
+  "tier": 3
+ },
+ {
+  "id": "durbin-20261118-student-loan-borrower-bill-of-rights",
+  "headline": "Durbin Reintroduces Legislation To Protect Student Loan Borrowers",
+  "outlet": "Office of Sen. Dick Durbin",
+  "pubDate": "2026-11-18",
+  "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-reintroduces-legislation-to-protect-student-loan-borrowers",
+  "summary": "The release announces the reintroduction in the Senate of the Student Loan Borrower Bill of Rights. The bill would set uniform servicing and disclosure rules for federal and private student loans, standardize how payments are applied across loans, and let borrowers take servicers to court rather than arbitration.",
+  "itemType": "press release",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [
+   "S. 5767"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-21",
+  "tier": 1
+ },
+ {
   "id": "crs-20261118-taxing-ai-alternative-approaches",
   "headline": "Taxing AI: Alternative Approaches",
   "outlet": "Congressional Research Service",
@@ -192,48 +277,6 @@
   "tier": 3
  },
  {
-  "id": "durbin-20261118-student-loan-borrower-bill-of-rights",
-  "headline": "Durbin Reintroduces Legislation To Protect Student Loan Borrowers",
-  "outlet": "Office of Sen. Dick Durbin",
-  "pubDate": "2026-11-18",
-  "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-reintroduces-legislation-to-protect-student-loan-borrowers",
-  "summary": "The release announces the reintroduction in the Senate of the Student Loan Borrower Bill of Rights. The bill would set uniform servicing and disclosure rules for federal and private student loans, standardize how payments are applied across loans, and let borrowers take servicers to court rather than arbitration.",
-  "itemType": "press release",
-  "topics": [
-   "fed-1"
-  ],
-  "bills": [
-   "S. 5767"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-21",
-  "tier": 1
- },
- {
-  "id": "tci-20261118-durbin-borrower-bill-of-rights",
-  "headline": "Durbin's Student Loan Borrower Bill Of Rights: What It Would Change For Borrowers",
-  "outlet": "The College Investor",
-  "pubDate": "2026-11-18",
-  "url": "https://thecollegeinvestor.com/92694/durbin-student-loan-borrower-bill-of-rights/",
-  "summary": "The article explains the Student Loan Borrower Bill of Rights, which Sen. Durbin and 11 Democratic cosponsors reintroduced in the Senate in November 2026. It describes proposed servicing standards for federal and private loans, including rules on how payments are applied, removing a default from credit records once it is resolved, and discharging private loans when a borrower dies or becomes disabled.",
-  "itemType": "news report",
-  "topics": [
-   "fed-1"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-23",
-  "tier": 3
- },
- {
   "id": "capfax-20261118-its-just-a-bill-hb2565",
   "headline": "It's just a bill",
   "outlet": "Capitol Fax",
@@ -254,6 +297,24 @@
   "paywall": false,
   "dateCaptured": "2026-11-22",
   "tier": 1
+ },
+ {
+  "id": "hwh-20261117-psc-students-pioneer-book-bundle",
+  "headline": "Prairie State students call for changes to Pioneer Book Bundle",
+  "outlet": "Harvey World Herald",
+  "pubDate": "2026-11-17",
+  "url": "https://harveyworld.org/articles/education-youth/prairie-state-students-call-for-changes-to-pioneer-book-bundle/",
+  "summary": "At Prairie State College's Oct. 27 board meeting, the student trustee presented survey results on the college's automatic course-materials bundle, with students reporting trouble opting out and paying for materials some courses don't use. Administrators said ending the bundle would raise costs but they are open to changes. The board also approved a tentative 2026 property tax levy, with final levy action expected in December.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Prairie State College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-22",
+  "tier": 2
  },
  {
   "id": "edweek-20261117-senate-gop-steady-education-funding",
@@ -277,35 +338,15 @@
   "tier": 3
  },
  {
-  "id": "hwh-20261117-psc-students-pioneer-book-bundle",
-  "headline": "Prairie State students call for changes to Pioneer Book Bundle",
-  "outlet": "Harvey World Herald",
+  "id": "crowell-20261117-ai-legislation-new-congress",
+  "headline": "Priorities and Prospects for AI Legislation in the New Congress",
+  "outlet": "Crowell & Moring LLP",
   "pubDate": "2026-11-17",
-  "url": "https://harveyworld.org/articles/education-youth/prairie-state-students-call-for-changes-to-pioneer-book-bundle/",
-  "summary": "At Prairie State College's Oct. 27 board meeting, the student trustee presented survey results on the college's automatic course-materials bundle, with students reporting trouble opting out and paying for materials some courses don't use. Administrators said ending the bundle would raise costs but they are open to changes. The board also approved a tentative 2026 property tax levy, with final levy action expected in December.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Prairie State College"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-22",
-  "tier": 2
- },
- {
-  "id": "bhfs-20261117-post-midterm-education",
-  "headline": "Post-Midterm Elections: State of Play in Education",
-  "outlet": "Brownstein Hyatt Farber Schreck",
-  "pubDate": "2026-11-17",
-  "url": "https://www.bhfs.com/insight/post-midterm-elections-state-of-play-in-education/",
-  "summary": "This policy-firm alert expects little work in the lame-duck session and more short-term funding extensions after the Dec. 11 deadline. It says the larger appropriations decisions will likely wait for the Democratic-led Congress next year. It identifies Pell Grants, where a projected $17 billion FY2027 shortfall competes with calls for a larger maximum award, and the 2025 federal loan limits as likely higher-education fights, with veto power and the Senate's 60-vote threshold limiting what can pass.",
+  "url": "https://www.crowell.com/en/insights/client-alerts/priorities-and-prospects-for-ai-legislation-in-the-new-congress",
+  "summary": "This law-firm client alert looks at the federal AI bills likely to come up when Democrats take control of the 120th Congress. It lists data centers, frontier-model safety, cybersecurity, worker protections, civil rights and national security, and says divided government leaves the scope and timing of any law uncertain. It also notes that a data center bill advanced in the Senate on Nov. 9 and that AI chip export provisions could be attached to the defense authorization bill during the lame-duck session.",
   "itemType": "new webpage",
   "topics": [
-   "fed-7",
-   "fed-2",
-   "fed-1"
+   "fed-5"
   ],
   "bills": [],
   "colleges": [
@@ -340,15 +381,17 @@
   "tier": 1
  },
  {
-  "id": "crowell-20261117-ai-legislation-new-congress",
-  "headline": "Priorities and Prospects for AI Legislation in the New Congress",
-  "outlet": "Crowell & Moring LLP",
+  "id": "bhfs-20261117-post-midterm-education",
+  "headline": "Post-Midterm Elections: State of Play in Education",
+  "outlet": "Brownstein Hyatt Farber Schreck",
   "pubDate": "2026-11-17",
-  "url": "https://www.crowell.com/en/insights/client-alerts/priorities-and-prospects-for-ai-legislation-in-the-new-congress",
-  "summary": "This law-firm client alert looks at the federal AI bills likely to come up when Democrats take control of the 120th Congress. It lists data centers, frontier-model safety, cybersecurity, worker protections, civil rights and national security, and says divided government leaves the scope and timing of any law uncertain. It also notes that a data center bill advanced in the Senate on Nov. 9 and that AI chip export provisions could be attached to the defense authorization bill during the lame-duck session.",
+  "url": "https://www.bhfs.com/insight/post-midterm-elections-state-of-play-in-education/",
+  "summary": "This policy-firm alert expects little work in the lame-duck session and more short-term funding extensions after the Dec. 11 deadline. It says the larger appropriations decisions will likely wait for the Democratic-led Congress next year. It identifies Pell Grants, where a projected $17 billion FY2027 shortfall competes with calls for a larger maximum award, and the 2025 federal loan limits as likely higher-education fights, with veto power and the Senate's 60-vote threshold limiting what can pass.",
   "itemType": "new webpage",
   "topics": [
-   "fed-5"
+   "fed-7",
+   "fed-2",
+   "fed-1"
   ],
   "bills": [],
   "colleges": [
