@@ -18,7 +18,7 @@
   "changes": "",
   "effect": "City Colleges (District 508) only. City Colleges is the only community college district in Illinois without an elected board.",
   "nextStep": "Senate Assignments must send it to a committee for a hearing.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "SB2202",
@@ -39,7 +39,7 @@
   "changes": "The Senate Executive Committee passed it as amended in March 2026. Later Senate floor amendments (through No. 6) recast it as a change to the Public Higher Education Act, with policies due by July 1, 2027.",
   "effect": "All 14 colleges. Community colleges would file their policies with the Illinois Community College Board.",
   "nextStep": "Must be released from Senate Assignments for a Senate floor vote.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB4980",
@@ -60,7 +60,7 @@
   "changes": "Amended in the House Labor & Commerce Committee, which passed it 18–9 in March 2026.",
   "effect": "Applies to public employers; whether college districts are covered depends on the final text.",
   "nextStep": "Must be released from House Rules for House floor votes (second and third reading).",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB3567",
@@ -81,7 +81,7 @@
   "changes": "",
   "effect": "Applies to State agencies; whether community college districts count depends on the definitions.",
   "nextStep": "Must be released from House Rules and heard in a committee.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB1598",
@@ -102,7 +102,7 @@
   "changes": "",
   "effect": "Colleges that run surgical technology programs.",
   "nextStep": "Must be assigned to a Senate committee and pass it, then a Senate floor vote.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB3411",
@@ -123,7 +123,7 @@
   "changes": "",
   "effect": "Academic libraries, including those at the 14 colleges.",
   "nextStep": "Must be released from House Rules and heard in an appropriations committee.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "SB4067",
@@ -144,7 +144,7 @@
   "changes": "",
   "effect": "Academic libraries, including those at the 14 colleges.",
   "nextStep": "Senate Assignments must send it to a committee for a hearing.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB5236",
@@ -165,7 +165,7 @@
   "changes": "House Amendment No. 1 (April 2026) replaced the bill's text before the House passed it 99–0–1.",
   "effect": "Covers academic libraries, including community college libraries.",
   "nextStep": "Must be assigned to a Senate committee and pass it, then a Senate floor vote.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB5279",
@@ -186,7 +186,7 @@
   "changes": "",
   "effect": "",
   "nextStep": "Must be released from House Rules and heard in a committee.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "HB2565",
@@ -195,7 +195,7 @@
   "title": "Unemployment Insurance: labor dispute",
   "status": "On House calendar, 2nd Reading - Short Debate",
   "lastAction": "Added Co-Sponsor (Nov. 17: Rules approved the bill for consideration and returned it to the 2nd Reading calendar)",
-  "lastActionDate": "2026-11-20",
+  "lastActionDate": "2026-12-01",
   "committee": "",
   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
   "topics": [
@@ -207,7 +207,7 @@
   "changes": "On Nov. 17 the House Rules Committee recommended House Floor Amendment No. 2, which would replace the bill's text.",
   "effect": "All 14 colleges; all bargaining units.",
   "nextStep": "House floor: second reading, where Floor Amendment No. 2 can be adopted, then a third-reading vote.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "H.R. 7148",
@@ -400,7 +400,7 @@
   "changes": "",
   "effect": "Any Illinois community college district could apply, including City Colleges (District 508) and the 7 suburban districts; the bill groups districts into regions.",
   "nextStep": "Back in the House Rules Committee: Rules must approve it for floor consideration, then House second and third readings.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "SB4034",
@@ -421,7 +421,7 @@
   "changes": "",
   "effect": "Any Illinois community college district could apply, including City Colleges (District 508) and the 7 suburban districts.",
   "nextStep": "Senate Assignments must send it to a committee for a hearing.",
-  "nextDate": "2026-12-01"
+  "nextDate": "2026-12-02"
  },
  {
   "number": "S. 5665",
@@ -505,6 +505,48 @@
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the House Energy and Commerce Committee (also referred to Science, Space, and Technology). The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "H.R. 11070",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Student Loan Disclosure Transparency Act of 2026",
+  "status": "In House Education and Workforce Committee",
+  "lastAction": "Referred to the House Committee on Education and Workforce",
+  "lastActionDate": "2026-11-18",
+  "committee": "House Education and Workforce",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11070",
+  "topics": [
+   "fed-1"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Concerns the information given to borrowers about federal student loans, according to its title. The bill text was not available to this scan, so a fuller summary will be added once it can be read.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "S. 5744",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Less Bureaucracy, Better Student Aid Act",
+  "status": "In Senate HELP Committee",
+  "lastAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions",
+  "lastActionDate": "2026-11-18",
+  "committee": "Senate HELP",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5744",
+  "topics": [
+   "fed-1"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Concerns how federal student aid is administered, according to its title. The bill text was not available to this scan, so a fuller summary will be added once it can be read.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the Senate Health, Education, Labor, and Pensions Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  }
 ]

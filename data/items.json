@@ -1,5 +1,43 @@
 [
  {
+  "id": "ilga-20261201-hb2565-added-co-sponsor",
+  "headline": "HB2565: Added Co-Sponsor",
+  "outlet": "Illinois General Assembly",
+  "pubDate": "2026-12-01",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "summary": "HB2565's official bill history records a new House co-sponsor on Dec. 1, 2026, the first day of the final scheduled week of the fall veto session. The bill, which would limit how long workers idled by a labor dispute are barred from unemployment benefits, remains on the House 2nd Reading calendar with Floor Amendment No. 2 recommended for adoption.",
+  "itemType": "official statement",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-02",
+  "tier": 1
+ },
+ {
+  "id": "capfax-20261201-final-week-veto-session-briefing",
+  "headline": "Isabel’s morning briefing: Lawmakers return for final week of veto session; McClain set to plead guilty in ComEd Four case; Chicago Federation of Labor expected to endorse Giannoulias for mayor",
+  "outlet": "Capitol Fax",
+  "pubDate": "2026-12-01",
+  "url": "https://capitolfax.com/2026/12/01/isabel%E2%80%99s-morning-briefing-lawmakers-return-for-final-week-of-veto-session-mcclain-set-to-plead-guilty-in-comed-four-case-chicago-federation-of-labor-expected-to-endorse-giannoulias-for-mayor",
+  "summary": "Capitol Fax's Dec. 1 news roundup previews the last scheduled week of the fall veto session. Besides the Bears stadium proposal, it lists pending measures that include data center regulation, a campus sexual harassment bill, and a union-backed proposal to let striking workers apply for unemployment benefits.",
+  "itemType": "news report",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-02",
+  "tier": 1
+ },
+ {
   "id": "bbb-20261126-lieu-ai-kill-switch-bill",
   "headline": "Rep. Ted Lieu Carries an AI Kill Switch Bill Into House Democratic Leadership",
   "outlet": "Broadband Breakfast",
