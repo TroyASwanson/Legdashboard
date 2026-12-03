@@ -36,6 +36,24 @@
   "tier": 1
  },
  {
+  "id": "suntimes-20261202-stephens-pleads-guilty-triton",
+  "headline": "Mark Stephens, the longtime chairman of Triton College, pleads guilty to drug charge, gets 2 years probation",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/02/mark-stephens-rosemont-triton-college-cocaine-drug-charge-harvard-arrest",
+  "summary": "Reports that Triton College trustee and former board chair Mark Stephens pleaded guilty in McHenry County to felony drug possession stemming from a July traffic stop in Harvard, receiving two years of probation, community service and drug testing. He resigned as chair in September but remains a trustee and did not file to run in the April 2027 election.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-03",
+  "tier": 1
+ },
+ {
   "id": "ilga-20261201-hb2565-added-co-sponsor",
   "headline": "HB2565: Added Co-Sponsor",
   "outlet": "Illinois General Assembly",
