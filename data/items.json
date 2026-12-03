@@ -38,6 +38,28 @@
   "tier": 1
  },
  {
+  "id": "kt-20261129-tribune-editorial-striking-workers-unemployment",
+  "headline": "Paying striking workers unemployment? You don't get more anti-business than that, Illinois Dems",
+  "outlet": "Chicago Tribune (editorial, via The Korea Times)",
+  "pubDate": "2026-11-29",
+  "url": "https://www.koreatimes.co.kr/opinion/20261129/paying-striking-workers-unemployment-you-dont-get-more-anti-business-than-that-illinois-dems",
+  "summary": "A Chicago Tribune editorial, republished through Tribune Content Agency, argues against the Illinois House bill that would let striking workers collect unemployment benefits after two weeks. It contends the change would lengthen strikes and raise employer costs, and that it bypasses the agreed-bill process Illinois has used for unemployment insurance changes.",
+  "itemType": "opinion or editorial",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-03",
+  "tier": 3
+ },
+ {
   "id": "bbb-20261126-lieu-ai-kill-switch-bill",
   "headline": "Rep. Ted Lieu Carries an AI Kill Switch Bill Into House Democratic Leadership",
   "outlet": "Broadband Breakfast",
@@ -58,6 +80,28 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-11-30",
+  "tier": 3
+ },
+ {
+  "id": "bgov-20261124-self-improving-ai-house-bill",
+  "headline": "Self-Improving AI Targeted for Scrutiny in Bipartisan House Bill",
+  "outlet": "Bloomberg Government",
+  "pubDate": "2026-11-24",
+  "url": "https://news.bgov.com/bloomberg-government-news/self-improving-ai-targeted-for-scrutiny-in-bipartisan-house-bill",
+  "summary": "Reports on a bipartisan House bill introduced Nov. 24, the RSI Safety Act (H.R. 11157), that would require the largest AI developers to tell the federal government if their systems appear to be improving themselves. It would also require those developers to report how much of their internal research and development is performed by AI.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "H.R. 11157"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-03",
   "tier": 3
  },
  {
@@ -227,6 +271,26 @@
   "paywall": false,
   "dateCaptured": "2026-11-21",
   "tier": 1
+ },
+ {
+  "id": "bgov-20261119-ai-safety-framework-bill-teased",
+  "headline": "AI Safety Framework Bill Teased by Bipartisan House Lawmakers",
+  "outlet": "Bloomberg Government",
+  "pubDate": "2026-11-19",
+  "url": "https://news.bgov.com/bloomberg-government-news/ai-safety-framework-bill-teased-by-bipartisan-house-lawmakers",
+  "summary": "Three House members from both parties previewed a broad AI proposal, the SAFE AI Act, that would set federal safety baselines for AI companies, require them to report failures, and clarify liability for foreseeable harms. The article describes the measure as not yet formally introduced.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-03",
+  "tier": 3
  },
  {
   "id": "tci-20261118-durbin-borrower-bill-of-rights",
