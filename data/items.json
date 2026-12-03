@@ -1,5 +1,41 @@
 [
  {
+  "id": "trib-20261202-union-calls-stephens-resign-triton",
+  "headline": "Teachers union calls for Mark Stephens to resign from Triton College board",
+  "outlet": "Chicago Tribune (via Yahoo News)",
+  "pubDate": "2026-12-02",
+  "url": "https://www.yahoo.com/news/politics/articles/teachers-union-calls-mark-stephens-202400744.html",
+  "summary": "Reports that the Cook County College Teachers Union called on Triton College trustee Mark Stephens to resign after he pleaded guilty in October to felony drug possession and received two years of probation. Stephens left the board chairmanship in September but remains a trustee; he and the college did not immediately comment.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-03",
+  "tier": 3
+ },
+ {
+  "id": "suntimes-20261202-triton-trustee-calls-stephens-resign",
+  "headline": "Triton College board member calls on Mark Stephens to resign: 'You've been an embarrassment enough'",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/02/triton-college-mark-stephens-tracy-jennings-drug-case-mchenry-county-rosemont",
+  "summary": "Reports that Triton College trustee Mark Stephens pleaded guilty in McHenry County to felony drug possession from a July 31 arrest and received two years of probation. He stepped down as board chair in September but remains a trustee and did not file for re-election; two fellow trustees and the Cook County College Teachers Union, which represents Triton faculty and staff, have said he should resign.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-03",
+  "tier": 1
+ },
+ {
   "id": "ilga-20261201-hb2565-added-co-sponsor",
   "headline": "HB2565: Added Co-Sponsor",
   "outlet": "Illinois General Assembly",
