@@ -197,6 +197,24 @@
   "tier": 3
  },
  {
+  "id": "ccc-20261123-plan-commission-washington-park-campus",
+  "headline": "Plan Commission approves Washington Park campus",
+  "outlet": "City Colleges of Chicago",
+  "pubDate": "2026-11-23",
+  "url": "https://colleges.ccc.edu/2026/11/23/plan-commission-approves-washington-park-campus/",
+  "summary": "City Colleges reports that the Chicago Plan Commission approved a multi-building development at 370 E. Garfield Blvd. in Washington Park, planned with the University of Chicago and UChicago Medicine. The plan includes a four-story, roughly 50,000-square-foot Malcolm X College South Campus building alongside a clinical laboratory and a parking structure. The post does not give a cost or construction timeline.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Malcolm X College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-04",
+  "tier": 1
+ },
+ {
   "id": "stateweek-20261120-illinois-finances",
   "headline": "State Week: A dark cloud looming for Illinois' finances",
   "outlet": "State Week (NPR Illinois)",
