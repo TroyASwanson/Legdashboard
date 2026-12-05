@@ -72,6 +72,29 @@
   "tier": 1
  },
  {
+  "id": "capfax-20261202-its-just-a-bill-hb2565-sb4248",
+  "headline": "It's just a bill",
+  "outlet": "Capitol Fax",
+  "pubDate": "2026-12-02",
+  "url": "https://capitolfax.com/2026/12/02/it%E2%80%99s-just-a-bill-371/",
+  "summary": "Capitol Fax's daily bills roundup describes a newly filed Senate bill (SB4248) for a $660 million education funding package that would include $120 million for higher education, with $20 million of it for community colleges. The same roundup carries an op-ed by IEDC chairman John Atkinson arguing against advancing HB2565, the striking-workers unemployment bill, outside the agreed-bill process.",
+  "itemType": "news report",
+  "topics": [
+   "il-1",
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-05",
+  "tier": 1
+ },
+ {
   "id": "ilga-20261201-hb2565-added-co-sponsor",
   "headline": "HB2565: Added Co-Sponsor",
   "outlet": "Illinois General Assembly",
@@ -213,6 +236,28 @@
   "paywall": false,
   "dateCaptured": "2026-12-04",
   "tier": 1
+ },
+ {
+  "id": "ace-20261123-urge-congress-complete-fy2027-spending-bills",
+  "headline": "ACE, Higher Education Groups Urge Congress to Complete FY 2027 Spending Bills, Protect Student Aid and Research",
+  "outlet": "American Council on Education",
+  "pubDate": "2026-11-23",
+  "url": "https://www.acenet.edu/News-Room/Pages/ACE-Higher-Education-Groups-Urge-Congress-to-Complete-FY-2027-Spending-Bills.aspx",
+  "summary": "A coalition of 44 higher education associations led by ACE asks Congress to finish all 12 fiscal 2027 spending bills and address a projected $17 billion Pell Grant shortfall. The release compares the Senate Labor-HHS-Education bill (about $37.5 billion for Pell, $1.197 billion for TRIO, level Work-Study and SEOG) with the House committee bill (a 10 percent Education Department cut and a $50 Pell maximum increase), and notes a Dec. 11 funding deadline with another continuing resolution likely.",
+  "itemType": "press release",
+  "topics": [
+   "fed-1",
+   "fed-2",
+   "fed-3"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-05",
+  "tier": 3
  },
  {
   "id": "stateweek-20261120-illinois-finances",
