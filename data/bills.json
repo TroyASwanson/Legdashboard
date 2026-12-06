@@ -470,10 +470,10 @@
   "level": "Federal",
   "session": "119th Congress",
   "title": "AI Kill Switch Act",
-  "status": "In committee",
-  "lastAction": "Introduced in House; referred to the Committee on Homeland Security",
-  "lastActionDate": "2026-07-23",
-  "committee": "House Homeland Security",
+  "status": "In House Homeland Security subcommittee",
+  "lastAction": "Referred to the Subcommittee on Cybersecurity and Infrastructure Protection",
+  "lastActionDate": "2026-07-24",
+  "committee": "House Homeland Security (Subcommittee on Cybersecurity and Infrastructure Protection)",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9917",
   "topics": [
    "fed-5"
@@ -483,7 +483,7 @@
   "summary": "Would amend the Homeland Security Act to require companies with at least $500 million in revenue that operate or offer covered AI systems to keep the technical ability to stop, suspend or shut those systems down. It gives the Homeland Security Secretary emergency authority after covered incidents, with audits, reporting and civil penalties. The text does not preempt state AI laws.",
   "changes": "",
   "effect": "",
-  "nextStep": "A hearing or markup in the House Homeland Security Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextStep": "A hearing or markup in the Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection or the full committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  },
  {
@@ -568,6 +568,27 @@
   "changes": "",
   "effect": "",
   "nextStep": "Referral to a House committee and a hearing or markup there. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "SB4248",
+  "level": "Illinois",
+  "session": "104th General Assembly",
+  "title": "Supplemental appropriations: education",
+  "status": "In Senate Assignments",
+  "lastAction": "Added as Co-Sponsor",
+  "lastActionDate": "2026-12-03",
+  "committee": "Senate Assignments",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4248&GAID=18&DocTypeID=SB&GA=104&SessionID=114",
+  "topics": [
+   "il-1"
+  ],
+  "isNew": true,
+  "step": 1,
+  "summary": "A supplemental appropriation bill for education filed Dec. 2, 2026, during the veto session. News coverage describes a package of about $660 million, including roughly $120 million for higher education, of which about $20 million would go to community colleges; the bill text was not read by this scan.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "Must be assigned to a Senate committee and pass it, then a Senate floor vote; changing the enacted budget needs a three-fifths majority. The 104th General Assembly ends Jan. 13, 2027.",
   "nextDate": ""
  }
 ]

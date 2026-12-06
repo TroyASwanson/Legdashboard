@@ -18,6 +18,26 @@
   "tier": 3
  },
  {
+  "id": "bgov-20261203-ai-safety-monitors-labs-bill",
+  "headline": "Schiff Unveils Legislation to Require AI Safety Monitors at Labs",
+  "outlet": "Bloomberg Government",
+  "pubDate": "2026-12-03",
+  "url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs",
+  "summary": "Bloomberg Government reports on a Senate bill, the MONITOR Act, that would require AI developers to use independent safety monitors and to file plans with the government for preventing harm from their models. The bill would also create an AI Assurance Office in the Commerce Department to register monitors and enforce the law; no bill number was given.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-06",
+  "tier": 3
+ },
+ {
   "id": "trib-20261202-union-calls-stephens-resign-triton",
   "headline": "Teachers union calls for Mark Stephens to resign from Triton College board",
   "outlet": "Chicago Tribune (via Yahoo News)",
@@ -70,6 +90,24 @@
   "paywall": false,
   "dateCaptured": "2026-12-03",
   "tier": 1
+ },
+ {
+  "id": "ccctu-20261202-calls-triton-trustee-stephens-resign",
+  "headline": "CCCTU Calls on Triton Trustee Mark Stephens to Resign",
+  "outlet": "Cook County College Teachers Union, Local 1600",
+  "pubDate": "2026-12-02",
+  "url": "https://www.ccctu.org/post/ccctu-calls-on-triton-trustee-mark-stephens-to-resign",
+  "summary": "The union, which represents Triton College's full-time faculty, mid-managers and classified staff, issued a statement asking board member Mark Stephens to step down from the Triton Board of Trustees. The statement points to his guilty plea and sentencing and cites a Chicago Sun-Times report from the same day.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-06",
+  "tier": 2
  },
  {
   "id": "capfax-20261202-its-just-a-bill-hb2565-sb4248",
@@ -131,6 +169,26 @@
   "paywall": false,
   "dateCaptured": "2026-12-02",
   "tier": 1
+ },
+ {
+  "id": "bgov-20261130-democrats-shield-state-ai-rules",
+  "headline": "Democrats Push to Shield State AI Rules, Turning Tables on GOP",
+  "outlet": "Bloomberg Government",
+  "pubDate": "2026-11-30",
+  "url": "https://news.bgov.com/bloomberg-government-news/democrats-push-to-shield-state-ai-rules-turning-tables-on-gop",
+  "summary": "Bloomberg Government reports that Democratic negotiators in Congress say they would reject federal preemption of state artificial intelligence laws, or accept only a national framework that expressly lets states adopt stronger protections. The report places the stance in the context of the midterm elections and business groups' concerns about a patchwork of state AI rules.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-06",
+  "tier": 3
  },
  {
   "id": "kt-20261129-tribune-editorial-striking-workers-unemployment",
