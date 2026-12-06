@@ -241,7 +241,7 @@ footer .foot-links a:hover{color:var(--ink)}
 <script>
 (function(){
 "use strict";
-var COLLEGES=["City Colleges of Chicago","Richard J. Daley College","Harold Washington College","Kennedy-King College","Malcolm X College","Olive-Harvey College","Harry S Truman College","Wilbur Wright College","Harper College","Moraine Valley Community College","Morton College","Oakton College","Prairie State College","South Suburban College","Triton College"];
+var COLLEGES=["City Colleges of Chicago","Harold Washington College","Harper College","Harry S Truman College","Kennedy-King College","Malcolm X College","Moraine Valley Community College","Morton College","Oakton College","Olive-Harvey College","Prairie State College","Richard J. Daley College","South Suburban College","Triton College","Wilbur Wright College"];
 var TYPES=[["news report","News report","news"],["opinion or editorial","Opinion","opinion"],["press release","Press release","press"],["official statement","Official statement","official"],["government report","Government report","report"],["podcast episode","Podcast","podcast"],["new webpage","New webpage","web"],["webpage update","Webpage update","web"]];
 var TYPEMAP={};TYPES.forEach(function(t){TYPEMAP[t[0]]={label:t[1],cls:t[2]};});
 var D={topics:[],bills:[],items:[],meta:{},colleges:[],sessions:[]};
@@ -543,13 +543,11 @@ function collegeCard(c){
 }
 function viewColleges(){
   var week=D.items.filter(function(it){return isNewWeek(it)&&(it.colleges||[]).some(function(n){return !!collegeByName(n);});}).length;
-  var groups=[["system","City Colleges of Chicago system"],["city","The seven City Colleges (District 508)"],["suburban","The seven suburban colleges"]];
+  /* City Colleges of Chicago as a whole comes first, then every college on its own, A to Z */
+  var byName=function(a,b){return a.name.localeCompare(b.name);};
+  var list=D.colleges.filter(function(c){return c.group==="system";}).sort(byName).concat(D.colleges.filter(function(c){return c.group!=="system";}).sort(byName));
   var h='<h1 class="sr-only">Colleges</h1><div class="toolbar"><div class="weekly"><span class="dot" aria-hidden="true"></span><span><b>'+week+' new this week</b> <span class="meta">board actions, budgets, contracts, leadership, programs, enrollment and safety · no sports or obituaries</span></span></div></div>';
-  groups.forEach(function(g){
-    var list=D.colleges.filter(function(c){return c.group===g[0];});
-    if(!list.length)return;
-    h+='<h2 class="group-h">'+esc(g[1])+'</h2><div class="grid">'+list.map(collegeCard).join("")+'</div>';
-  });
+  if(list.length)h+='<div class="grid">'+list.map(collegeCard).join("")+'</div>';
   if(!D.colleges.length)h+='<div class="empty">The college list could not be loaded.</div>';
   return h;
 }
