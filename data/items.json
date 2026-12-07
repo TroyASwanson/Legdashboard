@@ -38,6 +38,26 @@
   "tier": 3
  },
  {
+  "id": "suntimes-20261202-bill-upend-business-labor-cooperation",
+  "headline": "Don't let proposed bill upend historic cooperation between business and labor",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/other-views/2026/12/02/business-labor-unemployment-benefits-bill-illinois-john-atkinson",
+  "summary": "An opinion piece by the chairman of the Illinois Economic Development Corporation argues that lawmakers should not advance HB2565, which would let striking workers collect unemployment benefits, outside Illinois' agreed-bill process for unemployment insurance. The author says that process has produced lasting business-labor compromises and urges both sides to return to negotiations.",
+  "itemType": "opinion or editorial",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-07",
+  "tier": 1
+ },
+ {
   "id": "trib-20261202-union-calls-stephens-resign-triton",
   "headline": "Teachers union calls for Mark Stephens to resign from Triton College board",
   "outlet": "Chicago Tribune (via Yahoo News)",
@@ -255,6 +275,26 @@
   "mentionsLocal1600": false,
   "paywall": true,
   "dateCaptured": "2026-12-03",
+  "tier": 3
+ },
+ {
+  "id": "legis1-20261123-ai-tax-proposals-design-hurdles",
+  "headline": "AI Tax Proposals Face Design Hurdles Under Current Federal Rules",
+  "outlet": "Legis1",
+  "pubDate": "2026-11-23",
+  "url": "https://legis1.com/news/ai-tax-taxing-faces-design-hurdles-under-federal",
+  "summary": "Reports on a Congressional Research Service analysis finding that existing federal income and excise taxes make artificial intelligence hard to tax, with the report recommending none of the options it reviews. The story lists pending proposals, including H.R. 10044, which would tax AI token use to fund a worker protection program, and notes that all of them remain in committee.",
+  "itemType": "news report",
+  "topics": [
+   "fed-6"
+  ],
+  "bills": [
+   "H.R. 10044"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-07",
   "tier": 3
  },
  {

@@ -590,5 +590,27 @@
   "effect": "",
   "nextStep": "Must be assigned to a Senate committee and pass it, then a Senate floor vote; changing the enacted budget needs a three-fifths majority. The 104th General Assembly ends Jan. 13, 2027.",
   "nextDate": ""
+ },
+ {
+  "number": "S. 5849",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Satisfactory academic progress (Higher Education Act)",
+  "status": "In Senate HELP Committee",
+  "lastAction": "Read twice and referred to the Committee on Health, Education, Labor, and Pensions",
+  "lastActionDate": "2026-12-03",
+  "committee": "Senate HELP",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5849",
+  "topics": [
+   "fed-1",
+   "fed-7"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would amend the Higher Education Act of 1965 to help college students meet satisfactory academic progress requirements, the academic standards students must keep to stay eligible for federal student aid. The bill text was not available to this scan, so a fuller summary will be added once it can be read.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the Senate Health, Education, Labor, and Pensions Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
  }
 ]
