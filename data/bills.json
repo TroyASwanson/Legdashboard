@@ -554,20 +554,20 @@
   "level": "Federal",
   "session": "119th Congress",
   "title": "RSI Safety Act of 2026",
-  "status": "Introduced in House",
-  "lastAction": "Introduced in House",
+  "status": "In House Science, Space, and Technology Committee",
+  "lastAction": "Referred to the House Committee on Science, Space, and Technology",
   "lastActionDate": "2026-11-24",
-  "committee": "",
+  "committee": "House Science, Space, and Technology",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11157",
   "topics": [
    "fed-5"
   ],
   "isNew": true,
-  "step": 1,
+  "step": 2,
   "summary": "Would require the largest AI developers (above a computing-power threshold and at least $100 million in training spending in the prior year) to report quarterly on how much of their own AI research and development is done by AI systems, and how much human oversight is applied. Reports would go to a new Office of Frontier Artificial Intelligence Research in the Commerce Department, with civil penalties for false or incomplete reports and whistleblower protections.",
   "changes": "",
   "effect": "",
-  "nextStep": "Referral to a House committee and a hearing or markup there. The 119th Congress ends Jan. 3, 2027.",
+  "nextStep": "A hearing or markup in the House Science, Space, and Technology Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  },
  {
@@ -611,6 +611,27 @@
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the Senate Health, Education, Labor, and Pensions Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "S. 5856",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "MONITOR Act",
+  "status": "In Senate Commerce Committee",
+  "lastAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation",
+  "lastActionDate": "2026-12-03",
+  "committee": "Senate Commerce, Science, and Transportation",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5856",
+  "topics": [
+   "fed-5"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would create an AI Assurance Office in the Commerce Department, with NIST's AI standards center writing evaluation standards. Developers of the most advanced (frontier) AI models would have to host government-assigned independent monitors, file and follow safety plans, report regularly on how much of their own research is automated, and obtain federal decisions before deploying the most capable models; the bill allows emergency restrictions and civil penalties and keeps stronger state protections in place. Summary based on news coverage; the bill text was not read by this scan.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the Senate Commerce, Science, and Transportation Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  }
 ]

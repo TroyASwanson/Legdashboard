@@ -1,23 +1,77 @@
 [
  {
-  "id": "ccdaily-20261203-pitching-congress-workforce-student-success",
-  "headline": "Pitching Congress on workforce, student success investments",
-  "outlet": "Community College Daily",
-  "pubDate": "2026-12-03",
-  "url": "https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/",
-  "summary": "Community college leaders briefed congressional staff on federally funded programs they say are working locally and asked for continued federal support. Examples included the Strengthening Community Colleges Training Grants, the earlier TAACCCT program, the CCAMPIS child care grants and Pell eligibility for incarcerated students; the colleges featured are in Massachusetts, Ohio and West Virginia, and no bill numbers are named.",
-  "itemType": "news report",
-  "topics": [
-   "fed-4"
-  ],
+  "id": "wjournal-20261208-politics-aint-beanbag",
+  "headline": "Politics ain't beanbag",
+  "outlet": "Wednesday Journal",
+  "pubDate": "2026-12-08",
+  "url": "https://www.oakpark.com/2026/12/08/politics-aint-beanbag/",
+  "summary": "A guest column revisits the controversy over Triton College trustee Mark Stephens, the board's longtime chairman, who was arrested this summer on a drug possession charge and has since pleaded guilty. The writer recounts the Dec. 2 call by a fellow trustee for him to leave the board, refers to the Cook County College Teachers Union, and connects the issue to Oak Park, which lies in Triton's district. The column also discusses an unrelated local protest case.",
+  "itemType": "opinion or editorial",
+  "topics": [],
   "bills": [],
   "colleges": [
-   "statewide"
+   "Triton College"
   ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 2
+ },
+ {
+  "id": "ccctu-20261208-new-ccc-contract-ratified",
+  "headline": "New City Colleges Contract Ratified and Now in Effect",
+  "outlet": "Cook County College Teachers Union, Local 1600",
+  "pubDate": "2026-12-08",
+  "url": "https://www.ccctu.org/post/new-city-colleges-contract-ratified-and-now-in-effect",
+  "summary": "The union reports that the City Colleges of Chicago Board of Trustees ratified a new four-year contract for faculty and professional staff at its December meeting, after a membership ratification vote. The post lists annual raises in each year, higher starting salaries, unchanged health insurance contributions, a joint committee on the use of artificial intelligence, a task force on free developmental education, expanded parental leave and a Monday start to the academic year. The agreement follows the tentative deal reached Oct. 19, the morning a strike was set to begin.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "City Colleges of Chicago"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 2
+ },
+ {
+  "id": "suntimes-20261204-cps-layoffs-session-ends-funding",
+  "headline": "CPS lays off 105 teachers, 26 assistant principals as legislative session ends without more education funding",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-04",
+  "url": "https://chicago.suntimes.com/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
+  "summary": "The fall veto session ended without passage of the roughly $660 million supplemental appropriation for schools and colleges (SB4248), and Chicago Public Schools then announced teacher and administrator layoffs. Backers of the bill said they would keep pushing for it, and it could still be taken up in the January lame-duck session before the new General Assembly is seated.",
+  "itemType": "news report",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-08",
+  "dateCaptured": "2026-12-09",
   "tier": 1
+ },
+ {
+  "id": "nextgov-20261204-house-frontier-ai-safety-proposal",
+  "headline": "Bipartisan House proposal looks to create frontier AI safety requirements",
+  "outlet": "Nextgov/FCW",
+  "pubDate": "2026-12-04",
+  "url": "https://www.nextgov.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417586/",
+  "summary": "A bipartisan group of House members circulated a discussion draft of the SAFE AI Act, which would require developers of the most advanced AI models to adopt safety frameworks, make disclosures and undergo independent evaluations, with NIST's AI standards center setting minimum requirements. The draft would make developers liable for harms they could reasonably have prevented and would not preempt state or local AI laws. Its authors plan to introduce it formally in the next Congress.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 3
  },
  {
   "id": "lmcs-20261203-ex-triton-chairman-probation",
@@ -38,6 +92,26 @@
   "tier": 3
  },
  {
+  "id": "ccdaily-20261203-pitching-congress-workforce-student-success",
+  "headline": "Pitching Congress on workforce, student success investments",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-03",
+  "url": "https://www.ccdaily.com/2026/12/pitching-congress-on-workforce-student-success-investments/",
+  "summary": "Community college leaders briefed congressional staff on federally funded programs they say are working locally and asked for continued federal support. Examples included the Strengthening Community Colleges Training Grants, the earlier TAACCCT program, the CCAMPIS child care grants and Pell eligibility for incarcerated students; the colleges featured are in Massachusetts, Ohio and West Virginia, and no bill numbers are named.",
+  "itemType": "news report",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-08",
+  "tier": 1
+ },
+ {
   "id": "bgov-20261203-ai-safety-monitors-labs-bill",
   "headline": "Schiff Unveils Legislation to Require AI Safety Monitors at Labs",
   "outlet": "Bloomberg Government",
@@ -56,26 +130,6 @@
   "paywall": true,
   "dateCaptured": "2026-12-06",
   "tier": 3
- },
- {
-  "id": "suntimes-20261202-bill-upend-business-labor-cooperation",
-  "headline": "Don't let proposed bill upend historic cooperation between business and labor",
-  "outlet": "Chicago Sun-Times",
-  "pubDate": "2026-12-02",
-  "url": "https://chicago.suntimes.com/other-views/2026/12/02/business-labor-unemployment-benefits-bill-illinois-john-atkinson",
-  "summary": "An opinion piece by the chairman of the Illinois Economic Development Corporation argues that lawmakers should not advance HB2565, which would let striking workers collect unemployment benefits, outside Illinois' agreed-bill process for unemployment insurance. The author says that process has produced lasting business-labor compromises and urges both sides to return to negotiations.",
-  "itemType": "opinion or editorial",
-  "topics": [
-   "il-9"
-  ],
-  "bills": [
-   "HB2565"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-07",
-  "tier": 1
  },
  {
   "id": "trib-20261202-union-calls-stephens-resign-triton",
@@ -132,6 +186,46 @@
   "tier": 1
  },
  {
+  "id": "suntimes-20261202-lawmakers-push-school-funding-veto",
+  "headline": "Some Illinois lawmakers are pushing to increase funding for schools during veto session. Here's what to know.",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/education/2026/12/02/some-illinois-lawmakers-are-pushing-to-increase-funding-for-schools-during-veto-session-what-to-know",
+  "summary": "Explains a supplemental budget bill filed during the fall veto session that would add about $660 million in state education funding this year. Most of the money would go to K-12 evidence-based funding, school transportation mandates and the new early childhood department, with the rest for public universities and need-based college financial aid. Much of the article focuses on the Chicago Public Schools budget gap.",
+  "itemType": "news report",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 1
+ },
+ {
+  "id": "suntimes-20261202-bill-upend-business-labor-cooperation",
+  "headline": "Don't let proposed bill upend historic cooperation between business and labor",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/other-views/2026/12/02/business-labor-unemployment-benefits-bill-illinois-john-atkinson",
+  "summary": "An opinion piece by the chairman of the Illinois Economic Development Corporation argues that lawmakers should not advance HB2565, which would let striking workers collect unemployment benefits, outside Illinois' agreed-bill process for unemployment insurance. The author says that process has produced lasting business-labor compromises and urges both sides to return to negotiations.",
+  "itemType": "opinion or editorial",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-07",
+  "tier": 1
+ },
+ {
   "id": "ccctu-20261202-calls-triton-trustee-stephens-resign",
   "headline": "CCCTU Calls on Triton Trustee Mark Stephens to Resign",
   "outlet": "Cook County College Teachers Union, Local 1600",
@@ -171,6 +265,47 @@
   "paywall": false,
   "dateCaptured": "2026-12-05",
   "tier": 1
+ },
+ {
+  "id": "tpp-20261201-november-us-tech-policy-roundup",
+  "headline": "November 2026 US Tech Policy Roundup",
+  "outlet": "Tech Policy Press",
+  "pubDate": "2026-12-01",
+  "url": "https://techpolicy.press/november-2026-us-tech-policy-roundup",
+  "summary": "The monthly roundup reports that the House FRONTIER Act (H.R. 9925) is being reworked so it would preempt only weaker state AI laws and add incident-reporting and audit requirements. It also describes the outline of a planned bipartisan SAFE AI Act and lists AI bills introduced in November, including the RSI Safety Act (H.R. 11157).",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "H.R. 9925",
+   "H.R. 11157"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 3
+ },
+ {
+  "id": "ip-20261201-bill-pay-unemployment-teachers-strike",
+  "headline": "Illinois bill would pay unemployment to teachers on strike",
+  "outlet": "Illinois Policy",
+  "pubDate": "2026-12-01",
+  "url": "https://illinoispolicy.org/illinois-bill-pay-unemployment-teachers-strike/",
+  "summary": "The think tank's analysis looks at HB2565, which would let striking workers collect unemployment benefits once a strike has lasted two weeks. It argues the bill's wording could reach public employees such as teachers and that the benefits could lengthen strikes. Written before the final week of the fall veto session, it notes that a House floor vote was possible then.",
+  "itemType": "opinion or editorial",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 3
  },
  {
   "id": "ilga-20261201-hb2565-added-co-sponsor",
@@ -274,6 +409,26 @@
   "paywall": false,
   "dateCaptured": "2026-11-30",
   "tier": 3
+ },
+ {
+  "id": "congress-20261124-hr11157-referred-science-committee",
+  "headline": "H.R. 11157: Referred to the House Committee on Science, Space, and Technology",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-11-24",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11157",
+  "summary": "H.R. 11157, the RSI Safety Act of 2026, was referred to the House Committee on Science, Space, and Technology on the day it was introduced. The referral was confirmed by this scan on Dec. 9.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "H.R. 11157"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 1
  },
  {
   "id": "bgov-20261124-self-improving-ai-house-bill",
