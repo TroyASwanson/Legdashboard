@@ -1,5 +1,25 @@
 [
  {
+  "id": "wbez-20261211-anthropic-campaign-money-illinois",
+  "headline": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+  "outlet": "WBEZ Chicago (Chicago Sun-Times Watchdogs)",
+  "pubDate": "2026-12-11",
+  "url": "https://www.wbez.org/politics/2026/12/11/anthropic-artificial-intelligence-claude-illinois-legislators-don-harmon-chris-welch-kwame-raoul-campaign-contributions-regulation",
+  "summary": "A Sun-Times Watchdogs report, republished by WBEZ, says AI company Anthropic, its employees and affiliates gave more than $600,000 to Illinois state and local campaigns in 2026, according to State Board of Elections records, after no recorded state or local giving in earlier years; recipients include the leaders of both legislative chambers and the attorney general. The story places the donations alongside Illinois' new frontier-AI safety law, signed in July, which requires large AI developers to assess catastrophic risks, report critical safety incidents to the state and undergo independent audits, and takes effect Jan. 1, 2027.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-12",
+  "tier": 1
+ },
+ {
   "id": "ccctu-20261211-springfield-fumbled-costs-college",
   "headline": "Springfield Fumbled. See What It Costs Your College.",
   "outlet": "Cook County College Teachers Union, Local 1600",
