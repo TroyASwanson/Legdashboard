@@ -676,5 +676,26 @@
   "effect": "",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
+ },
+ {
+  "number": "HB3961",
+  "level": "Illinois",
+  "session": "104th General Assembly",
+  "title": "Fossil Fuel Divestment Act",
+  "status": "In House Rules Committee",
+  "lastAction": "Rule 19(a) / Re-referred to Rules Committee",
+  "lastActionDate": "2026-03-27",
+  "committee": "House Rules Committee",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=3961&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "topics": [
+   "il-11"
+  ],
+  "isNew": false,
+  "step": 1,
+  "summary": "Creates the Fossil Fuel Divestment Act. It bars the General Assembly, State Employees, State Universities, Downstate Teachers and Judges retirement systems and the Illinois State Board of Investment from making new direct investments in fossil fuel companies, and requires existing holdings to be sold off over time, consistent with fiduciary duties. The systems would report on their holdings each year.",
+  "changes": "A House committee amendment filed in March 2026 would replace the bill's text and set a five-year deadline to divest; it was referred to the Rules Committee.",
+  "effect": "State Universities Retirement System (SURS) members and retirees at all 14 colleges.",
+  "nextStep": "Expires when the 104th General Assembly ends on Jan. 13, 2027 unless it moves; a new bill is expected in the 105th.",
+  "nextDate": ""
  }
 ]

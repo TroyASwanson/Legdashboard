@@ -1,0 +1,77 @@
+[
+ {
+  "session": "2027-2028",
+  "level": "Illinois",
+  "title": "Local 1600's 2027 legislative priorities",
+  "asOf": "2026-12-13",
+  "intro": "Local 1600's priorities for the 2027 spring session of the 105th General Assembly, in priority order. Each priority shows its bill once it has been filed.",
+  "items": [
+   {
+    "topic": "il-1",
+    "name": "Community College Funding Ramp",
+    "expected": "HB",
+    "summary": "Sets a statutory funding ramp of $50 million in additional annual funding, starting in FY2028, to bring the Base Operating and Equalization formulas to 80 percent funding by FY2041. It includes support for dual credit and developmental education, and an incentive of up to $13.1 million for colleges that lower tuition for developmental students."
+   },
+   {
+    "topic": "il-10",
+    "name": "Community College Baccalaureate Degrees",
+    "expected": "SB / HB",
+    "summary": "Lets a community college board of trustees establish a baccalaureate degree program and confer a bachelor's degree when the board and program meet set conditions. Programs need Illinois Community College Board approval."
+   },
+   {
+    "topic": "il-6",
+    "name": "Open Educational Resources Grant Program",
+    "expected": "HB",
+    "summary": "Appropriates $3 million from the General Revenue Fund to the Secretary of State for a recurring grant program for Illinois academic libraries, applied toward open educational resources (OER)."
+   },
+   {
+    "topic": "il-2",
+    "name": "Elected Board of Trustees for City Colleges of Chicago",
+    "expected": "SB",
+    "summary": "Amends the Public Community College Act to make the City Colleges of Chicago board elected rather than appointed, beginning with the 2028 election. Chicago would be divided into 10 trustee districts aligned with the Chicago Public Schools districts, plus one at-large trustee."
+   },
+   {
+    "topic": "il-3",
+    "name": "Academic Freedom of Expression Act",
+    "expected": "SB",
+    "summary": "Bars public and private colleges and universities from disciplining a student or faculty member solely for speech that would be protected by the First Amendment if it happened off campus."
+   },
+   {
+    "topic": "il-7",
+    "name": "iCivics Program and Civics Designation",
+    "expected": "HB",
+    "summary": "Creates a program promoting civics education in high schools and community colleges, and a designation students earn when they complete it."
+   },
+   {
+    "topic": "il-4",
+    "name": "Meaningful Human Control of Artificial Intelligence Act",
+    "expected": "HB",
+    "summary": "Bars public employers and their contractors from using automated decision-making systems for specified functions without meaningful, continuing human review. Employers must assess each system's impact at the start, at least every two years and before any material change, with anti-retaliation protections."
+   },
+   {
+    "topic": "il-9",
+    "name": "Unemployment Benefits for Striking Workers",
+    "expected": "HB",
+    "summary": "Amends the Unemployment Insurance Act so that workers out of work because of a labor dispute are ineligible for benefits for no more than two weeks, rather than for the whole work stoppage."
+   },
+   {
+    "topic": "il-5",
+    "name": "Operating Room Patient Safety Act",
+    "expected": "SB",
+    "summary": "Requires surgical technologists hired or contracted by health care facilities to meet set education, certification or experience requirements, with exemptions for licensed or supervised staff and for facilities that cannot find qualified technologists despite a diligent effort."
+   },
+   {
+    "topic": "il-8",
+    "name": "Digital Library Protection Act",
+    "expected": "HB",
+    "summary": "Curbs restrictive publisher terms on e-books and digital audiobooks, blocks library pricing above consumer rates, and protects loan periods, preservation copies and interlibrary lending."
+   },
+   {
+    "topic": "il-11",
+    "name": "Fossil Fuel Divestment Act",
+    "expected": "HB",
+    "summary": "Bars new direct investment of state pension assets, including SURS, in fossil fuel companies, limits indirect holdings, and requires existing holdings to be divested by Jan. 1, 2030, consistent with fiduciary duties. Each system would disclose its climate-related financial risk and report annually."
+   }
+  ]
+ }
+]

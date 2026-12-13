@@ -192,6 +192,14 @@ footer .foot-links a:hover{color:var(--ink)}
 .sessbar label{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
 .sessbar select{min-height:44px;font:16px var(--font);padding:0 10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--surface);color:var(--ink)}
 .stagecounts{font-size:14px;color:var(--muted);margin:0 0 12px}
+.prio-intro{font-size:15px;margin:0 0 8px;max-width:70ch}
+.prio-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:24px 16px;align-items:start}
+@media (max-width:520px){.prio-list{grid-template-columns:1fr}}
+.prio .bgrid{grid-template-columns:1fr}
+.prio-h{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+.prio-h h3{margin:0;font-size:18px;line-height:1.25}
+.bcard.pending{border:1.5px dashed var(--chip);background:var(--ground)}
+.bc-top .num.tbd{color:var(--muted);letter-spacing:.02em}
 .stagecounts b{color:var(--ink)}
 .billcard .nextline{font-size:14px;font-weight:600}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -244,7 +252,7 @@ footer .foot-links a:hover{color:var(--ink)}
 var COLLEGES=["City Colleges of Chicago","Harold Washington College","Harper College","Harry S Truman College","Kennedy-King College","Malcolm X College","Moraine Valley Community College","Morton College","Oakton College","Olive-Harvey College","Prairie State College","Richard J. Daley College","South Suburban College","Triton College","Wilbur Wright College"];
 var TYPES=[["news report","News report","news"],["opinion or editorial","Opinion","opinion"],["press release","Press release","press"],["official statement","Official statement","official"],["government report","Government report","report"],["podcast episode","Podcast","podcast"],["new webpage","New webpage","web"],["webpage update","Webpage update","web"]];
 var TYPEMAP={};TYPES.forEach(function(t){TYPEMAP[t[0]]={label:t[1],cls:t[2]};});
-var D={topics:[],bills:[],items:[],meta:{},colleges:[],sessions:[]};
+var D={topics:[],bills:[],items:[],meta:{},colleges:[],sessions:[],priorities:[]};
 var app=document.getElementById("app");
 
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -278,8 +286,16 @@ function stepOf(b){var s=+b.step||0;if(s>=1&&s<=7)return s;var old=+b.stage||0;r
 function stepNow(b,s){if(s===7)return "Became law";if(s===1)return "Introduced; not yet in a committee";var n=stepNames(b)[s-1];if(s===6)return b.level==="Federal"?"With the president":"With the governor";return (s===2||s===4?"In ":"Awaiting ")+n+(s===3||s===5?" vote":"");}
 function sessionIdOf(b){for(var i=0;i<D.sessions.length;i++){var s=D.sessions[i];for(var j=0;j<(s.parts||[]).length;j++)if(s.parts[j].session===b.session)return s.id;}return "other";}
 function sessionsSorted(){return D.sessions.slice().sort(function(a,b){return a.id<b.id?1:-1;});}
-function currentSessionId(){var ss=sessionsSorted();for(var i=0;i<ss.length;i++){var id=ss[i].id;if(D.bills.some(function(b){return sessionIdOf(b)===id;}))return id;}return ss.length?ss[0].id:"other";}
-function inCurrentSession(b){return !D.sessions.length||sessionIdOf(b)===currentSessionId();}
+/* The current session is the newest one listed in sessions.json, even before any of its bills are filed.
+   Bills from an older session stay "current" on topic cards until that session's `ends` date passes. */
+function currentSessionId(){var ss=sessionsSorted();return ss.length?ss[0].id:"other";}
+function partOfBill(b){for(var i=0;i<D.sessions.length;i++){var ps=D.sessions[i].parts||[];for(var j=0;j<ps.length;j++)if(ps[j].session===b.session)return ps[j];}return null;}
+function sessionStillOpen(b){var p=partOfBill(b);return !!p&&(!p.ends||ageDays(p.ends)<=0);}
+function inCurrentSession(b){return !D.sessions.length||sessionIdOf(b)===currentSessionId()||sessionStillOpen(b);}
+function currentPart(level){var ss=sessionsSorted();if(!ss.length)return null;var ps=ss[0].parts||[];for(var j=0;j<ps.length;j++)if(ps[j].level===level)return ps[j];return null;}
+function hasCurrentBill(t){var cp=currentPart(t.level);if(!cp)return true;return (t.bills||[]).some(function(n){var b=bill(n);return b&&b.session===cp.session;});}
+function prioritiesFor(sessId,level){for(var i=0;i<D.priorities.length;i++){var p=D.priorities[i];if(p.session===sessId&&p.level===level)return p;}return null;}
+function priorityOf(topicId){var p=prioritiesFor(currentSessionId(),"Illinois");if(!p)return null;for(var i=0;i<p.items.length;i++)if(p.items[i].topic===topicId)return {n:i+1,item:p.items[i],set:p};return null;}
 function progress(b,compact){
   var st=stepOf(b);if(!st)return "";
   var names=stepNames(b),bar="",lab="";
@@ -409,7 +425,7 @@ function viewHome(level){
     var older=all.length-its.length;
     var nw=its.filter(isNewWeek).length;
     var chips=(t.bills||[]).filter(function(n){var b=bill(n);return !b||inCurrentSession(b);}).map(function(n){var b=bill(n);return '<a class="bill'+(b&&b.isNew?' new':'')+'" href="'+billHref(n)+'">'+(b&&b.isNew?'New: ':'')+esc(n)+'</a>';});
-    if(!chips.length)chips.push('<span class="bill none">No 2026 bill</span>');
+    if(!hasCurrentBill(t)){var cp=currentPart(t.level);chips.push('<span class="bill none">Not yet filed in the '+esc(cp.session)+'</span>');}
     if(t.billNote)chips.push('<span class="bill expected">'+esc(t.billNote)+'</span>');
     var countTxt=(its.length?plural(its.length,"item")+", last 4 weeks":"No sources in the last 4 weeks")+(older?' · <a href="#/topic/'+esc(t.id)+'/all">see '+older+' older</a>':'');
     h+='<article class="card"><div class="card-head"><span class="rank">'+t.rank+'</span><div style="flex:1;display:flex;flex-direction:column;gap:4px"><h2><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a></h2><span class="meta">'+esc(t.colleges)+'</span></div>'+(nw?'<span class="newpill">'+nw+' new</span>':'')+'</div>'+
@@ -437,7 +453,7 @@ function viewTopic(id){
       '<span style="display:flex;flex-wrap:wrap;gap:4px 16px"><a href="'+billHref(b.number)+'" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Summary and details</a><a href="'+esc(safeUrl(b.url))+'" rel="noopener" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Official bill page</a></span></article>';
   });
   if(olderBills)side+='<div class="note-box">'+plural(olderBills,"bill")+' from earlier sessions: see the <a href="#/bills">Bills</a> page.</div>';
-  if(!bills.length)side+='<div class="note-box">No 2026 bill for this topic.</div>';
+  if(!hasCurrentBill(t)){var cp=currentPart(t.level),pr=priorityOf(t.id);side+='<div class="note-box">'+(pr?'2027 priority '+pr.n+': <b>'+esc(pr.item.name)+'</b>. '+esc(pr.item.summary)+' ':'')+'No bill has been filed yet in the '+esc(cp.session)+'; it will appear here once it is introduced. <a href="#/bills">See all 2027 priorities</a>.</div>';}
   if(t.billNote)side+='<div class="note-box">'+esc(t.billNote)+'.</div>';
   side+='</section>';
   var base=itemsFor(id);
@@ -503,6 +519,33 @@ function billCard(b,focus){
     '<h3 id="bt-'+esc(b.number.replace(/[^A-Za-z0-9]/g,""))+'">'+esc(b.title)+'</h3>'+progress(b,false)+
     '<dl class="bc-dl">'+dl+'</dl></article>';
 }
+function placeholderCard(p,t,part){
+  var bar="",lab="";for(var i=0;i<7;i++){bar+='<span></span>';lab+='<span>'+esc(STEP_GENERIC[i]==="Governor or president"?"Governor":STEP_GENERIC[i])+'</span>';}
+  var num=String(p.expected||"Bill").split("/").map(function(x){return x.trim()+" ____";}).join(" / ");
+  var dl='<dt>What it would do</dt><dd>'+esc(p.summary)+'</dd>';
+  if(t&&t.colleges)dl+='<dt>Affects</dt><dd>'+esc(t.colleges)+'</dd>';
+  dl+='<dt>Next</dt><dd class="next">To be filed in the '+esc(part?part.session:"new session")+'. The bill number, status and next steps will appear here once it is introduced.</dd>';
+  if(t)dl+='<dt>Topic</dt><dd><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a></dd>';
+  return '<article class="bcard pending"><div class="bc-top"><span class="num tbd" aria-label="Bill number not yet assigned">'+esc(num)+'</span><span class="status">Awaiting bill number</span></div>'+
+    '<div class="prog"><div class="prog-now">Not yet introduced <span>· step 0 of 7</span></div><div class="prog-bar" role="img" aria-label="Not yet introduced">'+bar+'</div><div class="prog-labels" aria-hidden="true">'+lab+'</div></div>'+
+    '<dl class="bc-dl">'+dl+'</dl></article>';
+}
+function prioritySection(pr,list,focus,part){
+  var used={},waiting=0,body="";
+  pr.items.forEach(function(p,i){
+    var t=topic(p.topic);
+    var bl=list.filter(function(b){return (b.topics||[]).indexOf(p.topic)>-1;});
+    bl.forEach(function(b){used[b.number]=1;});
+    if(!bl.length)waiting++;
+    body+='<li class="prio"><div class="prio-h"><span class="rank">'+(i+1)+'</span><h3>'+esc(p.name)+'</h3>'+(bl.length?'<span class="wkpill">Filed</span>':'')+'</div><div class="bgrid">'+(bl.length?bl.map(function(b){return billCard(b,focus);}).join(""):placeholderCard(p,t,part))+'</div></li>';
+  });
+  var counts=[0,0,0,0,0,0,0,0];list.forEach(function(b){var st=stepOf(b);if(st)counts[st]++;});
+  var cl=[];if(waiting)cl.push('Awaiting a bill number <b>'+waiting+'</b>');for(var i=1;i<=7;i++)if(counts[i])cl.push(esc(STEP_GENERIC[i-1])+' <b>'+counts[i]+'</b>');
+  var h='<p class="prio-intro"><b>'+esc(pr.title)+'.</b> '+esc(pr.intro)+'</p><p class="stagecounts">Where they are now: '+cl.join(" · ")+'</p><ol class="prio-list">'+body+'</ol>';
+  var rest=list.filter(function(b){return !used[b.number];});
+  if(rest.length)h+='<h3 class="group-h">Other tracked bills</h3><div class="bgrid">'+rest.map(function(b){return billCard(b,focus);}).join("")+'</div>';
+  return h;
+}
 function viewBills(focus){
   var ss=sessionsSorted();
   if(focus){var fb=bill(focus);if(fb)billSession=sessionIdOf(fb);}
@@ -515,6 +558,8 @@ function viewBills(focus){
     var part=null;if(sess)(sess.parts||[]).forEach(function(p){if(p.level===level)part=p;});
     var h='<h2 class="group-h">'+esc(heading)+(part?' · '+esc(part.session):'')+'</h2>';
     if(part&&part.note)h+='<p class="note-box" style="margin:0 0 12px">'+esc(part.note)+'</p>';
+    var pr=prioritiesFor(billSession,level);
+    if(pr)return h+prioritySection(pr,list,focus,part);
     if(!list.length)return h+'<div class="empty">No '+esc(level)+' bills are tracked for this session.</div>';
     var counts=[0,0,0,0,0,0,0,0];list.forEach(function(b){var st=stepOf(b);if(st)counts[st]++;});
     var gen=STEP_GENERIC.slice();gen[5]=level==="Federal"?"President":"Governor";
@@ -525,7 +570,7 @@ function viewBills(focus){
   var inSess=D.bills.filter(function(b){return sessionIdOf(b)===billSession;});
   var wk=inSess.filter(function(b){return ageDays(b.lastActionDate)<=7;}).length;
   app.innerHTML='<div class="topic-head"><h1>Bills</h1><p>Every bill the dashboard tracks, newest action first, with a plain-language summary, where it stands, and what comes next. Status comes from Illinois General Assembly and Congress records; each bill number opens the official page.</p></div>'+
-    '<div class="sessbar"><label for="b-sess">Session <select id="b-sess">'+opts+'</select></label><div class="weekly"><span class="dot" aria-hidden="true"></span><span><b>'+plural(wk,"bill")+' with action this week</b> <span class="meta">of '+inSess.length+' tracked this session</span></span></div></div>'+
+    '<div class="sessbar"><label for="b-sess">Session <select id="b-sess">'+opts+'</select></label><div class="weekly"><span class="dot" aria-hidden="true"></span><span><b>'+plural(wk,"bill")+' with action this week</b> <span class="meta">of '+inSess.length+' tracked this session'+(function(){var p=prioritiesFor(billSession,"Illinois");if(!p)return "";var w=p.items.filter(function(x){return !inSess.some(function(b){return (b.topics||[]).indexOf(x.topic)>-1;});}).length;return w?' · '+w+' of '+p.items.length+' priorities awaiting a bill number':'';})()+'</span></span></div></div>'+
     section("Illinois","Illinois")+section("Federal","Federal");
   document.getElementById("b-sess").addEventListener("change",function(e){billSession=e.target.value;if(location.hash!=="#/bills")location.hash="#/bills";else{viewBills("");}});
   if(focus){var r=document.getElementById("bill-"+focus);if(r){setTimeout(function(){r.scrollIntoView({block:"start"});r.focus({preventScroll:true});},0);}}
@@ -619,8 +664,8 @@ function route(){
 }
 
 function load(name){return fetch("data/"+name+".json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(name);return r.json();});}
-Promise.all([load("topics"),load("bills"),load("items"),load("meta"),load("colleges").catch(function(){return [];}),load("sessions").catch(function(){return [];})]).then(function(r){
-  D.topics=r[0];D.bills=r[1];D.items=r[2].filter(function(it){return !it.hidden;});D.meta=r[3]||{};D.colleges=r[4]||[];D.sessions=r[5]||[];
+Promise.all([load("topics"),load("bills"),load("items"),load("meta"),load("colleges").catch(function(){return [];}),load("sessions").catch(function(){return [];}),load("priorities").catch(function(){return [];})]).then(function(r){
+  D.topics=r[0];D.bills=r[1];D.items=r[2].filter(function(it){return !it.hidden;});D.meta=r[3]||{};D.colleges=r[4]||[];D.sessions=r[5]||[];D.priorities=r[6]||[];
   var stamp=D.meta.lastUpdated?fmtStamp(D.meta.lastUpdated):"";
   document.getElementById("updated").textContent=stamp?"Updated "+stamp:"";
   document.getElementById("foot-updated").textContent=stamp?"Last updated "+stamp:"";
