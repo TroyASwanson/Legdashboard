@@ -84,6 +84,67 @@
   "tier": 1
  },
  {
+  "id": "congress-20261209-hr11313-referred-education-workforce",
+  "headline": "H.R. 11313: Referred to the House Committee on Education and Workforce",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-09",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11313",
+  "summary": "H.R. 11313 was introduced in the U.S. House on Dec. 9 and referred the same day to the Committee on Education and Workforce. It would amend the Higher Education Act to require colleges to make annual reimbursements to the Education Secretary in certain cases tied to how their students' federal loans perform.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-1",
+   "fed-7"
+  ],
+  "bills": [
+   "H.R. 11313"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-13",
+  "tier": 1
+ },
+ {
+  "id": "floridian-20261209-bill-reverting-accreditation-overhaul",
+  "headline": "Frederica Wilson Introduces Bill Reverting Education Department's Accreditation Overhaul",
+  "outlet": "The Floridian",
+  "pubDate": "2026-12-09",
+  "url": "https://floridianpress.com/2026/12/frederica-wilson-introduces-bill-reverting-education-department/",
+  "summary": "A Dec. 9 report says the Quality Higher Education Act of 2026 (H.R. 11269) has been introduced in the U.S. House to roll back parts of the Education Department's Accreditation, Innovation, and Modernization (AIM) final rule, which eases federal recognition for new accreditors and lets colleges choose accreditors. The bill would have the Education Secretary set benchmarks for new accreditors to judge colleges on completion rates, graduates' earnings and debt-to-income ratios, and would tighten federal oversight of newly recognized accreditors. It was referred to the House Education and Workforce Committee on Dec. 8; the 119th Congress ends Jan. 3, 2027, so it would need to be reintroduced if not acted on.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [
+   "H.R. 11269"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-13",
+  "tier": 3
+ },
+ {
+  "id": "congress-20261208-hr11269-referred-education-workforce",
+  "headline": "H.R. 11269: Referred to the House Committee on Education and Workforce",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-08",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11269",
+  "summary": "H.R. 11269, the Quality Higher Education Act of 2026, was introduced in the U.S. House on Dec. 8 and referred the same day to the Committee on Education and Workforce. It concerns federal standards for college accreditors.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [
+   "H.R. 11269"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-13",
+  "tier": 1
+ },
+ {
   "id": "wjournal-20261208-politics-aint-beanbag",
   "headline": "Politics ain't beanbag",
   "outlet": "Wednesday Journal",
