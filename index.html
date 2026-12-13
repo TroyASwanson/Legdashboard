@@ -274,7 +274,7 @@ function college(id){for(var i=0;i<D.colleges.length;i++)if(D.colleges[i].id===i
 function itemsForCollege(c){return D.items.filter(function(it){return (it.colleges||[]).indexOf(c.name)>-1;});}
 function itemsLocal(){return D.items.filter(function(it){return !!it.mentionsLocal1600;});}
 function itemsFor(id){return D.items.filter(function(it){return (it.topics||[]).indexOf(id)>-1;});}
-function billHref(num){return "#/bills/"+encodeURIComponent(num);}
+function billHref(num){var b=bill(num);if(b&&b.level==="Federal")return esc(safeUrl(b.url));return "#/bills/"+encodeURIComponent(num);}
 /* sessions and progress */
 /* Progress: 7 steps. `step` is where the bill is now (the step it is in or waiting on):
    1 Introduced, 2 first-chamber committee, 3 first-chamber floor, 4 second-chamber committee,
@@ -441,7 +441,7 @@ function viewTopic(id){
   if(!t)return '<div class="empty">That topic was not found. <a href="#/">Back to all topics</a>.</div>';
   F.topic="";
   var allBills=(t.bills||[]).map(bill).filter(Boolean);
-  var bills=allBills.filter(inCurrentSession);
+  var bills=t.level==="Federal"?allBills:allBills.filter(inCurrentSession);
   var olderBills=allBills.length-bills.length;
   var side='<section aria-labelledby="bills-h" style="display:flex;flex-direction:column;gap:10px"><h2 id="bills-h" class="eyebrow">Bills</h2>';
   bills.forEach(function(b){
@@ -450,7 +450,8 @@ function viewTopic(id){
       '<span style="font-weight:600">'+esc(b.title)+'</span>'+progress(b,true)+
       '<span class="meta">Last action'+(b.lastActionDate?' ('+esc(fmtDay(b.lastActionDate,true))+')':'')+': '+esc(b.lastAction)+'</span>'+
       (nextText(b)?'<span class="nextline">Next: '+esc(nextText(b))+'</span>':'')+
-      '<span style="display:flex;flex-wrap:wrap;gap:4px 16px"><a href="'+billHref(b.number)+'" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Summary and details</a><a href="'+esc(safeUrl(b.url))+'" rel="noopener" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Official bill page</a></span></article>';
+      (b.level==="Federal"&&b.summary?'<span class="meta">'+esc(b.summary)+'</span>':'')+
+      '<span style="display:flex;flex-wrap:wrap;gap:4px 16px">'+(b.level==="Federal"?'':'<a href="'+billHref(b.number)+'" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Summary and details</a>')+'<a href="'+esc(safeUrl(b.url))+'" rel="noopener" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Official bill page</a></span></article>';
   });
   if(olderBills)side+='<div class="note-box">'+plural(olderBills,"bill")+' from earlier sessions: see the <a href="#/bills">Bills</a> page.</div>';
   if(!hasCurrentBill(t)){var cp=currentPart(t.level),pr=priorityOf(t.id);side+='<div class="note-box">'+(pr?'2027 priority '+pr.n+': <b>'+esc(pr.item.name)+'</b>. '+esc(pr.item.summary)+' ':'')+'No bill has been filed yet in the '+esc(cp.session)+'; it will appear here once it is introduced. <a href="#/bills">See all 2027 priorities</a>.</div>';}
@@ -491,7 +492,7 @@ function viewSearch(q){
   var base=D.items.filter(matches);
   var side="";
   if(billHits.length){
-    side+='<section aria-labelledby="bh" style="display:flex;flex-direction:column;gap:10px"><h2 id="bh" class="eyebrow">Matching bills</h2>'+billHits.map(function(b){return '<article class="billcard"><div class="top"><a class="num" href="'+billHref(b.number)+'">'+esc(b.number)+'</a><span class="status">'+esc(b.status)+'</span></div><span style="font-weight:600">'+esc(b.title)+'</span>'+progress(b,true)+'<span class="meta">Last action'+(b.lastActionDate?' ('+esc(fmtDay(b.lastActionDate,true))+')':'')+': '+esc(b.lastAction)+'</span>'+(nextText(b)?'<span class="nextline">Next: '+esc(nextText(b))+'</span>':'')+'<a href="'+billHref(b.number)+'" style="font-weight:700">Summary and details</a></article>';}).join("")+'</section>';
+    side+='<section aria-labelledby="bh" style="display:flex;flex-direction:column;gap:10px"><h2 id="bh" class="eyebrow">Matching bills</h2>'+billHits.map(function(b){return '<article class="billcard"><div class="top"><a class="num" href="'+billHref(b.number)+'">'+esc(b.number)+'</a><span class="status">'+esc(b.status)+'</span></div><span style="font-weight:600">'+esc(b.title)+'</span>'+progress(b,true)+'<span class="meta">Last action'+(b.lastActionDate?' ('+esc(fmtDay(b.lastActionDate,true))+')':'')+': '+esc(b.lastAction)+'</span>'+(nextText(b)?'<span class="nextline">Next: '+esc(nextText(b))+'</span>':'')+'<a href="'+billHref(b.number)+'" style="font-weight:700">'+(b.level==="Federal"?'Official bill page':'Summary and details')+'</a></article>';}).join("")+'</section>';
   }
   if(base.length)side+=filterForm({topic:true,range:false});else curOpts={};
   var any=billHits.length||base.length;
@@ -548,10 +549,10 @@ function prioritySection(pr,list,focus,part){
 }
 function viewBills(focus){
   var ss=sessionsSorted();
-  if(focus){var fb=bill(focus);if(fb)billSession=sessionIdOf(fb);}
+  if(focus){var fb=bill(focus);if(fb&&fb.level==="Illinois")billSession=sessionIdOf(fb);}
   if(!billSession)billSession=currentSessionId();
-  var opts=ss.map(function(s){var names=(s.parts||[]).map(function(p){return p.session;}).join(" · ");return '<option value="'+esc(s.id)+'"'+(s.id===billSession?" selected":"")+'>'+esc(s.label)+(names?' ('+esc(names)+')':'')+'</option>';}).join("");
-  if(D.bills.some(function(b){return sessionIdOf(b)==="other";}))opts+='<option value="other"'+(billSession==="other"?" selected":"")+'>Other sessions</option>';
+  var opts=ss.map(function(s){var names=(s.parts||[]).filter(function(p){return p.level==="Illinois";}).map(function(p){return p.session;}).join(" · ");return '<option value="'+esc(s.id)+'"'+(s.id===billSession?" selected":"")+'>'+esc(s.label)+(names?' ('+esc(names)+')':'')+'</option>';}).join("");
+  if(D.bills.some(function(b){return b.level==="Illinois"&&sessionIdOf(b)==="other";}))opts+='<option value="other"'+(billSession==="other"?" selected":"")+'>Other sessions</option>';
   var sess=null;ss.forEach(function(s){if(s.id===billSession)sess=s;});
   function section(level,heading){
     var list=D.bills.filter(function(b){return b.level===level&&sessionIdOf(b)===billSession;}).sort(function(a,b){return (parseDay(b.lastActionDate)||0)-(parseDay(a.lastActionDate)||0);});
@@ -567,11 +568,11 @@ function viewBills(focus){
     if(cl.length)h+='<p class="stagecounts">Where they are now: '+cl.join(" · ")+'</p><p class="prog-key"><span class="k done"></span>Done <span class="k cur"></span>Where it is now <span class="k"></span>Still ahead</p>';
     return h+'<div class="bgrid">'+list.map(function(b){return billCard(b,focus);}).join("")+'</div>';
   }
-  var inSess=D.bills.filter(function(b){return sessionIdOf(b)===billSession;});
+  var inSess=D.bills.filter(function(b){return b.level==="Illinois"&&sessionIdOf(b)===billSession;});
   var wk=inSess.filter(function(b){return ageDays(b.lastActionDate)<=7;}).length;
-  app.innerHTML='<div class="topic-head"><h1>Bills</h1><p>Every bill the dashboard tracks, newest action first, with a plain-language summary, where it stands, and what comes next. Status comes from Illinois General Assembly and Congress records; each bill number opens the official page.</p></div>'+
+  app.innerHTML='<div class="topic-head"><h1>Bills</h1><p>Illinois bills the dashboard tracks, with a plain-language summary, where each stands, and what comes next. Status comes from Illinois General Assembly records; each bill number opens the official bill page.</p></div>'+
     '<div class="sessbar"><label for="b-sess">Session <select id="b-sess">'+opts+'</select></label><div class="weekly"><span class="dot" aria-hidden="true"></span><span><b>'+plural(wk,"bill")+' with action this week</b> <span class="meta">of '+inSess.length+' tracked this session'+(function(){var p=prioritiesFor(billSession,"Illinois");if(!p)return "";var w=p.items.filter(function(x){return !inSess.some(function(b){return (b.topics||[]).indexOf(x.topic)>-1;});}).length;return w?' · '+w+' of '+p.items.length+' priorities awaiting a bill number':'';})()+'</span></span></div></div>'+
-    section("Illinois","Illinois")+section("Federal","Federal");
+    section("Illinois","Illinois");
   document.getElementById("b-sess").addEventListener("change",function(e){billSession=e.target.value;if(location.hash!=="#/bills")location.hash="#/bills";else{viewBills("");}});
   if(focus){var r=document.getElementById("bill-"+focus);if(r){setTimeout(function(){r.scrollIntoView({block:"start"});r.focus({preventScroll:true});},0);}}
   return null;
