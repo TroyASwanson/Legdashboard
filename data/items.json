@@ -42,6 +42,68 @@
   "tier": 2
  },
  {
+  "id": "ilga-20261211-sb4248-added-co-sponsor",
+  "headline": "SB4248: Added as Co-Sponsor",
+  "outlet": "Illinois General Assembly",
+  "pubDate": "2026-12-11",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4248&GAID=18&DocTypeID=SB&GA=104&SessionID=114",
+  "summary": "SB4248, the supplemental education appropriation filed Dec. 2 during the veto session (news coverage describes about $20 million for community colleges), gained another Senate co-sponsor on Dec. 11, 2026, its second in two days. The bill is still in Senate Assignments with no committee assigned; the 104th General Assembly ends when the 105th is sworn in on Jan. 13, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-14",
+  "tier": 1
+ },
+ {
+  "id": "edweek-20261211-congress-again-delays-education-funding",
+  "headline": "Congress—Again—Delays Education Funding Decisions to Avert Shutdown",
+  "outlet": "Education Week",
+  "pubDate": "2026-12-11",
+  "url": "https://www.edweek.org/policy-politics/congress-again-delays-education-funding-decisions-to-avert-shutdown/2026/12",
+  "summary": "Congress passed another stopgap spending law that keeps federal programs, including the Education Department, at last year's funding levels and moves the deadline for final fiscal 2027 decisions from Dec. 11 to March 19. The House passed it Dec. 10, the Senate followed Dec. 11 on an 82-14 vote, and the president signed it Dec. 12. The law pauses the White House budget office's grant-rule changes until March 19, but the report says the Education Department can still pursue its own similar grant rules; Democrats take larger majorities in both chambers in January.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1",
+   "fed-2",
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-14",
+  "tier": 3
+ },
+ {
+  "id": "ilga-20261210-sb4248-added-co-sponsor",
+  "headline": "SB4248: Added as Co-Sponsor",
+  "outlet": "Illinois General Assembly",
+  "pubDate": "2026-12-10",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4248&GAID=18&DocTypeID=SB&GA=104&SessionID=114",
+  "summary": "SB4248, the supplemental education appropriation filed during the veto session (including money for community colleges), gained another Senate co-sponsor on Dec. 10, 2026. The bill remains in Senate Assignments; the veto session ended without a vote, and the 104th General Assembly ends Jan. 13, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-11",
+  "tier": 1
+ },
+ {
   "id": "nasfaa-20261210-house-senate-separate-crs-march-19",
   "headline": "House, Senate Introduce Separate Continuing Resolutions to Fund Government Through March 19",
   "outlet": "NASFAA",
@@ -64,23 +126,21 @@
   "tier": 3
  },
  {
-  "id": "ilga-20261210-sb4248-added-co-sponsor",
-  "headline": "SB4248: Added as Co-Sponsor",
-  "outlet": "Illinois General Assembly",
+  "id": "gov-20261210-google-quantum-workforce-initiative",
+  "headline": "Gov. Pritzker Announces Workforce Initiative with Google to Expand Quantum and Technology Career Opportunities",
+  "outlet": "Office of the Governor (Illinois)",
   "pubDate": "2026-12-10",
-  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4248&GAID=18&DocTypeID=SB&GA=104&SessionID=114",
-  "summary": "SB4248, the supplemental education appropriation filed during the veto session (including money for community colleges), gained another Senate co-sponsor on Dec. 10, 2026. The bill remains in Senate Assignments; the veto session ended without a vote, and the 104th General Assembly ends Jan. 13, 2027.",
-  "itemType": "official statement",
-  "topics": [
-   "il-1"
+  "url": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-announces-workforce-initiative-with-google-to-expand-quantum-and-technology-career-opportunities",
+  "summary": "Gov. Pritzker announced $3 million in two-year Google.org funding for the Quantum Built in Illinois Talent (QBIT) initiative, administered by the Illinois Economic Development Corporation and coordinated by the Chicago Quantum Exchange, aiming to reach more than 18,800 students, educators and workers. City Colleges of Chicago is a subgrantee: it plans to expand AI training across its seven colleges and pilot introductory quantum and software development coursework, with a goal of training 8,400 learners over two years. Chicago State University and IMSA are also subgrantees.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "City Colleges of Chicago"
   ],
-  "bills": [
-   "SB4248"
-  ],
-  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-11",
+  "dateCaptured": "2026-12-14",
   "tier": 1
  },
  {
@@ -105,6 +165,26 @@
   "tier": 1
  },
  {
+  "id": "ccdaily-20261209-farm-bill-community-college-grant",
+  "headline": "Washington Watch: Hope for a new Farm Bill grant program",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-09",
+  "url": "https://www.ccdaily.com/2026/12/washington-watch-hope-for-a-new-farm-bill-grant-program/",
+  "summary": "House and Senate Agriculture Committee leaders released negotiated text of a five-year Farm Bill reauthorization that would authorize a $20 million competitive grant program for community colleges and area career and technical schools to build agriculture workforce training, with priority for colleges partnered with local employers. It would also have USDA guide states on telling Federal Work-Study students they may qualify for SNAP. The House passed its version in April and the Senate committee in September; the column says it was unclear whether the grant program would ride on the year-end spending law.",
+  "itemType": "news report",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-14",
+  "tier": 1
+ },
+ {
   "id": "floridian-20261209-bill-reverting-accreditation-overhaul",
   "headline": "Frederica Wilson Introduces Bill Reverting Education Department's Accreditation Overhaul",
   "outlet": "The Floridian",
@@ -125,24 +205,22 @@
   "tier": 3
  },
  {
-  "id": "congress-20261208-hr11269-referred-education-workforce",
-  "headline": "H.R. 11269: Referred to the House Committee on Education and Workforce",
-  "outlet": "Congress (govinfo)",
+  "id": "ccctu-20261208-new-ccc-contract-ratified",
+  "headline": "New City Colleges Contract Ratified and Now in Effect",
+  "outlet": "Cook County College Teachers Union, Local 1600",
   "pubDate": "2026-12-08",
-  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11269",
-  "summary": "H.R. 11269, the Quality Higher Education Act of 2026, was introduced in the U.S. House on Dec. 8 and referred the same day to the Committee on Education and Workforce. It concerns federal standards for college accreditors.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-7"
+  "url": "https://www.ccctu.org/post/new-city-colleges-contract-ratified-and-now-in-effect",
+  "summary": "The union reports that the City Colleges of Chicago Board of Trustees ratified a new four-year contract for faculty and professional staff at its December meeting, after a membership ratification vote. The post lists annual raises in each year, higher starting salaries, unchanged health insurance contributions, a joint committee on the use of artificial intelligence, a task force on free developmental education, expanded parental leave and a Monday start to the academic year. The agreement follows the tentative deal reached Oct. 19, the morning a strike was set to begin.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "City Colleges of Chicago"
   ],
-  "bills": [
-   "H.R. 11269"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
+  "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-13",
-  "tier": 1
+  "dateCaptured": "2026-12-09",
+  "tier": 2
  },
  {
   "id": "wjournal-20261208-politics-aint-beanbag",
@@ -163,22 +241,24 @@
   "tier": 2
  },
  {
-  "id": "ccctu-20261208-new-ccc-contract-ratified",
-  "headline": "New City Colleges Contract Ratified and Now in Effect",
-  "outlet": "Cook County College Teachers Union, Local 1600",
+  "id": "congress-20261208-hr11269-referred-education-workforce",
+  "headline": "H.R. 11269: Referred to the House Committee on Education and Workforce",
+  "outlet": "Congress (govinfo)",
   "pubDate": "2026-12-08",
-  "url": "https://www.ccctu.org/post/new-city-colleges-contract-ratified-and-now-in-effect",
-  "summary": "The union reports that the City Colleges of Chicago Board of Trustees ratified a new four-year contract for faculty and professional staff at its December meeting, after a membership ratification vote. The post lists annual raises in each year, higher starting salaries, unchanged health insurance contributions, a joint committee on the use of artificial intelligence, a task force on free developmental education, expanded parental leave and a Monday start to the academic year. The agreement follows the tentative deal reached Oct. 19, the morning a strike was set to begin.",
-  "itemType": "press release",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "City Colleges of Chicago"
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11269",
+  "summary": "H.R. 11269, the Quality Higher Education Act of 2026, was introduced in the U.S. House on Dec. 8 and referred the same day to the Committee on Education and Workforce. It concerns federal standards for college accreditors.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-7"
   ],
-  "mentionsLocal1600": true,
+  "bills": [
+   "H.R. 11269"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-09",
-  "tier": 2
+  "dateCaptured": "2026-12-13",
+  "tier": 1
  },
  {
   "id": "suntimes-20261204-cps-layoffs-session-ends-funding",
@@ -216,6 +296,26 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-09",
+  "tier": 3
+ },
+ {
+  "id": "bgov-20261203-ai-safety-monitors-labs-bill",
+  "headline": "Schiff Unveils Legislation to Require AI Safety Monitors at Labs",
+  "outlet": "Bloomberg Government",
+  "pubDate": "2026-12-03",
+  "url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs",
+  "summary": "Bloomberg Government reports on a Senate bill, the MONITOR Act, that would require AI developers to use independent safety monitors and to file plans with the government for preventing harm from their models. The bill would also create an AI Assurance Office in the Commerce Department to register monitors and enforce the law; no bill number was given.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-06",
   "tier": 3
  },
  {
@@ -257,59 +357,46 @@
   "tier": 1
  },
  {
-  "id": "bgov-20261203-ai-safety-monitors-labs-bill",
-  "headline": "Schiff Unveils Legislation to Require AI Safety Monitors at Labs",
-  "outlet": "Bloomberg Government",
-  "pubDate": "2026-12-03",
-  "url": "https://news.bgov.com/bloomberg-government-news/schiff-unveils-legislation-to-require-ai-safety-monitors-at-labs",
-  "summary": "Bloomberg Government reports on a Senate bill, the MONITOR Act, that would require AI developers to use independent safety monitors and to file plans with the government for preventing harm from their models. The bill would also create an AI Assurance Office in the Commerce Department to register monitors and enforce the law; no bill number was given.",
+  "id": "suntimes-20261202-lawmakers-push-school-funding-veto",
+  "headline": "Some Illinois lawmakers are pushing to increase funding for schools during veto session. Here's what to know.",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/education/2026/12/02/some-illinois-lawmakers-are-pushing-to-increase-funding-for-schools-during-veto-session-what-to-know",
+  "summary": "Explains a supplemental budget bill filed during the fall veto session that would add about $660 million in state education funding this year. Most of the money would go to K-12 evidence-based funding, school transportation mandates and the new early childhood department, with the rest for public universities and need-based college financial aid. Much of the article focuses on the Chicago Public Schools budget gap.",
   "itemType": "news report",
   "topics": [
-   "fed-5"
+   "il-1"
   ],
-  "bills": [],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 1
+ },
+ {
+  "id": "capfax-20261202-its-just-a-bill-hb2565-sb4248",
+  "headline": "It's just a bill",
+  "outlet": "Capitol Fax",
+  "pubDate": "2026-12-02",
+  "url": "https://capitolfax.com/2026/12/02/it%E2%80%99s-just-a-bill-371/",
+  "summary": "Capitol Fax's daily bills roundup describes a newly filed Senate bill (SB4248) for a $660 million education funding package that would include $120 million for higher education, with $20 million of it for community colleges. The same roundup carries an op-ed by IEDC chairman John Atkinson arguing against advancing HB2565, the striking-workers unemployment bill, outside the agreed-bill process.",
+  "itemType": "news report",
+  "topics": [
+   "il-1",
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
   "colleges": [
    "statewide"
   ],
   "mentionsLocal1600": false,
-  "paywall": true,
-  "dateCaptured": "2026-12-06",
-  "tier": 3
- },
- {
-  "id": "trib-20261202-union-calls-stephens-resign-triton",
-  "headline": "Teachers union calls for Mark Stephens to resign from Triton College board",
-  "outlet": "Chicago Tribune (via Yahoo News)",
-  "pubDate": "2026-12-02",
-  "url": "https://www.yahoo.com/news/politics/articles/teachers-union-calls-mark-stephens-202400744.html",
-  "summary": "Reports that the Cook County College Teachers Union called on Triton College trustee Mark Stephens to resign after he pleaded guilty in October to felony drug possession and received two years of probation. Stephens left the board chairmanship in September but remains a trustee; he and the college did not immediately comment.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
-  ],
-  "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-03",
-  "tier": 3
- },
- {
-  "id": "suntimes-20261202-triton-trustee-calls-stephens-resign",
-  "headline": "Triton College board member calls on Mark Stephens to resign: 'You've been an embarrassment enough'",
-  "outlet": "Chicago Sun-Times",
-  "pubDate": "2026-12-02",
-  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/02/triton-college-mark-stephens-tracy-jennings-drug-case-mchenry-county-rosemont",
-  "summary": "Reports that Triton College trustee Mark Stephens pleaded guilty in McHenry County to felony drug possession from a July 31 arrest and received two years of probation. He stepped down as board chair in September but remains a trustee and did not file for re-election; two fellow trustees and the Cook County College Teachers Union, which represents Triton faculty and staff, have said he should resign.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
-  ],
-  "mentionsLocal1600": true,
-  "paywall": false,
-  "dateCaptured": "2026-12-03",
+  "dateCaptured": "2026-12-05",
   "tier": 1
  },
  {
@@ -328,26 +415,6 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-03",
-  "tier": 1
- },
- {
-  "id": "suntimes-20261202-lawmakers-push-school-funding-veto",
-  "headline": "Some Illinois lawmakers are pushing to increase funding for schools during veto session. Here's what to know.",
-  "outlet": "Chicago Sun-Times",
-  "pubDate": "2026-12-02",
-  "url": "https://chicago.suntimes.com/education/2026/12/02/some-illinois-lawmakers-are-pushing-to-increase-funding-for-schools-during-veto-session-what-to-know",
-  "summary": "Explains a supplemental budget bill filed during the fall veto session that would add about $660 million in state education funding this year. Most of the money would go to K-12 evidence-based funding, school transportation mandates and the new early childhood department, with the rest for public universities and need-based college financial aid. Much of the article focuses on the Chicago Public Schools budget gap.",
-  "itemType": "news report",
-  "topics": [
-   "il-1"
-  ],
-  "bills": [
-   "SB4248"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-09",
   "tier": 1
  },
  {
@@ -389,47 +456,39 @@
   "tier": 2
  },
  {
-  "id": "capfax-20261202-its-just-a-bill-hb2565-sb4248",
-  "headline": "It's just a bill",
-  "outlet": "Capitol Fax",
+  "id": "suntimes-20261202-triton-trustee-calls-stephens-resign",
+  "headline": "Triton College board member calls on Mark Stephens to resign: 'You've been an embarrassment enough'",
+  "outlet": "Chicago Sun-Times",
   "pubDate": "2026-12-02",
-  "url": "https://capitolfax.com/2026/12/02/it%E2%80%99s-just-a-bill-371/",
-  "summary": "Capitol Fax's daily bills roundup describes a newly filed Senate bill (SB4248) for a $660 million education funding package that would include $120 million for higher education, with $20 million of it for community colleges. The same roundup carries an op-ed by IEDC chairman John Atkinson arguing against advancing HB2565, the striking-workers unemployment bill, outside the agreed-bill process.",
+  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/02/triton-college-mark-stephens-tracy-jennings-drug-case-mchenry-county-rosemont",
+  "summary": "Reports that Triton College trustee Mark Stephens pleaded guilty in McHenry County to felony drug possession from a July 31 arrest and received two years of probation. He stepped down as board chair in September but remains a trustee and did not file for re-election; two fellow trustees and the Cook County College Teachers Union, which represents Triton faculty and staff, have said he should resign.",
   "itemType": "news report",
-  "topics": [
-   "il-1",
-   "il-9"
-  ],
-  "bills": [
-   "HB2565"
-  ],
+  "topics": [],
+  "bills": [],
   "colleges": [
-   "statewide"
+   "Triton College"
   ],
-  "mentionsLocal1600": false,
+  "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-05",
+  "dateCaptured": "2026-12-03",
   "tier": 1
  },
  {
-  "id": "tpp-20261201-november-us-tech-policy-roundup",
-  "headline": "November 2026 US Tech Policy Roundup",
-  "outlet": "Tech Policy Press",
-  "pubDate": "2026-12-01",
-  "url": "https://techpolicy.press/november-2026-us-tech-policy-roundup",
-  "summary": "The monthly roundup reports that the House FRONTIER Act (H.R. 9925) is being reworked so it would preempt only weaker state AI laws and add incident-reporting and audit requirements. It also describes the outline of a planned bipartisan SAFE AI Act and lists AI bills introduced in November, including the RSI Safety Act (H.R. 11157).",
+  "id": "trib-20261202-union-calls-stephens-resign-triton",
+  "headline": "Teachers union calls for Mark Stephens to resign from Triton College board",
+  "outlet": "Chicago Tribune (via Yahoo News)",
+  "pubDate": "2026-12-02",
+  "url": "https://www.yahoo.com/news/politics/articles/teachers-union-calls-mark-stephens-202400744.html",
+  "summary": "Reports that the Cook County College Teachers Union called on Triton College trustee Mark Stephens to resign after he pleaded guilty in October to felony drug possession and received two years of probation. Stephens left the board chairmanship in September but remains a trustee; he and the college did not immediately comment.",
   "itemType": "news report",
-  "topics": [
-   "fed-5"
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
   ],
-  "bills": [
-   "H.R. 9925",
-   "H.R. 11157"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
+  "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-09",
+  "dateCaptured": "2026-12-03",
   "tier": 3
  },
  {
@@ -445,6 +504,27 @@
   ],
   "bills": [
    "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 3
+ },
+ {
+  "id": "tpp-20261201-november-us-tech-policy-roundup",
+  "headline": "November 2026 US Tech Policy Roundup",
+  "outlet": "Tech Policy Press",
+  "pubDate": "2026-12-01",
+  "url": "https://techpolicy.press/november-2026-us-tech-policy-roundup",
+  "summary": "The monthly roundup reports that the House FRONTIER Act (H.R. 9925) is being reworked so it would preempt only weaker state AI laws and add incident-reporting and audit requirements. It also describes the outline of a planned bipartisan SAFE AI Act and lists AI bills introduced in November, including the RSI Safety Act (H.R. 11157).",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "H.R. 9925",
+   "H.R. 11157"
   ],
   "colleges": [],
   "mentionsLocal1600": false,
@@ -618,6 +698,24 @@
   "tier": 3
  },
  {
+  "id": "ccc-20261123-plan-commission-washington-park-campus",
+  "headline": "Plan Commission approves Washington Park campus",
+  "outlet": "City Colleges of Chicago",
+  "pubDate": "2026-11-23",
+  "url": "https://colleges.ccc.edu/2026/11/23/plan-commission-approves-washington-park-campus/",
+  "summary": "City Colleges reports that the Chicago Plan Commission approved a multi-building development at 370 E. Garfield Blvd. in Washington Park, planned with the University of Chicago and UChicago Medicine. The plan includes a four-story, roughly 50,000-square-foot Malcolm X College South Campus building alongside a clinical laboratory and a parking structure. The post does not give a cost or construction timeline.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Malcolm X College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-04",
+  "tier": 1
+ },
+ {
   "id": "ir-20261123-governors-press-congress-ai-framework",
   "headline": "Federal AI Framework: Why Governors Are Pressing Congress Now",
   "outlet": "Intelligence Report",
@@ -636,24 +734,6 @@
   "paywall": false,
   "dateCaptured": "2026-11-30",
   "tier": 3
- },
- {
-  "id": "ccc-20261123-plan-commission-washington-park-campus",
-  "headline": "Plan Commission approves Washington Park campus",
-  "outlet": "City Colleges of Chicago",
-  "pubDate": "2026-11-23",
-  "url": "https://colleges.ccc.edu/2026/11/23/plan-commission-approves-washington-park-campus/",
-  "summary": "City Colleges reports that the Chicago Plan Commission approved a multi-building development at 370 E. Garfield Blvd. in Washington Park, planned with the University of Chicago and UChicago Medicine. The plan includes a four-story, roughly 50,000-square-foot Malcolm X College South Campus building alongside a clinical laboratory and a parking structure. The post does not give a cost or construction timeline.",
-  "itemType": "press release",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Malcolm X College"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-04",
-  "tier": 1
  },
  {
   "id": "ace-20261123-urge-congress-complete-fy2027-spending-bills",
@@ -698,13 +778,13 @@
   "tier": 1
  },
  {
-  "id": "ilga-20261120-hb2565-added-co-sponsor",
-  "headline": "HB2565: Added Co-Sponsor (after Nov. 17 return to House 2nd Reading calendar)",
-  "outlet": "Illinois General Assembly",
+  "id": "abc7-20261120-house-vote-striking-workers-unemployment",
+  "headline": "Illinois House to vote on bill allowing striking workers to receive unemployment benefits",
+  "outlet": "ABC7 Chicago",
   "pubDate": "2026-11-20",
-  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
-  "summary": "The bill, which would change how the Unemployment Insurance Act treats workers in a labor dispute, moved again during veto session. On Nov. 17 the House Rules Committee approved it for consideration, returned it to the 2nd Reading calendar and recommended adopting House Floor Amendment No. 2, so it is now eligible for a House floor vote; a co-sponsor was added Nov. 20.",
-  "itemType": "official statement",
+  "url": "https://abc7chicago.com/post/illinois-house-vote-bill-allowing-striking-workers-receive-unemployment-benefits-dont-support/20060848/",
+  "summary": "The Illinois House is expected to vote on a bill that would let striking workers collect unemployment insurance once a strike lasts more than two weeks; the description matches HB2565. The report lays out the arguments of supporters and of manufacturing and retail groups over cost and strike length, and notes the bill would go to the Senate in January if it passes the House.",
+  "itemType": "news report",
   "topics": [
    "il-9"
   ],
@@ -716,7 +796,7 @@
   ],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-11-21",
+  "dateCaptured": "2026-11-22",
   "tier": 1
  },
  {
@@ -740,13 +820,13 @@
   "tier": 1
  },
  {
-  "id": "abc7-20261120-house-vote-striking-workers-unemployment",
-  "headline": "Illinois House to vote on bill allowing striking workers to receive unemployment benefits",
-  "outlet": "ABC7 Chicago",
+  "id": "ilga-20261120-hb2565-added-co-sponsor",
+  "headline": "HB2565: Added Co-Sponsor (after Nov. 17 return to House 2nd Reading calendar)",
+  "outlet": "Illinois General Assembly",
   "pubDate": "2026-11-20",
-  "url": "https://abc7chicago.com/post/illinois-house-vote-bill-allowing-striking-workers-receive-unemployment-benefits-dont-support/20060848/",
-  "summary": "The Illinois House is expected to vote on a bill that would let striking workers collect unemployment insurance once a strike lasts more than two weeks; the description matches HB2565. The report lays out the arguments of supporters and of manufacturing and retail groups over cost and strike length, and notes the bill would go to the Senate in January if it passes the House.",
-  "itemType": "news report",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "summary": "The bill, which would change how the Unemployment Insurance Act treats workers in a labor dispute, moved again during veto session. On Nov. 17 the House Rules Committee approved it for consideration, returned it to the 2nd Reading calendar and recommended adopting House Floor Amendment No. 2, so it is now eligible for a House floor vote; a co-sponsor was added Nov. 20.",
+  "itemType": "official statement",
   "topics": [
    "il-9"
   ],
@@ -758,8 +838,28 @@
   ],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-11-22",
+  "dateCaptured": "2026-11-21",
   "tier": 1
+ },
+ {
+  "id": "bgov-20261119-ai-safety-framework-bill-teased",
+  "headline": "AI Safety Framework Bill Teased by Bipartisan House Lawmakers",
+  "outlet": "Bloomberg Government",
+  "pubDate": "2026-11-19",
+  "url": "https://news.bgov.com/bloomberg-government-news/ai-safety-framework-bill-teased-by-bipartisan-house-lawmakers",
+  "summary": "Three House members from both parties previewed a broad AI proposal, the SAFE AI Act, that would set federal safety baselines for AI companies, require them to report failures, and clarify liability for foreseeable harms. The article describes the measure as not yet formally introduced.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-03",
+  "tier": 3
  },
  {
   "id": "ilga-20261119-hb5236-alternate-co-sponsor",
@@ -826,68 +926,6 @@
   "tier": 1
  },
  {
-  "id": "bgov-20261119-ai-safety-framework-bill-teased",
-  "headline": "AI Safety Framework Bill Teased by Bipartisan House Lawmakers",
-  "outlet": "Bloomberg Government",
-  "pubDate": "2026-11-19",
-  "url": "https://news.bgov.com/bloomberg-government-news/ai-safety-framework-bill-teased-by-bipartisan-house-lawmakers",
-  "summary": "Three House members from both parties previewed a broad AI proposal, the SAFE AI Act, that would set federal safety baselines for AI companies, require them to report failures, and clarify liability for foreseeable harms. The article describes the measure as not yet formally introduced.",
-  "itemType": "news report",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": true,
-  "dateCaptured": "2026-12-03",
-  "tier": 3
- },
- {
-  "id": "tci-20261118-durbin-borrower-bill-of-rights",
-  "headline": "Durbin's Student Loan Borrower Bill Of Rights: What It Would Change For Borrowers",
-  "outlet": "The College Investor",
-  "pubDate": "2026-11-18",
-  "url": "https://thecollegeinvestor.com/92694/durbin-student-loan-borrower-bill-of-rights/",
-  "summary": "The article explains the Student Loan Borrower Bill of Rights, which Sen. Durbin and 11 Democratic cosponsors reintroduced in the Senate in November 2026. It describes proposed servicing standards for federal and private loans, including rules on how payments are applied, removing a default from credit records once it is resolved, and discharging private loans when a borrower dies or becomes disabled.",
-  "itemType": "news report",
-  "topics": [
-   "fed-1"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-23",
-  "tier": 3
- },
- {
-  "id": "durbin-20261118-student-loan-borrower-bill-of-rights",
-  "headline": "Durbin Reintroduces Legislation To Protect Student Loan Borrowers",
-  "outlet": "Office of Sen. Dick Durbin",
-  "pubDate": "2026-11-18",
-  "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-reintroduces-legislation-to-protect-student-loan-borrowers",
-  "summary": "The release announces the reintroduction in the Senate of the Student Loan Borrower Bill of Rights. The bill would set uniform servicing and disclosure rules for federal and private student loans, standardize how payments are applied across loans, and let borrowers take servicers to court rather than arbitration.",
-  "itemType": "press release",
-  "topics": [
-   "fed-1"
-  ],
-  "bills": [
-   "S. 5767"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-21",
-  "tier": 1
- },
- {
   "id": "crs-20261118-taxing-ai-alternative-approaches",
   "headline": "Taxing AI: Alternative Approaches",
   "outlet": "Congressional Research Service",
@@ -932,6 +970,48 @@
   "tier": 3
  },
  {
+  "id": "durbin-20261118-student-loan-borrower-bill-of-rights",
+  "headline": "Durbin Reintroduces Legislation To Protect Student Loan Borrowers",
+  "outlet": "Office of Sen. Dick Durbin",
+  "pubDate": "2026-11-18",
+  "url": "https://www.durbin.senate.gov/newsroom/press-releases/durbin-reintroduces-legislation-to-protect-student-loan-borrowers",
+  "summary": "The release announces the reintroduction in the Senate of the Student Loan Borrower Bill of Rights. The bill would set uniform servicing and disclosure rules for federal and private student loans, standardize how payments are applied across loans, and let borrowers take servicers to court rather than arbitration.",
+  "itemType": "press release",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [
+   "S. 5767"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-21",
+  "tier": 1
+ },
+ {
+  "id": "tci-20261118-durbin-borrower-bill-of-rights",
+  "headline": "Durbin's Student Loan Borrower Bill Of Rights: What It Would Change For Borrowers",
+  "outlet": "The College Investor",
+  "pubDate": "2026-11-18",
+  "url": "https://thecollegeinvestor.com/92694/durbin-student-loan-borrower-bill-of-rights/",
+  "summary": "The article explains the Student Loan Borrower Bill of Rights, which Sen. Durbin and 11 Democratic cosponsors reintroduced in the Senate in November 2026. It describes proposed servicing standards for federal and private loans, including rules on how payments are applied, removing a default from credit records once it is resolved, and discharging private loans when a borrower dies or becomes disabled.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-23",
+  "tier": 3
+ },
+ {
   "id": "capfax-20261118-its-just-a-bill-hb2565",
   "headline": "It's just a bill",
   "outlet": "Capitol Fax",
@@ -952,24 +1032,6 @@
   "paywall": false,
   "dateCaptured": "2026-11-22",
   "tier": 1
- },
- {
-  "id": "hwh-20261117-psc-students-pioneer-book-bundle",
-  "headline": "Prairie State students call for changes to Pioneer Book Bundle",
-  "outlet": "Harvey World Herald",
-  "pubDate": "2026-11-17",
-  "url": "https://harveyworld.org/articles/education-youth/prairie-state-students-call-for-changes-to-pioneer-book-bundle/",
-  "summary": "At Prairie State College's Oct. 27 board meeting, the student trustee presented survey results on the college's automatic course-materials bundle, with students reporting trouble opting out and paying for materials some courses don't use. Administrators said ending the bundle would raise costs but they are open to changes. The board also approved a tentative 2026 property tax levy, with final levy action expected in December.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Prairie State College"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-22",
-  "tier": 2
  },
  {
   "id": "edweek-20261117-senate-gop-steady-education-funding",
@@ -993,15 +1055,35 @@
   "tier": 3
  },
  {
-  "id": "crowell-20261117-ai-legislation-new-congress",
-  "headline": "Priorities and Prospects for AI Legislation in the New Congress",
-  "outlet": "Crowell & Moring LLP",
+  "id": "hwh-20261117-psc-students-pioneer-book-bundle",
+  "headline": "Prairie State students call for changes to Pioneer Book Bundle",
+  "outlet": "Harvey World Herald",
   "pubDate": "2026-11-17",
-  "url": "https://www.crowell.com/en/insights/client-alerts/priorities-and-prospects-for-ai-legislation-in-the-new-congress",
-  "summary": "This law-firm client alert looks at the federal AI bills likely to come up when Democrats take control of the 120th Congress. It lists data centers, frontier-model safety, cybersecurity, worker protections, civil rights and national security, and says divided government leaves the scope and timing of any law uncertain. It also notes that a data center bill advanced in the Senate on Nov. 9 and that AI chip export provisions could be attached to the defense authorization bill during the lame-duck session.",
+  "url": "https://harveyworld.org/articles/education-youth/prairie-state-students-call-for-changes-to-pioneer-book-bundle/",
+  "summary": "At Prairie State College's Oct. 27 board meeting, the student trustee presented survey results on the college's automatic course-materials bundle, with students reporting trouble opting out and paying for materials some courses don't use. Administrators said ending the bundle would raise costs but they are open to changes. The board also approved a tentative 2026 property tax levy, with final levy action expected in December.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Prairie State College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-22",
+  "tier": 2
+ },
+ {
+  "id": "bhfs-20261117-post-midterm-education",
+  "headline": "Post-Midterm Elections: State of Play in Education",
+  "outlet": "Brownstein Hyatt Farber Schreck",
+  "pubDate": "2026-11-17",
+  "url": "https://www.bhfs.com/insight/post-midterm-elections-state-of-play-in-education/",
+  "summary": "This policy-firm alert expects little work in the lame-duck session and more short-term funding extensions after the Dec. 11 deadline. It says the larger appropriations decisions will likely wait for the Democratic-led Congress next year. It identifies Pell Grants, where a projected $17 billion FY2027 shortfall competes with calls for a larger maximum award, and the 2025 federal loan limits as likely higher-education fights, with veto power and the Senate's 60-vote threshold limiting what can pass.",
   "itemType": "new webpage",
   "topics": [
-   "fed-5"
+   "fed-7",
+   "fed-2",
+   "fed-1"
   ],
   "bills": [],
   "colleges": [
@@ -1036,17 +1118,15 @@
   "tier": 1
  },
  {
-  "id": "bhfs-20261117-post-midterm-education",
-  "headline": "Post-Midterm Elections: State of Play in Education",
-  "outlet": "Brownstein Hyatt Farber Schreck",
+  "id": "crowell-20261117-ai-legislation-new-congress",
+  "headline": "Priorities and Prospects for AI Legislation in the New Congress",
+  "outlet": "Crowell & Moring LLP",
   "pubDate": "2026-11-17",
-  "url": "https://www.bhfs.com/insight/post-midterm-elections-state-of-play-in-education/",
-  "summary": "This policy-firm alert expects little work in the lame-duck session and more short-term funding extensions after the Dec. 11 deadline. It says the larger appropriations decisions will likely wait for the Democratic-led Congress next year. It identifies Pell Grants, where a projected $17 billion FY2027 shortfall competes with calls for a larger maximum award, and the 2025 federal loan limits as likely higher-education fights, with veto power and the Senate's 60-vote threshold limiting what can pass.",
+  "url": "https://www.crowell.com/en/insights/client-alerts/priorities-and-prospects-for-ai-legislation-in-the-new-congress",
+  "summary": "This law-firm client alert looks at the federal AI bills likely to come up when Democrats take control of the 120th Congress. It lists data centers, frontier-model safety, cybersecurity, worker protections, civil rights and national security, and says divided government leaves the scope and timing of any law uncertain. It also notes that a data center bill advanced in the Senate on Nov. 9 and that AI chip export provisions could be attached to the defense authorization bill during the lame-duck session.",
   "itemType": "new webpage",
   "topics": [
-   "fed-7",
-   "fed-2",
-   "fed-1"
+   "fed-5"
   ],
   "bills": [],
   "colleges": [
