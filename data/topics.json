@@ -182,7 +182,9 @@
   "description": "Federal workforce training grants.",
   "colleges": "All 14 colleges",
   "bills": [
-   "H.R. 7148"
+   "H.R. 7148",
+   "H.R. 11332",
+   "H.R. 11270"
   ],
   "billNote": ""
  },

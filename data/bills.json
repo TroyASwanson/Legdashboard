@@ -697,5 +697,47 @@
   "effect": "State Universities Retirement System (SURS) members and retirees at all 14 colleges.",
   "nextStep": "Expires when the 104th General Assembly ends on Jan. 13, 2027 unless it moves; a new bill is expected in the 105th.",
   "nextDate": ""
+ },
+ {
+  "number": "H.R. 11332",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Skilled Workforce Act",
+  "status": "In House Ways and Means Committee",
+  "lastAction": "Referred to the House Committee on Ways and Means",
+  "lastActionDate": "2026-12-10",
+  "committee": "House Ways and Means",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11332",
+  "topics": [
+   "fed-4"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would create a 30 percent federal investment tax credit for projects that equip, expand or improve job-training facilities in high-demand fields such as advanced manufacturing, energy, construction and transportation. Projects at community colleges, career and technical schools, public high schools and state workforce programs could qualify. Total credits would be capped at $500 million, with no more than $400 million for projects that do not involve certain rural, low-income or tribal K-12 schools.",
+  "changes": "",
+  "effect": "Projects at public community colleges, which would include the 14 colleges.",
+  "nextStep": "A hearing or markup in the House Ways and Means Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "H.R. 11270",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Farm, Food, and National Security Act of 2026 (Farm Bill)",
+  "status": "On the Senate floor",
+  "lastAction": "Senate invoked cloture on the motion to proceed, 83-6",
+  "lastActionDate": "2026-12-14",
+  "committee": "",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "topics": [
+   "fed-4"
+  ],
+  "isNew": true,
+  "step": 5,
+  "summary": "A five-year reauthorization of federal farm, food and rural programs. The negotiated text includes a new $20 million competitive grant program for community colleges and career and technical schools to build agriculture and natural resources training, covering equipment, faculty development and work-based learning.",
+  "changes": "",
+  "effect": "Community colleges could compete for the new grants; the program is not specific to Illinois.",
+  "nextStep": "More procedural votes and a final Senate vote, possibly as soon as Dec. 17; if the Senate passes it unchanged, it goes to the president.",
+  "nextDate": ""
  }
 ]
