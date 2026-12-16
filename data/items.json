@@ -1,5 +1,81 @@
 [
  {
+  "id": "blockclub-20261215-washington-park-health-campus-zoning",
+  "headline": "Lakeview High-Rise, Washington Park Health Campus OK'd By Zoning Committee",
+  "outlet": "Block Club Chicago",
+  "pubDate": "2026-12-15",
+  "url": "https://blockclubchicago.org/2026/12/15/lakeview-high-rise-washington-park-health-campus-okd-by-zoning-committee/",
+  "summary": "Block Club reports that the City Council's zoning committee approved the Washington Park health campus, along with an unrelated Lakeview high-rise. City Colleges has said the campus, planned with the University of Chicago and UChicago Medicine, would include a Malcolm X College South Campus building of about 50,000 square feet. The Plan Commission approved it in November. The article could not be opened, so this summary relies on its headline and on City Colleges' Nov. 23 post.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Malcolm X College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 1
+ },
+ {
+  "id": "capfax-20261215-pritzker-ai-companies-liable-damages",
+  "headline": "Pritzker on AI companies: 'We're going to have to hold' them liable for damages",
+  "outlet": "Capitol Fax",
+  "pubDate": "2026-12-15",
+  "url": "https://capitolfax.com/2026/12/15/pritzker-on-ai-companies-%E2%80%98we%E2%80%99re-going-to-have-to-hold%E2%80%99-them-liable-for-damages/",
+  "summary": "Capitol Fax reports that Gov. JB Pritzker, asked about his state AI Cabinet in a Dec. 14 News-Gazette interview, said Illinois should look seriously at making AI companies liable for damage their products cause, which current law does not do. The post compares this with the Artificial Intelligence Safety Measures Act, signed in July, which requires developers with at least $500 million in annual revenue to publish and follow safety plans. Penalties under that law are $1 million for a first violation and $3 million for later ones. No liability bill is named; the next General Assembly is sworn in Jan. 13.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 1
+ },
+ {
+  "id": "edworkforce-20261215-hearing-workforce-pell",
+  "headline": "Owens to Hold Hearing on Workforce Pell—Tomorrow at 10:15",
+  "outlet": "House Committee on Education and Workforce (via EIN Presswire)",
+  "pubDate": "2026-12-15",
+  "url": "https://www.einpresswire.com/article/962756849/owens-to-hold-hearing-on-workforce-pell-tomorrow-at-10-15",
+  "summary": "The House higher education subcommittee scheduled a hearing on Workforce Pell for Dec. 16 at 10:15 a.m. Eastern, livestreamed on the committee's YouTube page. Witnesses are the president of the North Carolina Community College System, Indiana's workforce development commissioner, New America's community colleges director and the CEO of HCM Strategists. Workforce Pell extends Pell Grants to short-term job training programs.",
+  "itemType": "press release",
+  "topics": [
+   "fed-2",
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 3
+ },
+ {
+  "id": "ihe-20261215-ed-plans-changes-merger-regs",
+  "headline": "In 2027, ED Plans Changes to Merger Regs, Other Topics",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-15",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/15/2027-ed-plans-changes-merger-regs-other-topics",
+  "summary": "The Education Department will form a negotiated rulemaking committee, called REFORM, to rewrite rules on college mergers, ownership changes and closures and to cut requirements it says raise costs for colleges. The panel will also take up student aid integrity and technical edits to rules on new loan limits and student outcome measures. It meets Feb. 22-26 and March 22-25, with subcommittees on mergers and on campus hazing rules. Nominations for negotiators are due Jan. 4.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7",
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 1
+ },
+ {
   "id": "mvcc-20261215-special-meeting-trustee-vacancy",
   "headline": "Special Meeting Agenda, December 15, 2026 (trustee appointment)",
   "outlet": "Moraine Valley Community College",
@@ -36,42 +112,44 @@
   "tier": 1
  },
  {
-  "id": "suntimes-20261214-stephens-resigns-triton-board",
-  "headline": "Mark Stephens resigns from Triton College board amid pressure over drug arrest, guilty plea",
-  "outlet": "Chicago Sun-Times",
-  "pubDate": "2026-12-14",
-  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/14/mark-stephens-resigns-triton-college-board-drug-case-rosemont",
-  "summary": "Reports that Triton College announced trustee Mark Stephens's resignation from its elected board, effective Dec. 14. He had left the chairmanship earlier this year after a July drug arrest but kept his seat, and later pleaded guilty to felony possession and received two years of probation. The Cook County College Teachers Union, which represents Triton faculty and staff and had asked him to step down, welcomed the move. His attorney had no immediate comment, and the article does not say how the seat will be filled.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
-  ],
-  "mentionsLocal1600": true,
-  "paywall": false,
-  "dateCaptured": "2026-12-15",
-  "tier": 1
- },
- {
-  "id": "ihe-20261214-congress-blocks-omb-grant-rule",
-  "headline": "Congress Blocks OMB Grant Rule Again",
-  "outlet": "Inside Higher Ed",
-  "pubDate": "2026-12-14",
-  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/congress-blocks-omb-grant-rule-again",
-  "summary": "The stopgap funding law signed Dec. 12, which runs through March 19, bars the administration from finalizing a White House budget office rule on federal grants. The rule would give political appointees the main say over who receives grants and let agencies withdraw money after an award is made. Congress first delayed it in September. The proposal drew thousands of public comments and criticism from both parties and higher education groups.",
+  "id": "thehill-20261215-senate-democrats-tax-ai-data-centers",
+  "headline": "Senate Democrats unveil bill to tax AI data centers",
+  "outlet": "The Hill (via Yahoo News)",
+  "pubDate": "2026-12-15",
+  "url": "https://www.yahoo.com/news/politics/articles/senate-democrats-unveil-bill-tax-220030639.html",
+  "summary": "The Tax AI Data Centers Act, announced Dec. 15 in both chambers, would put a federal excise tax on electricity used by large AI data centers: 10 cents per kilowatt-hour above 20 megawatts of peak use and 20 cents above 500 megawatts. A Yale Budget Lab analysis done for the bill's lead office estimates it would raise about $441 billion over ten years. It taxes power use rather than AI tokens, so it differs from the token tax bills now before Congress. No bill number was available, and the 119th Congress ends Jan. 3.",
   "itemType": "news report",
   "topics": [
-   "fed-7"
+   "fed-6"
   ],
   "bills": [],
-  "colleges": [
-   "statewide"
-  ],
+  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-15",
-  "tier": 1
+  "dateCaptured": "2026-12-16",
+  "tier": 3
+ },
+ {
+  "id": "ace-20261214-congress-averts-shutdown-higher-ed-priorities",
+  "headline": "Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities",
+  "outlet": "American Council on Education",
+  "pubDate": "2026-12-14",
+  "url": "https://www.acenet.edu/News-Room/Pages/Congress-Averts-Shutdown.aspx",
+  "summary": "ACE reviews what is left for Congress after the stopgap funding law signed Dec. 12, which holds most agencies at current levels through March 19. Most fiscal 2027 decisions, including a projected Pell Grant shortfall, pass to the new Congress in January. The law keeps blocking the proposed White House overhaul of grant rules but does not address similar changes proposed by the Education Department. The Senate is expected to take up the Farm Bill this week; it includes $20 million a year for community college agricultural workforce grants.",
+  "itemType": "news report",
+  "topics": [
+   "fed-2",
+   "fed-4",
+   "fed-7"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 3
  },
  {
   "id": "ccctu-20261214-welcomes-resignation-stephens",
@@ -92,22 +170,40 @@
   "tier": 2
  },
  {
-  "id": "shawlocal-20261214-triton-trustee-resigns-plea",
-  "headline": "Triton College trustee, Rosemont mayor's brother, resigns following cocaine plea in McHenry County",
-  "outlet": "Shaw Local (Northwest Herald)",
+  "id": "ccdaily-20261214-dol-next-round-scctg-funding",
+  "headline": "DOL announces next round of SCCTG funding",
+  "outlet": "Community College Daily",
   "pubDate": "2026-12-14",
-  "url": "https://www.shawlocal.com/northwest-herald/2026/12/14/triton-college-trustee-rosemont-mayors-brother-resigns-following-cocaine-plea-in-mchenry-county/",
-  "summary": "Reports that Mark Stephens left the Triton College board on Dec. 14 after 35 years as a trustee. He pleaded guilty Oct. 22 to a Class 4 felony cocaine possession count and received two years of first-offender probation and 30 hours of public service; completing probation could clear the conviction. His term was due to end next year and he reportedly did not file for reelection. The article includes Local 1600's statement and comments from president Tony Johnston.",
+  "url": "https://www.ccdaily.com/2026/12/dol-announces-next-round-of-scctg-funding/",
+  "summary": "The U.S. Department of Labor opened a new $65 million round of Strengthening Community Colleges Training Grants on Dec. 14, the same total as last year. It expects to make about eight four-year awards of $4 million to $10 million each. Applicants must be consortia that include most of a state's community colleges, with a community college in the lead; colleges in states that won in the previous round cannot apply, and no state can receive more than one award. Applications are due Feb. 12.",
   "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
+  "topics": [
+   "fed-4"
   ],
-  "mentionsLocal1600": true,
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-15",
-  "tier": 3
+  "dateCaptured": "2026-12-16",
+  "tier": 1
+ },
+ {
+  "id": "ccdaily-20261214-ed-new-negotiated-rulemaking-committee",
+  "headline": "Washington Watch: ED to establish new 'negotiated rulemaking' committee",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-14",
+  "url": "https://www.ccdaily.com/2026/12/washington-watch-ed-to-establish-new-negotiated-rulemaking-committee/",
+  "summary": "The American Association of Community Colleges describes what the Education Department's new REFORM rulemaking committee could mean for two-year colleges. Topics include ownership changes and mergers, required disclosures, loan discharges, and revisions to this year's rules carrying out the 2025 budget law, which the article says could matter most to community colleges. Community colleges have no seat of their own and are grouped with four-year public institutions, an arrangement AACC has objected to. Nominations are due Jan. 4, and the committee meets in February and March 2027.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 1
  },
  {
   "id": "chroniclemedia-20261214-stephens-resigns-triton",
@@ -116,24 +212,6 @@
   "pubDate": "2026-12-14",
   "url": "https://chronicleillinois.com/government/stephens-resigns-from-triton-board/",
   "summary": "Reports that longtime Triton College trustee Mark Stephens submitted a resignation letter dated Dec. 14, effective that day. He joined the board in 1991 and chaired it from 1992 until September, when he gave up that post following a July 31 arrest. The article quotes Local 1600 president Tony Johnston and notes the union's request for an open process to fill the seat; it gives no timeline for a replacement.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
-  ],
-  "mentionsLocal1600": true,
-  "paywall": false,
-  "dateCaptured": "2026-12-15",
-  "tier": 3
- },
- {
-  "id": "trib-20261214-former-triton-chairman-resigns-board",
-  "headline": "Former chairman of Triton College resigns from board after drug charge",
-  "outlet": "Chicago Tribune (via Yahoo News)",
-  "pubDate": "2026-12-14",
-  "url": "https://www.yahoo.com/news/us/articles/former-chairman-triton-college-resigns-001200950.html",
-  "summary": "Reports that Mark Stephens resigned from the Triton College board on Dec. 14, after pleading guilty in October to a felony drug charge. He led the board for about 34 years and gave up the chairmanship in September. His sentence is two years of probation, 30 hours of community service and $3,875 in fees, and the case could be dismissed in 2028. The article notes that the Cook County College Teachers Union had called for his resignation, and it does not say how the seat will be filled.",
   "itemType": "news report",
   "topics": [],
   "bills": [],
@@ -168,6 +246,80 @@
   "tier": 1
  },
  {
+  "id": "ihe-20261214-congress-blocks-omb-grant-rule",
+  "headline": "Congress Blocks OMB Grant Rule Again",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-14",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/14/congress-blocks-omb-grant-rule-again",
+  "summary": "The stopgap funding law signed Dec. 12, which runs through March 19, bars the administration from finalizing a White House budget office rule on federal grants. The rule would give political appointees the main say over who receives grants and let agencies withdraw money after an award is made. Congress first delayed it in September. The proposal drew thousands of public comments and criticism from both parties and higher education groups.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 1
+ },
+ {
+  "id": "shawlocal-20261214-triton-trustee-resigns-plea",
+  "headline": "Triton College trustee, Rosemont mayor's brother, resigns following cocaine plea in McHenry County",
+  "outlet": "Shaw Local (Northwest Herald)",
+  "pubDate": "2026-12-14",
+  "url": "https://www.shawlocal.com/northwest-herald/2026/12/14/triton-college-trustee-rosemont-mayors-brother-resigns-following-cocaine-plea-in-mchenry-county/",
+  "summary": "Reports that Mark Stephens left the Triton College board on Dec. 14 after 35 years as a trustee. He pleaded guilty Oct. 22 to a Class 4 felony cocaine possession count and received two years of first-offender probation and 30 hours of public service; completing probation could clear the conviction. His term was due to end next year and he reportedly did not file for reelection. The article includes Local 1600's statement and comments from president Tony Johnston.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 3
+ },
+ {
+  "id": "suntimes-20261214-stephens-resigns-triton-board",
+  "headline": "Mark Stephens resigns from Triton College board amid pressure over drug arrest, guilty plea",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-14",
+  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/14/mark-stephens-resigns-triton-college-board-drug-case-rosemont",
+  "summary": "Reports that Triton College announced trustee Mark Stephens's resignation from its elected board, effective Dec. 14. He had left the chairmanship earlier this year after a July drug arrest but kept his seat, and later pleaded guilty to felony possession and received two years of probation. The Cook County College Teachers Union, which represents Triton faculty and staff and had asked him to step down, welcomed the move. His attorney had no immediate comment, and the article does not say how the seat will be filled.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 1
+ },
+ {
+  "id": "trib-20261214-former-triton-chairman-resigns-board",
+  "headline": "Former chairman of Triton College resigns from board after drug charge",
+  "outlet": "Chicago Tribune (via Yahoo News)",
+  "pubDate": "2026-12-14",
+  "url": "https://www.yahoo.com/news/us/articles/former-chairman-triton-college-resigns-001200950.html",
+  "summary": "Reports that Mark Stephens resigned from the Triton College board on Dec. 14, after pleading guilty in October to a felony drug charge. He led the board for about 34 years and gave up the chairmanship in September. His sentence is two years of probation, 30 hours of community service and $3,875 in fees, and the case could be dismissed in 2028. The article notes that the Cook County College Teachers Union had called for his resignation, and it does not say how the seat will be filled.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
+  ],
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 3
+ },
+ {
   "id": "aacc-20261211-washington-watch-weekly",
   "headline": "Washington Watch Weekly, December 11, 2026",
   "outlet": "American Association of Community Colleges",
@@ -192,26 +344,6 @@
   "tier": 3
  },
  {
-  "id": "wbez-20261211-anthropic-campaign-money-illinois",
-  "headline": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
-  "outlet": "WBEZ Chicago (Chicago Sun-Times Watchdogs)",
-  "pubDate": "2026-12-11",
-  "url": "https://www.wbez.org/politics/2026/12/11/anthropic-artificial-intelligence-claude-illinois-legislators-don-harmon-chris-welch-kwame-raoul-campaign-contributions-regulation",
-  "summary": "A Sun-Times Watchdogs report, republished by WBEZ, says AI company Anthropic, its employees and affiliates gave more than $600,000 to Illinois state and local campaigns in 2026, according to State Board of Elections records, after no recorded state or local giving in earlier years; recipients include the leaders of both legislative chambers and the attorney general. The story places the donations alongside Illinois' new frontier-AI safety law, signed in July, which requires large AI developers to assess catastrophic risks, report critical safety incidents to the state and undergo independent audits, and takes effect Jan. 1, 2027.",
-  "itemType": "news report",
-  "topics": [
-   "il-4"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-12",
-  "tier": 1
- },
- {
   "id": "ccctu-20261211-springfield-fumbled-costs-college",
   "headline": "Springfield Fumbled. See What It Costs Your College.",
   "outlet": "Cook County College Teachers Union, Local 1600",
@@ -232,26 +364,6 @@
   "paywall": false,
   "dateCaptured": "2026-12-11",
   "tier": 2
- },
- {
-  "id": "ilga-20261211-sb4248-added-co-sponsor",
-  "headline": "SB4248: Added as Co-Sponsor",
-  "outlet": "Illinois General Assembly",
-  "pubDate": "2026-12-11",
-  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4248&GAID=18&DocTypeID=SB&GA=104&SessionID=114",
-  "summary": "SB4248, the supplemental education appropriation filed Dec. 2 during the veto session (news coverage describes about $20 million for community colleges), gained another Senate co-sponsor on Dec. 11, 2026, its second in two days. The bill is still in Senate Assignments with no committee assigned; the 104th General Assembly ends when the 105th is sworn in on Jan. 13, 2027.",
-  "itemType": "official statement",
-  "topics": [
-   "il-1"
-  ],
-  "bills": [
-   "SB4248"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-14",
-  "tier": 1
  },
  {
   "id": "edweek-20261211-congress-again-delays-education-funding",
@@ -276,6 +388,46 @@
   "tier": 3
  },
  {
+  "id": "ilga-20261211-sb4248-added-co-sponsor",
+  "headline": "SB4248: Added as Co-Sponsor",
+  "outlet": "Illinois General Assembly",
+  "pubDate": "2026-12-11",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4248&GAID=18&DocTypeID=SB&GA=104&SessionID=114",
+  "summary": "SB4248, the supplemental education appropriation filed Dec. 2 during the veto session (news coverage describes about $20 million for community colleges), gained another Senate co-sponsor on Dec. 11, 2026, its second in two days. The bill is still in Senate Assignments with no committee assigned; the 104th General Assembly ends when the 105th is sworn in on Jan. 13, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-14",
+  "tier": 1
+ },
+ {
+  "id": "wbez-20261211-anthropic-campaign-money-illinois",
+  "headline": "AI giant Anthropic gives $600,000 in campaign money this year to state, local politicians",
+  "outlet": "WBEZ Chicago (Chicago Sun-Times Watchdogs)",
+  "pubDate": "2026-12-11",
+  "url": "https://www.wbez.org/politics/2026/12/11/anthropic-artificial-intelligence-claude-illinois-legislators-don-harmon-chris-welch-kwame-raoul-campaign-contributions-regulation",
+  "summary": "A Sun-Times Watchdogs report, republished by WBEZ, says AI company Anthropic, its employees and affiliates gave more than $600,000 to Illinois state and local campaigns in 2026, according to State Board of Elections records, after no recorded state or local giving in earlier years; recipients include the leaders of both legislative chambers and the attorney general. The story places the donations alongside Illinois' new frontier-AI safety law, signed in July, which requires large AI developers to assess catastrophic risks, report critical safety incidents to the state and undergo independent audits, and takes effect Jan. 1, 2027.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-12",
+  "tier": 1
+ },
+ {
   "id": "ccdaily-20261210-wide-ranging-changes-accreditation",
   "headline": "Wide-ranging changes coming to accreditation",
   "outlet": "Community College Daily",
@@ -294,24 +446,6 @@
   "paywall": false,
   "dateCaptured": "2026-12-15",
   "tier": 1
- },
- {
-  "id": "wsmv-20261210-senate-democrats-joint-select-committee-ai",
-  "headline": "Senate Democrats vote to create a Joint Select Committee on AI",
-  "outlet": "WSMV (Gray DC)",
-  "pubDate": "2026-12-10",
-  "url": "https://www.wsmv.com/2026/12/11/senate-democrats-vote-create-joint-select-committee-ai/?outputType=amp",
-  "summary": "The incoming Senate Democratic caucus voted to back a joint House-Senate select committee that would write legislation on artificial intelligence. The panel would be bipartisan and modeled on the 1946 committee that oversaw atomic energy. The vote does not create the committee: Senate Republicans and the House would also have to agree after the 120th Congress is seated in January.",
-  "itemType": "news report",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-15",
-  "tier": 3
  },
  {
   "id": "congress-20261210-hr11332-referred-ways-means",
@@ -336,6 +470,42 @@
   "tier": 1
  },
  {
+  "id": "crs-20261210-current-issues-ai-regulation",
+  "headline": "Current Issues in Artificial Intelligence (AI) and AI Regulation",
+  "outlet": "Congressional Research Service",
+  "pubDate": "2026-12-10",
+  "url": "https://www.everycrsreport.com/reports/IF13372.html",
+  "summary": "A Dec. 10 Congressional Research Service brief says Congress has not passed a law giving any agency broad authority to regulate AI. It lists questions lawmakers may take up, including how a federal approach would work with or override state AI laws, whether to require testing and labeling of AI systems, how to report harmful incidents, and what the federal role should be in AI research and education. The brief makes no recommendations.",
+  "itemType": "government report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 1
+ },
+ {
+  "id": "gov-20261210-google-quantum-workforce-initiative",
+  "headline": "Gov. Pritzker Announces Workforce Initiative with Google to Expand Quantum and Technology Career Opportunities",
+  "outlet": "Office of the Governor (Illinois)",
+  "pubDate": "2026-12-10",
+  "url": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-announces-workforce-initiative-with-google-to-expand-quantum-and-technology-career-opportunities",
+  "summary": "Gov. Pritzker announced $3 million in two-year Google.org funding for the Quantum Built in Illinois Talent (QBIT) initiative, administered by the Illinois Economic Development Corporation and coordinated by the Chicago Quantum Exchange, aiming to reach more than 18,800 students, educators and workers. City Colleges of Chicago is a subgrantee: it plans to expand AI training across its seven colleges and pilot introductory quantum and software development coursework, with a goal of training 8,400 learners over two years. Chicago State University and IMSA are also subgrantees.",
+  "itemType": "press release",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "City Colleges of Chicago"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-14",
+  "tier": 1
+ },
+ {
   "id": "hankjohnson-20261210-ai-policy-hearing-statement",
   "headline": "Ranking Member Johnson's Opening Statement At Hearing On the Need For Congress to Address AI Risks While Fostering Innovation",
   "outlet": "Office of Rep. Hank Johnson",
@@ -348,28 +518,6 @@
   ],
   "bills": [],
   "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-15",
-  "tier": 3
- },
- {
-  "id": "ktvz-20261210-bipartisan-bill-job-training",
-  "headline": "Bynum introduces bipartisan bill to expand job training opportunities",
-  "outlet": "KTVZ",
-  "pubDate": "2026-12-10",
-  "url": "https://ktvz.com/news/2026/12/10/bynum-introduces-bipartisan-bill-to-expand-job-training-opportunities/",
-  "summary": "Reports on the introduction of the Skilled Workforce Act (H.R. 11332), which would offer a 30 percent tax credit to businesses that invest in training equipment and facilities at high schools, community colleges and technical schools. The article says $100 million in credits would be designated for programs serving rural and low-income schools. The House bill has nine cosponsors, and a Senate version is also pending; several Oregon community colleges are listed as supporters.",
-  "itemType": "news report",
-  "topics": [
-   "fed-4"
-  ],
-  "bills": [
-   "H.R. 11332"
-  ],
-  "colleges": [
-   "statewide"
-  ],
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-15",
@@ -396,6 +544,28 @@
   "tier": 1
  },
  {
+  "id": "ktvz-20261210-bipartisan-bill-job-training",
+  "headline": "Bynum introduces bipartisan bill to expand job training opportunities",
+  "outlet": "KTVZ",
+  "pubDate": "2026-12-10",
+  "url": "https://ktvz.com/news/2026/12/10/bynum-introduces-bipartisan-bill-to-expand-job-training-opportunities/",
+  "summary": "Reports on the introduction of the Skilled Workforce Act (H.R. 11332), which would offer a 30 percent tax credit to businesses that invest in training equipment and facilities at high schools, community colleges and technical schools. The article says $100 million in credits would be designated for programs serving rural and low-income schools. The House bill has nine cosponsors, and a Senate version is also pending; several Oregon community colleges are listed as supporters.",
+  "itemType": "news report",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11332"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 3
+ },
+ {
   "id": "nasfaa-20261210-house-senate-separate-crs-march-19",
   "headline": "House, Senate Introduce Separate Continuing Resolutions to Fund Government Through March 19",
   "outlet": "NASFAA",
@@ -418,17 +588,58 @@
   "tier": 3
  },
  {
-  "id": "gov-20261210-google-quantum-workforce-initiative",
-  "headline": "Gov. Pritzker Announces Workforce Initiative with Google to Expand Quantum and Technology Career Opportunities",
-  "outlet": "Office of the Governor (Illinois)",
+  "id": "vanduyne-20261210-higher-education-workforce-alignment-act",
+  "headline": "Rep. Van Duyne Introduces the Higher Education Workforce Alignment Act of 2026",
+  "outlet": "Office of Rep. Beth Van Duyne",
   "pubDate": "2026-12-10",
-  "url": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-announces-workforce-initiative-with-google-to-expand-quantum-and-technology-career-opportunities",
-  "summary": "Gov. Pritzker announced $3 million in two-year Google.org funding for the Quantum Built in Illinois Talent (QBIT) initiative, administered by the Illinois Economic Development Corporation and coordinated by the Chicago Quantum Exchange, aiming to reach more than 18,800 students, educators and workers. City Colleges of Chicago is a subgrantee: it plans to expand AI training across its seven colleges and pilot introductory quantum and software development coursework, with a goal of training 8,400 learners over two years. Chicago State University and IMSA are also subgrantees.",
+  "url": "https://vanduyne.house.gov/2026/12/rep-van-duyne-introduces-the-higher-education-workforce-alignment-act-of-2026",
+  "summary": "This release names and describes H.R. 11313, filed Dec. 9. The bill would require colleges to repay the federal government each year for part of their former students' unpaid federal loans, as a condition of taking part in the Direct Loan program, and would bar them from passing the cost on to students. It builds on a risk-sharing provision in the House-passed version of the 2025 budget law. The release does not give the repayment formula; the bill is in the House Education and Workforce Committee.",
   "itemType": "press release",
-  "topics": [],
+  "topics": [
+   "fed-1",
+   "fed-7"
+  ],
+  "bills": [
+   "H.R. 11313"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-16",
+  "tier": 3
+ },
+ {
+  "id": "wsmv-20261210-senate-democrats-joint-select-committee-ai",
+  "headline": "Senate Democrats vote to create a Joint Select Committee on AI",
+  "outlet": "WSMV (Gray DC)",
+  "pubDate": "2026-12-10",
+  "url": "https://www.wsmv.com/2026/12/11/senate-democrats-vote-create-joint-select-committee-ai/?outputType=amp",
+  "summary": "The incoming Senate Democratic caucus voted to back a joint House-Senate select committee that would write legislation on artificial intelligence. The panel would be bipartisan and modeled on the 1946 committee that oversaw atomic energy. The vote does not create the committee: Senate Republicans and the House would also have to agree after the 120th Congress is seated in January.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 3
+ },
+ {
+  "id": "ccdaily-20261209-farm-bill-community-college-grant",
+  "headline": "Washington Watch: Hope for a new Farm Bill grant program",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-09",
+  "url": "https://www.ccdaily.com/2026/12/washington-watch-hope-for-a-new-farm-bill-grant-program/",
+  "summary": "House and Senate Agriculture Committee leaders released negotiated text of a five-year Farm Bill reauthorization that would authorize a $20 million competitive grant program for community colleges and area career and technical schools to build agriculture workforce training, with priority for colleges partnered with local employers. It would also have USDA guide states on telling Federal Work-Study students they may qualify for SNAP. The House passed its version in April and the Senate committee in September; the column says it was unclear whether the grant program would ride on the year-end spending law.",
+  "itemType": "news report",
+  "topics": [
+   "fed-4"
+  ],
   "bills": [],
   "colleges": [
-   "City Colleges of Chicago"
+   "statewide"
   ],
   "mentionsLocal1600": false,
   "paywall": false,
@@ -457,26 +668,6 @@
   "tier": 1
  },
  {
-  "id": "ccdaily-20261209-farm-bill-community-college-grant",
-  "headline": "Washington Watch: Hope for a new Farm Bill grant program",
-  "outlet": "Community College Daily",
-  "pubDate": "2026-12-09",
-  "url": "https://www.ccdaily.com/2026/12/washington-watch-hope-for-a-new-farm-bill-grant-program/",
-  "summary": "House and Senate Agriculture Committee leaders released negotiated text of a five-year Farm Bill reauthorization that would authorize a $20 million competitive grant program for community colleges and area career and technical schools to build agriculture workforce training, with priority for colleges partnered with local employers. It would also have USDA guide states on telling Federal Work-Study students they may qualify for SNAP. The House passed its version in April and the Senate committee in September; the column says it was unclear whether the grant program would ride on the year-end spending law.",
-  "itemType": "news report",
-  "topics": [
-   "fed-4"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-14",
-  "tier": 1
- },
- {
   "id": "floridian-20261209-bill-reverting-accreditation-overhaul",
   "headline": "Frederica Wilson Introduces Bill Reverting Education Department's Accreditation Overhaul",
   "outlet": "The Floridian",
@@ -494,24 +685,6 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-13",
-  "tier": 3
- },
- {
-  "id": "shawlocal-20261208-union-seeks-stephens-resignation",
-  "headline": "Brother of Rosemont mayor pleads guilty to cocaine charge, union seeks his resignation from college board",
-  "outlet": "Shaw Local (Northwest Herald)",
-  "pubDate": "2026-12-08",
-  "url": "https://www.shawlocal.com/northwest-herald/2026/12/08/brother-of-rosemont-mayor-pleads-guilty-to-cocaine-charge-union-seeks-his-resignation-from-college-board/",
-  "summary": "Published six days before Mark Stephens resigned, this report covers his October guilty plea to felony cocaine possession and Local 1600's call for him to leave the Triton College board immediately. The union cited his missed meetings, and president Tony Johnston noted that Stephens had not sought reelection, leaving his seat up next spring. The article says the union might send a member to the Dec. 15 board meeting to repeat the request.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
-  ],
-  "mentionsLocal1600": true,
-  "paywall": false,
-  "dateCaptured": "2026-12-15",
   "tier": 3
  },
  {
@@ -533,22 +706,24 @@
   "tier": 2
  },
  {
-  "id": "wjournal-20261208-politics-aint-beanbag",
-  "headline": "Politics ain't beanbag",
-  "outlet": "Wednesday Journal",
+  "id": "congress-20261208-hr11264-referred-education-workforce",
+  "headline": "H.R. 11264: Referred to the House Committee on Education and Workforce",
+  "outlet": "Congress (govinfo)",
   "pubDate": "2026-12-08",
-  "url": "https://www.oakpark.com/2026/12/08/politics-aint-beanbag/",
-  "summary": "A guest column revisits the controversy over Triton College trustee Mark Stephens, the board's longtime chairman, who was arrested this summer on a drug possession charge and has since pleaded guilty. The writer recounts the Dec. 2 call by a fellow trustee for him to leave the board, refers to the Cook County College Teachers Union, and connects the issue to Oak Park, which lies in Triton's district. The column also discusses an unrelated local protest case.",
-  "itemType": "opinion or editorial",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Triton College"
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11264",
+  "summary": "H.R. 11264, the Get Politics Out of Accreditation Act, was introduced in the U.S. House on Dec. 8 and referred the same day to the Committee on Education and Workforce. It would block the Education Department's Oct. 30 accreditation rule and bar states from requiring colleges to use a specific accreditor.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-7"
   ],
-  "mentionsLocal1600": true,
+  "bills": [
+   "H.R. 11264"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-09",
-  "tier": 2
+  "dateCaptured": "2026-12-16",
+  "tier": 1
  },
  {
   "id": "congress-20261208-hr11269-referred-education-workforce",
@@ -571,24 +746,40 @@
   "tier": 1
  },
  {
-  "id": "suntimes-20261204-cps-layoffs-session-ends-funding",
-  "headline": "CPS lays off 105 teachers, 26 assistant principals as legislative session ends without more education funding",
-  "outlet": "Chicago Sun-Times",
-  "pubDate": "2026-12-04",
-  "url": "https://chicago.suntimes.com/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
-  "summary": "The fall veto session ended without passage of the roughly $660 million supplemental appropriation for schools and colleges (SB4248), and Chicago Public Schools then announced teacher and administrator layoffs. Backers of the bill said they would keep pushing for it, and it could still be taken up in the January lame-duck session before the new General Assembly is seated.",
+  "id": "shawlocal-20261208-union-seeks-stephens-resignation",
+  "headline": "Brother of Rosemont mayor pleads guilty to cocaine charge, union seeks his resignation from college board",
+  "outlet": "Shaw Local (Northwest Herald)",
+  "pubDate": "2026-12-08",
+  "url": "https://www.shawlocal.com/northwest-herald/2026/12/08/brother-of-rosemont-mayor-pleads-guilty-to-cocaine-charge-union-seeks-his-resignation-from-college-board/",
+  "summary": "Published six days before Mark Stephens resigned, this report covers his October guilty plea to felony cocaine possession and Local 1600's call for him to leave the Triton College board immediately. The union cited his missed meetings, and president Tony Johnston noted that Stephens had not sought reelection, leaving his seat up next spring. The article says the union might send a member to the Dec. 15 board meeting to repeat the request.",
   "itemType": "news report",
-  "topics": [
-   "il-1"
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
   ],
-  "bills": [
-   "SB4248"
+  "mentionsLocal1600": true,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 3
+ },
+ {
+  "id": "wjournal-20261208-politics-aint-beanbag",
+  "headline": "Politics ain't beanbag",
+  "outlet": "Wednesday Journal",
+  "pubDate": "2026-12-08",
+  "url": "https://www.oakpark.com/2026/12/08/politics-aint-beanbag/",
+  "summary": "A guest column revisits the controversy over Triton College trustee Mark Stephens, the board's longtime chairman, who was arrested this summer on a drug possession charge and has since pleaded guilty. The writer recounts the Dec. 2 call by a fellow trustee for him to leave the board, refers to the Cook County College Teachers Union, and connects the issue to Oak Park, which lies in Triton's district. The column also discusses an unrelated local protest case.",
+  "itemType": "opinion or editorial",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
   ],
-  "colleges": [],
-  "mentionsLocal1600": false,
+  "mentionsLocal1600": true,
   "paywall": false,
   "dateCaptured": "2026-12-09",
-  "tier": 1
+  "tier": 2
  },
  {
   "id": "nextgov-20261204-house-frontier-ai-safety-proposal",
@@ -607,6 +798,26 @@
   "paywall": false,
   "dateCaptured": "2026-12-09",
   "tier": 3
+ },
+ {
+  "id": "suntimes-20261204-cps-layoffs-session-ends-funding",
+  "headline": "CPS lays off 105 teachers, 26 assistant principals as legislative session ends without more education funding",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-04",
+  "url": "https://chicago.suntimes.com/education/2026/12/04/cps-lays-off-105-teachers-26-aps-as-legislative-session-ends-without-more-state-funds-for-education",
+  "summary": "The fall veto session ended without passage of the roughly $660 million supplemental appropriation for schools and colleges (SB4248), and Chicago Public Schools then announced teacher and administrator layoffs. Backers of the bill said they would keep pushing for it, and it could still be taken up in the January lame-duck session before the new General Assembly is seated.",
+  "itemType": "news report",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 1
  },
  {
   "id": "bgov-20261203-ai-safety-monitors-labs-bill",
@@ -629,22 +840,24 @@
   "tier": 3
  },
  {
-  "id": "lmcs-20261203-ex-triton-chairman-probation",
-  "headline": "Ex-Triton College board chairman, Rosemont mayor's brother gets probation that could spare him a conviction in Harvard cocaine case",
-  "outlet": "Lake and McHenry County Scanner",
+  "id": "ccc-20261203-regular-board-meeting-agenda",
+  "headline": "Regular Board Meeting Agenda, December 3, 2026 (tax levy, Local 1600 contracts, chancellor reappointment)",
+  "outlet": "City Colleges of Chicago",
   "pubDate": "2026-12-03",
-  "url": "https://www.lakemchenryscanner.com/2026/12/03/ex-triton-college-board-chairman-rosemont-mayors-brother-gets-probation-that-could-spare-him-a-conviction-in-harvard-cocaine-case/",
-  "summary": "Reports that Triton College trustee and former board chair Mark Stephens was sentenced to 24 months of first-offender probation in McHenry County after pleading guilty to felony drug possession from a July traffic stop in Harvard; if he completes probation, the case is dismissed without a conviction. It lists the probation conditions and fines, notes he stepped down as chair in September but remains a trustee, and recounts that Local 1600 members and president Tony Johnston spoke at the board's August meeting.",
-  "itemType": "news report",
+  "url": "https://www.ccc.edu/wp-content/uploads/December-3-2026-REGULAR-BOARD-MEETING-AGENDA.pdf",
+  "summary": "The agenda for the City Colleges board's Dec. 3 meeting listed resolutions to levy property taxes for 2026 and to authorize up to $100 million in tax anticipation warrants. It also listed the tentative agreements with Local 1600 for faculty and for professional staff, and the reappointment of Chancellor Juan Salgado. New programs up for approval were water resources technology and food science technology at Truman and a clinical research degree at Malcolm X. The agenda gives no levy amount and does not record the votes; a Dec. 8 union post says the board ratified the contracts.",
+  "itemType": "official statement",
   "topics": [],
   "bills": [],
   "colleges": [
-   "Triton College"
+   "City Colleges of Chicago",
+   "Harry S Truman College",
+   "Malcolm X College"
   ],
   "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-03",
-  "tier": 3
+  "dateCaptured": "2026-12-16",
+  "tier": 1
  },
  {
   "id": "ccdaily-20261203-pitching-congress-workforce-student-success",
@@ -667,24 +880,22 @@
   "tier": 1
  },
  {
-  "id": "suntimes-20261202-lawmakers-push-school-funding-veto",
-  "headline": "Some Illinois lawmakers are pushing to increase funding for schools during veto session. Here's what to know.",
-  "outlet": "Chicago Sun-Times",
-  "pubDate": "2026-12-02",
-  "url": "https://chicago.suntimes.com/education/2026/12/02/some-illinois-lawmakers-are-pushing-to-increase-funding-for-schools-during-veto-session-what-to-know",
-  "summary": "Explains a supplemental budget bill filed during the fall veto session that would add about $660 million in state education funding this year. Most of the money would go to K-12 evidence-based funding, school transportation mandates and the new early childhood department, with the rest for public universities and need-based college financial aid. Much of the article focuses on the Chicago Public Schools budget gap.",
+  "id": "lmcs-20261203-ex-triton-chairman-probation",
+  "headline": "Ex-Triton College board chairman, Rosemont mayor's brother gets probation that could spare him a conviction in Harvard cocaine case",
+  "outlet": "Lake and McHenry County Scanner",
+  "pubDate": "2026-12-03",
+  "url": "https://www.lakemchenryscanner.com/2026/12/03/ex-triton-college-board-chairman-rosemont-mayors-brother-gets-probation-that-could-spare-him-a-conviction-in-harvard-cocaine-case/",
+  "summary": "Reports that Triton College trustee and former board chair Mark Stephens was sentenced to 24 months of first-offender probation in McHenry County after pleading guilty to felony drug possession from a July traffic stop in Harvard; if he completes probation, the case is dismissed without a conviction. It lists the probation conditions and fines, notes he stepped down as chair in September but remains a trustee, and recounts that Local 1600 members and president Tony Johnston spoke at the board's August meeting.",
   "itemType": "news report",
-  "topics": [
-   "il-1"
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Triton College"
   ],
-  "bills": [
-   "SB4248"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
+  "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-09",
-  "tier": 1
+  "dateCaptured": "2026-12-03",
+  "tier": 3
  },
  {
   "id": "capfax-20261202-its-just-a-bill-hb2565-sb4248",
@@ -710,22 +921,22 @@
   "tier": 1
  },
  {
-  "id": "suntimes-20261202-stephens-pleads-guilty-triton",
-  "headline": "Mark Stephens, the longtime chairman of Triton College, pleads guilty to drug charge, gets 2 years probation",
-  "outlet": "Chicago Sun-Times",
+  "id": "ccctu-20261202-calls-triton-trustee-stephens-resign",
+  "headline": "CCCTU Calls on Triton Trustee Mark Stephens to Resign",
+  "outlet": "Cook County College Teachers Union, Local 1600",
   "pubDate": "2026-12-02",
-  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/02/mark-stephens-rosemont-triton-college-cocaine-drug-charge-harvard-arrest",
-  "summary": "Reports that Triton College trustee and former board chair Mark Stephens pleaded guilty in McHenry County to felony drug possession stemming from a July traffic stop in Harvard, receiving two years of probation, community service and drug testing. He resigned as chair in September but remains a trustee and did not file to run in the April 2027 election.",
-  "itemType": "news report",
+  "url": "https://www.ccctu.org/post/ccctu-calls-on-triton-trustee-mark-stephens-to-resign",
+  "summary": "The union, which represents Triton College's full-time faculty, mid-managers and classified staff, issued a statement asking board member Mark Stephens to step down from the Triton Board of Trustees. The statement points to his guilty plea and sentencing and cites a Chicago Sun-Times report from the same day.",
+  "itemType": "press release",
   "topics": [],
   "bills": [],
   "colleges": [
    "Triton College"
   ],
-  "mentionsLocal1600": false,
+  "mentionsLocal1600": true,
   "paywall": false,
-  "dateCaptured": "2026-12-03",
-  "tier": 1
+  "dateCaptured": "2026-12-06",
+  "tier": 2
  },
  {
   "id": "suntimes-20261202-bill-upend-business-labor-cooperation",
@@ -748,22 +959,42 @@
   "tier": 1
  },
  {
-  "id": "ccctu-20261202-calls-triton-trustee-stephens-resign",
-  "headline": "CCCTU Calls on Triton Trustee Mark Stephens to Resign",
-  "outlet": "Cook County College Teachers Union, Local 1600",
+  "id": "suntimes-20261202-lawmakers-push-school-funding-veto",
+  "headline": "Some Illinois lawmakers are pushing to increase funding for schools during veto session. Here's what to know.",
+  "outlet": "Chicago Sun-Times",
   "pubDate": "2026-12-02",
-  "url": "https://www.ccctu.org/post/ccctu-calls-on-triton-trustee-mark-stephens-to-resign",
-  "summary": "The union, which represents Triton College's full-time faculty, mid-managers and classified staff, issued a statement asking board member Mark Stephens to step down from the Triton Board of Trustees. The statement points to his guilty plea and sentencing and cites a Chicago Sun-Times report from the same day.",
-  "itemType": "press release",
+  "url": "https://chicago.suntimes.com/education/2026/12/02/some-illinois-lawmakers-are-pushing-to-increase-funding-for-schools-during-veto-session-what-to-know",
+  "summary": "Explains a supplemental budget bill filed during the fall veto session that would add about $660 million in state education funding this year. Most of the money would go to K-12 evidence-based funding, school transportation mandates and the new early childhood department, with the rest for public universities and need-based college financial aid. Much of the article focuses on the Chicago Public Schools budget gap.",
+  "itemType": "news report",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [
+   "SB4248"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-09",
+  "tier": 1
+ },
+ {
+  "id": "suntimes-20261202-stephens-pleads-guilty-triton",
+  "headline": "Mark Stephens, the longtime chairman of Triton College, pleads guilty to drug charge, gets 2 years probation",
+  "outlet": "Chicago Sun-Times",
+  "pubDate": "2026-12-02",
+  "url": "https://chicago.suntimes.com/the-watchdogs/2026/12/02/mark-stephens-rosemont-triton-college-cocaine-drug-charge-harvard-arrest",
+  "summary": "Reports that Triton College trustee and former board chair Mark Stephens pleaded guilty in McHenry County to felony drug possession stemming from a July traffic stop in Harvard, receiving two years of probation, community service and drug testing. He resigned as chair in September but remains a trustee and did not file to run in the April 2027 election.",
+  "itemType": "news report",
   "topics": [],
   "bills": [],
   "colleges": [
    "Triton College"
   ],
-  "mentionsLocal1600": true,
+  "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-06",
-  "tier": 2
+  "dateCaptured": "2026-12-03",
+  "tier": 1
  },
  {
   "id": "suntimes-20261202-triton-trustee-calls-stephens-resign",
@@ -802,21 +1033,41 @@
   "tier": 3
  },
  {
-  "id": "mvcc-20261201-special-meeting-referendum-bonds",
-  "headline": "Special Meeting, December 1, 2026 (board packet: Series 2026 bonds)",
-  "outlet": "Moraine Valley Community College",
+  "id": "capfax-20261201-final-week-veto-session-briefing",
+  "headline": "Isabel’s morning briefing: Lawmakers return for final week of veto session; McClain set to plead guilty in ComEd Four case; Chicago Federation of Labor expected to endorse Giannoulias for mayor",
+  "outlet": "Capitol Fax",
   "pubDate": "2026-12-01",
-  "url": "https://www.morainevalley.edu/wp-content/uploads/PRESS-PACKET-December-1-2026.pdf",
-  "summary": "The packet for a Dec. 1 special meeting asked the Moraine Valley board to authorize up to $15 million in general obligation bonds, the first portion of the $115 million voters approved on Nov. 3 for capital projects. The resolution would let designated board and college officials complete the sale without another board vote, by June 1, 2027 at the latest. The packet does not show the outcome of the vote, and this scan found no minutes yet.",
-  "itemType": "official statement",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Moraine Valley Community College"
+  "url": "https://capitolfax.com/2026/12/01/isabel%E2%80%99s-morning-briefing-lawmakers-return-for-final-week-of-veto-session-mcclain-set-to-plead-guilty-in-comed-four-case-chicago-federation-of-labor-expected-to-endorse-giannoulias-for-mayor",
+  "summary": "Capitol Fax's Dec. 1 news roundup previews the last scheduled week of the fall veto session. Besides the Bears stadium proposal, it lists pending measures that include data center regulation, a campus sexual harassment bill, and a union-backed proposal to let striking workers apply for unemployment benefits.",
+  "itemType": "news report",
+  "topics": [
+   "il-9"
   ],
+  "bills": [],
+  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-15",
+  "dateCaptured": "2026-12-02",
+  "tier": 1
+ },
+ {
+  "id": "ilga-20261201-hb2565-added-co-sponsor",
+  "headline": "HB2565: Added Co-Sponsor",
+  "outlet": "Illinois General Assembly",
+  "pubDate": "2026-12-01",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "summary": "HB2565's official bill history records a new House co-sponsor on Dec. 1, 2026, the first day of the final scheduled week of the fall veto session. The bill, which would limit how long workers idled by a labor dispute are barred from unemployment benefits, remains on the House 2nd Reading calendar with Floor Amendment No. 2 recommended for adoption.",
+  "itemType": "official statement",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-02",
   "tier": 1
  },
  {
@@ -840,6 +1091,24 @@
   "tier": 3
  },
  {
+  "id": "mvcc-20261201-special-meeting-referendum-bonds",
+  "headline": "Special Meeting, December 1, 2026 (board packet: Series 2026 bonds)",
+  "outlet": "Moraine Valley Community College",
+  "pubDate": "2026-12-01",
+  "url": "https://www.morainevalley.edu/wp-content/uploads/PRESS-PACKET-December-1-2026.pdf",
+  "summary": "The packet for a Dec. 1 special meeting asked the Moraine Valley board to authorize up to $15 million in general obligation bonds, the first portion of the $115 million voters approved on Nov. 3 for capital projects. The resolution would let designated board and college officials complete the sale without another board vote, by June 1, 2027 at the latest. The packet does not show the outcome of the vote, and this scan found no minutes yet.",
+  "itemType": "official statement",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Moraine Valley Community College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-15",
+  "tier": 1
+ },
+ {
   "id": "tpp-20261201-november-us-tech-policy-roundup",
   "headline": "November 2026 US Tech Policy Roundup",
   "outlet": "Tech Policy Press",
@@ -859,44 +1128,6 @@
   "paywall": false,
   "dateCaptured": "2026-12-09",
   "tier": 3
- },
- {
-  "id": "ilga-20261201-hb2565-added-co-sponsor",
-  "headline": "HB2565: Added Co-Sponsor",
-  "outlet": "Illinois General Assembly",
-  "pubDate": "2026-12-01",
-  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
-  "summary": "HB2565's official bill history records a new House co-sponsor on Dec. 1, 2026, the first day of the final scheduled week of the fall veto session. The bill, which would limit how long workers idled by a labor dispute are barred from unemployment benefits, remains on the House 2nd Reading calendar with Floor Amendment No. 2 recommended for adoption.",
-  "itemType": "official statement",
-  "topics": [
-   "il-9"
-  ],
-  "bills": [
-   "HB2565"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-02",
-  "tier": 1
- },
- {
-  "id": "capfax-20261201-final-week-veto-session-briefing",
-  "headline": "Isabel’s morning briefing: Lawmakers return for final week of veto session; McClain set to plead guilty in ComEd Four case; Chicago Federation of Labor expected to endorse Giannoulias for mayor",
-  "outlet": "Capitol Fax",
-  "pubDate": "2026-12-01",
-  "url": "https://capitolfax.com/2026/12/01/isabel%E2%80%99s-morning-briefing-lawmakers-return-for-final-week-of-veto-session-mcclain-set-to-plead-guilty-in-comed-four-case-chicago-federation-of-labor-expected-to-endorse-giannoulias-for-mayor",
-  "summary": "Capitol Fax's Dec. 1 news roundup previews the last scheduled week of the fall veto session. Besides the Bears stadium proposal, it lists pending measures that include data center regulation, a campus sexual harassment bill, and a union-backed proposal to let striking workers apply for unemployment benefits.",
-  "itemType": "news report",
-  "topics": [
-   "il-9"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-02",
-  "tier": 1
  },
  {
   "id": "bgov-20261130-democrats-shield-state-ai-rules",
@@ -964,26 +1195,6 @@
   "tier": 3
  },
  {
-  "id": "congress-20261124-hr11157-referred-science-committee",
-  "headline": "H.R. 11157: Referred to the House Committee on Science, Space, and Technology",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-11-24",
-  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11157",
-  "summary": "H.R. 11157, the RSI Safety Act of 2026, was referred to the House Committee on Science, Space, and Technology on the day it was introduced. The referral was confirmed by this scan on Dec. 9.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [
-   "H.R. 11157"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-09",
-  "tier": 1
- },
- {
   "id": "bgov-20261124-self-improving-ai-house-bill",
   "headline": "Self-Improving AI Targeted for Scrutiny in Bipartisan House Bill",
   "outlet": "Bloomberg Government",
@@ -1006,23 +1217,45 @@
   "tier": 3
  },
  {
-  "id": "legis1-20261123-ai-tax-proposals-design-hurdles",
-  "headline": "AI Tax Proposals Face Design Hurdles Under Current Federal Rules",
-  "outlet": "Legis1",
-  "pubDate": "2026-11-23",
-  "url": "https://legis1.com/news/ai-tax-taxing-faces-design-hurdles-under-federal",
-  "summary": "Reports on a Congressional Research Service analysis finding that existing federal income and excise taxes make artificial intelligence hard to tax, with the report recommending none of the options it reviews. The story lists pending proposals, including H.R. 10044, which would tax AI token use to fund a worker protection program, and notes that all of them remain in committee.",
-  "itemType": "news report",
+  "id": "congress-20261124-hr11157-referred-science-committee",
+  "headline": "H.R. 11157: Referred to the House Committee on Science, Space, and Technology",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-11-24",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11157",
+  "summary": "H.R. 11157, the RSI Safety Act of 2026, was referred to the House Committee on Science, Space, and Technology on the day it was introduced. The referral was confirmed by this scan on Dec. 9.",
+  "itemType": "official statement",
   "topics": [
-   "fed-6"
+   "fed-5"
   ],
   "bills": [
-   "H.R. 10044"
+   "H.R. 11157"
   ],
   "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-07",
+  "dateCaptured": "2026-12-09",
+  "tier": 1
+ },
+ {
+  "id": "ace-20261123-urge-congress-complete-fy2027-spending-bills",
+  "headline": "ACE, Higher Education Groups Urge Congress to Complete FY 2027 Spending Bills, Protect Student Aid and Research",
+  "outlet": "American Council on Education",
+  "pubDate": "2026-11-23",
+  "url": "https://www.acenet.edu/News-Room/Pages/ACE-Higher-Education-Groups-Urge-Congress-to-Complete-FY-2027-Spending-Bills.aspx",
+  "summary": "A coalition of 44 higher education associations led by ACE asks Congress to finish all 12 fiscal 2027 spending bills and address a projected $17 billion Pell Grant shortfall. The release compares the Senate Labor-HHS-Education bill (about $37.5 billion for Pell, $1.197 billion for TRIO, level Work-Study and SEOG) with the House committee bill (a 10 percent Education Department cut and a $50 Pell maximum increase), and notes a Dec. 11 funding deadline with another continuing resolution likely.",
+  "itemType": "press release",
+  "topics": [
+   "fed-1",
+   "fed-2",
+   "fed-3"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-05",
   "tier": 3
  },
  {
@@ -1064,46 +1297,24 @@
   "tier": 3
  },
  {
-  "id": "ace-20261123-urge-congress-complete-fy2027-spending-bills",
-  "headline": "ACE, Higher Education Groups Urge Congress to Complete FY 2027 Spending Bills, Protect Student Aid and Research",
-  "outlet": "American Council on Education",
+  "id": "legis1-20261123-ai-tax-proposals-design-hurdles",
+  "headline": "AI Tax Proposals Face Design Hurdles Under Current Federal Rules",
+  "outlet": "Legis1",
   "pubDate": "2026-11-23",
-  "url": "https://www.acenet.edu/News-Room/Pages/ACE-Higher-Education-Groups-Urge-Congress-to-Complete-FY-2027-Spending-Bills.aspx",
-  "summary": "A coalition of 44 higher education associations led by ACE asks Congress to finish all 12 fiscal 2027 spending bills and address a projected $17 billion Pell Grant shortfall. The release compares the Senate Labor-HHS-Education bill (about $37.5 billion for Pell, $1.197 billion for TRIO, level Work-Study and SEOG) with the House committee bill (a 10 percent Education Department cut and a $50 Pell maximum increase), and notes a Dec. 11 funding deadline with another continuing resolution likely.",
-  "itemType": "press release",
+  "url": "https://legis1.com/news/ai-tax-taxing-faces-design-hurdles-under-federal",
+  "summary": "Reports on a Congressional Research Service analysis finding that existing federal income and excise taxes make artificial intelligence hard to tax, with the report recommending none of the options it reviews. The story lists pending proposals, including H.R. 10044, which would tax AI token use to fund a worker protection program, and notes that all of them remain in committee.",
+  "itemType": "news report",
   "topics": [
-   "fed-1",
-   "fed-2",
-   "fed-3"
+   "fed-6"
   ],
-  "bills": [],
-  "colleges": [
-   "statewide"
+  "bills": [
+   "H.R. 10044"
   ],
+  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-05",
+  "dateCaptured": "2026-12-07",
   "tier": 3
- },
- {
-  "id": "stateweek-20261120-illinois-finances",
-  "headline": "State Week: A dark cloud looming for Illinois' finances",
-  "outlet": "State Week (NPR Illinois)",
-  "pubDate": "2026-11-20",
-  "url": "https://www.nprillinois.org/government-politics/2026-11-20/state-week-a-dark-cloud-looming-for-illinois-finances",
-  "summary": "This week's State Week discusses the new state forecast of a shortfall of up to $2.4 billion next fiscal year, tied to federal policy changes. The show notes do not mention higher education or community colleges.",
-  "itemType": "podcast episode",
-  "topics": [
-   "il-1"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-21",
-  "tier": 1
  },
  {
   "id": "abc7-20261120-house-vote-striking-workers-unemployment",
@@ -1170,6 +1381,26 @@
   "tier": 1
  },
  {
+  "id": "stateweek-20261120-illinois-finances",
+  "headline": "State Week: A dark cloud looming for Illinois' finances",
+  "outlet": "State Week (NPR Illinois)",
+  "pubDate": "2026-11-20",
+  "url": "https://www.nprillinois.org/government-politics/2026-11-20/state-week-a-dark-cloud-looming-for-illinois-finances",
+  "summary": "This week's State Week discusses the new state forecast of a shortfall of up to $2.4 billion next fiscal year, tied to federal policy changes. The show notes do not mention higher education or community colleges.",
+  "itemType": "podcast episode",
+  "topics": [
+   "il-1"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-21",
+  "tier": 1
+ },
+ {
   "id": "bgov-20261119-ai-safety-framework-bill-teased",
   "headline": "AI Safety Framework Bill Teased by Bipartisan House Lawmakers",
   "outlet": "Bloomberg Government",
@@ -1190,19 +1421,17 @@
   "tier": 3
  },
  {
-  "id": "ilga-20261119-hb5236-alternate-co-sponsor",
-  "headline": "HB5236: Added as Alternate Co-Sponsor (Senate)",
-  "outlet": "Illinois General Assembly",
+  "id": "ccd-20261119-edgar-grant-rule-opposition",
+  "headline": "Voicing opposition to EDGAR changes",
+  "outlet": "Community College Daily",
   "pubDate": "2026-11-19",
-  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5236&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
-  "summary": "The Digital Library Protection Act passed the House 99-0-1 in April and is pending in the Senate Assignments Committee. It picked up additional Senate alternate co-sponsors on Nov. 6, Nov. 17 and Nov. 19 but has not yet been assigned to a Senate committee.",
-  "itemType": "official statement",
+  "url": "https://www.ccdaily.com/2026/11/voicing-opposition-to-edgar-changes/",
+  "summary": "The Education Department has proposed changes to its general grant regulations (EDGAR) that community colleges say would let the agency end grants early and attach new conditions to funding. Congress has blocked a parallel government-wide OMB grant rule through Dec. 11, and college advocates told a congressional briefing they want that block extended and the EDGAR changes stopped too.",
+  "itemType": "news report",
   "topics": [
-   "il-8"
+   "fed-7"
   ],
-  "bills": [
-   "HB5236"
-  ],
+  "bills": [],
   "colleges": [
    "statewide"
   ],
@@ -1234,17 +1463,19 @@
   "tier": 3
  },
  {
-  "id": "ccd-20261119-edgar-grant-rule-opposition",
-  "headline": "Voicing opposition to EDGAR changes",
-  "outlet": "Community College Daily",
+  "id": "ilga-20261119-hb5236-alternate-co-sponsor",
+  "headline": "HB5236: Added as Alternate Co-Sponsor (Senate)",
+  "outlet": "Illinois General Assembly",
   "pubDate": "2026-11-19",
-  "url": "https://www.ccdaily.com/2026/11/voicing-opposition-to-edgar-changes/",
-  "summary": "The Education Department has proposed changes to its general grant regulations (EDGAR) that community colleges say would let the agency end grants early and attach new conditions to funding. Congress has blocked a parallel government-wide OMB grant rule through Dec. 11, and college advocates told a congressional briefing they want that block extended and the EDGAR changes stopped too.",
-  "itemType": "news report",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=5236&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "summary": "The Digital Library Protection Act passed the House 99-0-1 in April and is pending in the Senate Assignments Committee. It picked up additional Senate alternate co-sponsors on Nov. 6, Nov. 17 and Nov. 19 but has not yet been assigned to a Senate committee.",
+  "itemType": "official statement",
   "topics": [
-   "fed-7"
+   "il-8"
   ],
-  "bills": [],
+  "bills": [
+   "HB5236"
+  ],
   "colleges": [
    "statewide"
   ],
@@ -1254,25 +1485,25 @@
   "tier": 1
  },
  {
-  "id": "crs-20261118-taxing-ai-alternative-approaches",
-  "headline": "Taxing AI: Alternative Approaches",
-  "outlet": "Congressional Research Service",
+  "id": "capfax-20261118-its-just-a-bill-hb2565",
+  "headline": "It's just a bill",
+  "outlet": "Capitol Fax",
   "pubDate": "2026-11-18",
-  "url": "https://www.everycrsreport.com/reports/R49520.html",
-  "summary": "This Congressional Research Service report (R49520) looks at proposals in the 119th Congress to tax artificial intelligence. It covers the arguments for, such as labor-market disruption and lost wage-tax revenue, and the arguments against, such as productivity and competitiveness. It reviews possible tools, including per-unit or value-based excise taxes on AI tokens, compute and chip taxes, gross receipts taxes and changes to income-tax rules, and it discusses the token tax proposed in H.R. 10044.",
-  "itemType": "government report",
+  "url": "https://capitolfax.com/2026/11/18/it%E2%80%99s-just-a-bill-369",
+  "summary": "Capitol Fax's daily bills roundup notes that HB2565, the striking-workers unemployment bill, moved to second reading in the House on Nov. 17. It summarizes objections from employer groups, including the Illinois Manufacturers' Association, about the bill's effect on the unemployment insurance trust fund.",
+  "itemType": "news report",
   "topics": [
-   "fed-6"
+   "il-9"
   ],
   "bills": [
-   "H.R. 10044"
+   "HB2565"
   ],
   "colleges": [
    "statewide"
   ],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-11-21",
+  "dateCaptured": "2026-11-22",
   "tier": 1
  },
  {
@@ -1296,6 +1527,28 @@
   "paywall": false,
   "dateCaptured": "2026-11-22",
   "tier": 3
+ },
+ {
+  "id": "crs-20261118-taxing-ai-alternative-approaches",
+  "headline": "Taxing AI: Alternative Approaches",
+  "outlet": "Congressional Research Service",
+  "pubDate": "2026-11-18",
+  "url": "https://www.everycrsreport.com/reports/R49520.html",
+  "summary": "This Congressional Research Service report (R49520) looks at proposals in the 119th Congress to tax artificial intelligence. It covers the arguments for, such as labor-market disruption and lost wage-tax revenue, and the arguments against, such as productivity and competitiveness. It reviews possible tools, including per-unit or value-based excise taxes on AI tokens, compute and chip taxes, gross receipts taxes and changes to income-tax rules, and it discusses the token tax proposed in H.R. 10044.",
+  "itemType": "government report",
+  "topics": [
+   "fed-6"
+  ],
+  "bills": [
+   "H.R. 10044"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-21",
+  "tier": 1
  },
  {
   "id": "durbin-20261118-student-loan-borrower-bill-of-rights",
@@ -1338,67 +1591,6 @@
   "paywall": false,
   "dateCaptured": "2026-11-23",
   "tier": 3
- },
- {
-  "id": "capfax-20261118-its-just-a-bill-hb2565",
-  "headline": "It's just a bill",
-  "outlet": "Capitol Fax",
-  "pubDate": "2026-11-18",
-  "url": "https://capitolfax.com/2026/11/18/it%E2%80%99s-just-a-bill-369",
-  "summary": "Capitol Fax's daily bills roundup notes that HB2565, the striking-workers unemployment bill, moved to second reading in the House on Nov. 17. It summarizes objections from employer groups, including the Illinois Manufacturers' Association, about the bill's effect on the unemployment insurance trust fund.",
-  "itemType": "news report",
-  "topics": [
-   "il-9"
-  ],
-  "bills": [
-   "HB2565"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-22",
-  "tier": 1
- },
- {
-  "id": "edweek-20261117-senate-gop-steady-education-funding",
-  "headline": "Senate GOP Proposes Steady Education Funding, Setting Up Budget Showdown",
-  "outlet": "Education Week",
-  "pubDate": "2026-11-17",
-  "url": "https://www.edweek.org/policy-politics/senate-gop-proposes-steady-education-funding-setting-up-budget-showdown/2026/11",
-  "summary": "Senate Republican appropriators released a fiscal 2027 Labor-HHS-Education bill that keeps most federal education programs at about current levels. That sets up negotiations with a House version that cuts more. The bill adds language requiring TRIO programs to be run in line with past practice and congressional intent, after this year's TRIO competitions drew bipartisan concern, and it gives Perkins career-technical education grants a small increase. Funding is frozen under a stopgap that runs through Dec. 11.",
-  "itemType": "news report",
-  "topics": [
-   "fed-3",
-   "fed-7"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": true,
-  "dateCaptured": "2026-11-21",
-  "tier": 3
- },
- {
-  "id": "hwh-20261117-psc-students-pioneer-book-bundle",
-  "headline": "Prairie State students call for changes to Pioneer Book Bundle",
-  "outlet": "Harvey World Herald",
-  "pubDate": "2026-11-17",
-  "url": "https://harveyworld.org/articles/education-youth/prairie-state-students-call-for-changes-to-pioneer-book-bundle/",
-  "summary": "At Prairie State College's Oct. 27 board meeting, the student trustee presented survey results on the college's automatic course-materials bundle, with students reporting trouble opting out and paying for materials some courses don't use. Administrators said ending the bundle would raise costs but they are open to changes. The board also approved a tentative 2026 property tax levy, with final levy action expected in December.",
-  "itemType": "news report",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Prairie State College"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-11-22",
-  "tier": 2
  },
  {
   "id": "bhfs-20261117-post-midterm-education",
@@ -1466,14 +1658,15 @@
   "tier": 3
  },
  {
-  "id": "sac-20261116-final-five-fy2027-funding-bills",
-  "headline": "Senate Appropriations Committee Releases Final Five FY 2027 Funding Bills",
-  "outlet": "U.S. Senate Committee on Appropriations",
-  "pubDate": "2026-11-16",
-  "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-final-five-fy-2027-funding-bills",
-  "summary": "The Senate Appropriations Committee released bill text, an explanatory statement and a summary for its fiscal 2027 Labor, Health and Human Services, Education, and Related Agencies bill, one of five spending bills released that day. The release describes the bill's education spending only in general terms. Program-level figures are in the linked bill documents.",
-  "itemType": "press release",
+  "id": "edweek-20261117-senate-gop-steady-education-funding",
+  "headline": "Senate GOP Proposes Steady Education Funding, Setting Up Budget Showdown",
+  "outlet": "Education Week",
+  "pubDate": "2026-11-17",
+  "url": "https://www.edweek.org/policy-politics/senate-gop-proposes-steady-education-funding-setting-up-budget-showdown/2026/11",
+  "summary": "Senate Republican appropriators released a fiscal 2027 Labor-HHS-Education bill that keeps most federal education programs at about current levels. That sets up negotiations with a House version that cuts more. The bill adds language requiring TRIO programs to be run in line with past practice and congressional intent, after this year's TRIO competitions drew bipartisan concern, and it gives Perkins career-technical education grants a small increase. Funding is frozen under a stopgap that runs through Dec. 11.",
+  "itemType": "news report",
   "topics": [
+   "fed-3",
    "fed-7"
   ],
   "bills": [],
@@ -1481,9 +1674,27 @@
    "statewide"
   ],
   "mentionsLocal1600": false,
-  "paywall": false,
+  "paywall": true,
   "dateCaptured": "2026-11-21",
   "tier": 3
+ },
+ {
+  "id": "hwh-20261117-psc-students-pioneer-book-bundle",
+  "headline": "Prairie State students call for changes to Pioneer Book Bundle",
+  "outlet": "Harvey World Herald",
+  "pubDate": "2026-11-17",
+  "url": "https://harveyworld.org/articles/education-youth/prairie-state-students-call-for-changes-to-pioneer-book-bundle/",
+  "summary": "At Prairie State College's Oct. 27 board meeting, the student trustee presented survey results on the college's automatic course-materials bundle, with students reporting trouble opting out and paying for materials some courses don't use. Administrators said ending the bundle would raise costs but they are open to changes. The board also approved a tentative 2026 property tax levy, with final levy action expected in December.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Prairie State College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-22",
+  "tier": 2
  },
  {
   "id": "cni-20261116-surplus-deficit-outlook",
@@ -1504,6 +1715,26 @@
   "paywall": false,
   "dateCaptured": "2026-11-21",
   "tier": 1
+ },
+ {
+  "id": "sac-20261116-final-five-fy2027-funding-bills",
+  "headline": "Senate Appropriations Committee Releases Final Five FY 2027 Funding Bills",
+  "outlet": "U.S. Senate Committee on Appropriations",
+  "pubDate": "2026-11-16",
+  "url": "https://www.appropriations.senate.gov/news/majority/senate-appropriations-committee-releases-final-five-fy-2027-funding-bills",
+  "summary": "The Senate Appropriations Committee released bill text, an explanatory statement and a summary for its fiscal 2027 Labor, Health and Human Services, Education, and Related Agencies bill, one of five spending bills released that day. The release describes the bill's education spending only in general terms. Program-level figures are in the linked bill documents.",
+  "itemType": "press release",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-11-21",
+  "tier": 3
  },
  {
   "id": "tci-20261115-student-loan-interest-cap-plans",
@@ -1584,12 +1815,12 @@
   "tier": 1
  },
  {
-  "id": "wttw-20261019-ccc-tentative-contract",
-  "headline": "City Colleges, Faculty and Professional Staff Reach Tentative Contract Hours Before Strike Set to Begin",
-  "outlet": "WTTW News",
+  "id": "suntimes-20261019-ccc-tentative-agreement",
+  "headline": "City Colleges of Chicago reach late-night tentative contract agreement to avoid strike",
+  "outlet": "Chicago Sun-Times",
   "pubDate": "2026-10-19",
-  "url": "https://news.wttw.com/node/55258",
-  "summary": "Local 1600 and City Colleges reached a tentative four-year agreement overnight, calling off the strike planned for Monday. The union says it includes raises that keep up with the cost of living, protected health insurance and AI safeguards; it goes to a member ratification vote and then to the City Colleges board.",
+  "url": "https://chicago.suntimes.com/education/2026/10/19/city-colleges-of-chicago-reach-late-night-tentative-contract-agreement-to-avoid-strike",
+  "summary": "The Sun-Times reports the overnight tentative agreement between Local 1600 and City Colleges, citing the union's description of a four-year deal with inflation-matching salaries, protected health insurance, AI safeguards and a path toward free developmental education. Classes continued as scheduled while the deal awaits ratification and board approval.",
   "itemType": "news report",
   "topics": [],
   "bills": [],
@@ -1602,12 +1833,12 @@
   "tier": 1
  },
  {
-  "id": "suntimes-20261019-ccc-tentative-agreement",
-  "headline": "City Colleges of Chicago reach late-night tentative contract agreement to avoid strike",
-  "outlet": "Chicago Sun-Times",
+  "id": "wttw-20261019-ccc-tentative-contract",
+  "headline": "City Colleges, Faculty and Professional Staff Reach Tentative Contract Hours Before Strike Set to Begin",
+  "outlet": "WTTW News",
   "pubDate": "2026-10-19",
-  "url": "https://chicago.suntimes.com/education/2026/10/19/city-colleges-of-chicago-reach-late-night-tentative-contract-agreement-to-avoid-strike",
-  "summary": "The Sun-Times reports the overnight tentative agreement between Local 1600 and City Colleges, citing the union's description of a four-year deal with inflation-matching salaries, protected health insurance, AI safeguards and a path toward free developmental education. Classes continued as scheduled while the deal awaits ratification and board approval.",
+  "url": "https://news.wttw.com/node/55258",
+  "summary": "Local 1600 and City Colleges reached a tentative four-year agreement overnight, calling off the strike planned for Monday. The union says it includes raises that keep up with the cost of living, protected health insurance and AI safeguards; it goes to a member ratification vote and then to the City Colleges board.",
   "itemType": "news report",
   "topics": [],
   "bills": [],

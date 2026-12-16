@@ -638,7 +638,7 @@
   "number": "H.R. 11313",
   "level": "Federal",
   "session": "119th Congress",
-  "title": "Higher Education Act: college reimbursements tied to student loan performance (short title not yet available)",
+  "title": "Higher Education Workforce Alignment Act of 2026",
   "status": "In House Education and Workforce Committee",
   "lastAction": "Referred to the House Committee on Education and Workforce",
   "lastActionDate": "2026-12-09",
@@ -650,7 +650,7 @@
   ],
   "isNew": true,
   "step": 2,
-  "summary": "Would amend the Higher Education Act of 1965 to require colleges and universities to make annual reimbursements to the Secretary of Education in certain cases, tied to the performance of certain federal student loans. The bill text was not available to this scan, so a fuller summary will be added once it can be read.",
+  "summary": "Would require colleges to repay the federal government each year for part of their former students' unpaid federal student loans, as a condition of taking part in the Direct Loan program. Colleges could not pass the cost on to students. The repayment formula is in the bill text, which was not available to this scan.",
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
@@ -671,7 +671,7 @@
   ],
   "isNew": true,
   "step": 2,
-  "summary": "Would require the Secretary of Education to set benchmarks for newly recognized accrediting agencies to evaluate colleges on completion rates, graduates' earnings and debt-to-income ratios. It would also block parts of the Education Department's Accreditation, Innovation, and Modernization (AIM) final rule and strengthen federal oversight of new accreditors. Summary based on news coverage; the bill text was not available to this scan.",
+  "summary": "Would have the Education Secretary set federal standards by the end of 2028 for how accreditors judge colleges on completion rates, graduates' earnings and debt compared with earnings. Accreditors would apply them starting July 1, 2029, and publish their benchmarks, sanctions and the colleges that fall short. It would also tighten oversight of new accreditors and block the Education Department's Oct. 30, 2026 accreditation rule.",
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
@@ -738,6 +738,27 @@
   "changes": "",
   "effect": "Community colleges could compete for the new grants; the program is not specific to Illinois.",
   "nextStep": "More procedural votes and a final Senate vote, possibly as soon as Dec. 17; if the Senate passes it unchanged, it goes to the president.",
+  "nextDate": ""
+ },
+ {
+  "number": "H.R. 11264",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Get Politics Out of Accreditation Act",
+  "status": "In House Education and Workforce Committee",
+  "lastAction": "Referred to the House Committee on Education and Workforce",
+  "lastActionDate": "2026-12-08",
+  "committee": "House Education and Workforce",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11264",
+  "topics": [
+   "fed-7"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would stop the Education Department from carrying out its Oct. 30, 2026 accreditation rule or any similar rule. States would have to confirm each year that they do not require colleges to use a specific accrediting agency, and accreditors could not have officers, staff or volunteers who hold certain government or state-linked roles. It would also change who can serve on the federal committee that reviews accreditors and extend that committee through September 2032.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  }
 ]
