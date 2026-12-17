@@ -522,7 +522,7 @@
   ],
   "isNew": true,
   "step": 2,
-  "summary": "Concerns the information given to borrowers about federal student loans, according to its title. The bill text was not available to this scan, so a fuller summary will be added once it can be read.",
+  "summary": "Would require lenders and servicers of federal student loans to give borrowers a plain-language disclosure of loan terms, estimated repayment costs and total expected cost before money is paid out, and monthly statements for the life of the loan, including while in school. The Education Department would have to test the disclosures with borrowers and report to Congress within 24 months.",
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
@@ -543,7 +543,7 @@
   ],
   "isNew": true,
   "step": 2,
-  "summary": "Concerns how federal student aid is administered, according to its title. The bill text was not available to this scan, so a fuller summary will be added once it can be read.",
+  "summary": "Would move federal student loans, Pell Grants and the FAFSA from the Education Department to the Treasury Department in three phases, starting with defaulted loans. All transfers would have to take effect within two years of enactment. Loan balances, interest rates and repayment terms would not change.",
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the Senate Health, Education, Labor, and Pensions Committee. The 119th Congress ends Jan. 3, 2027.",
@@ -725,8 +725,8 @@
   "session": "119th Congress",
   "title": "Farm, Food, and National Security Act of 2026 (Farm Bill)",
   "status": "On the Senate floor",
-  "lastAction": "Senate invoked cloture on the motion to proceed, 83-6",
-  "lastActionDate": "2026-12-14",
+  "lastAction": "Senate took up the bill; cloture motion filed on the measure",
+  "lastActionDate": "2026-12-15",
   "committee": "",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
   "topics": [
@@ -737,7 +737,7 @@
   "summary": "A five-year reauthorization of federal farm, food and rural programs. The negotiated text includes a new $20 million competitive grant program for community colleges and career and technical schools to build agriculture and natural resources training, covering equipment, faculty development and work-based learning.",
   "changes": "",
   "effect": "Community colleges could compete for the new grants; the program is not specific to Illinois.",
-  "nextStep": "More procedural votes and a final Senate vote, possibly as soon as Dec. 17; if the Senate passes it unchanged, it goes to the president.",
+  "nextStep": "A Senate vote to end debate, then final passage, possibly by Dec. 18. If the Senate passes it unchanged, it goes to the president; if amended, it returns to the House.",
   "nextDate": ""
  },
  {
@@ -759,6 +759,27 @@
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "S. 2511",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "College Transparency Act",
+  "status": "Passed the Senate; held at the desk in the House",
+  "lastAction": "Passed Senate with an amendment by unanimous consent; received in the House and held at the desk",
+  "lastActionDate": "2026-12-16",
+  "committee": "",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2511",
+  "topics": [
+   "fed-7"
+  ],
+  "isNew": true,
+  "step": 4,
+  "summary": "Would end the federal ban on a student-level data system and direct the National Center for Education Statistics to build one within five years. Colleges that take part in federal student aid programs would report data on enrollment, persistence, transfer and completion; the system would be matched with other federal records on costs, aid and earnings to publish results for each college. Data on citizenship or immigration status, health, grades, discipline, politics and religion could not be collected at the student level.",
+  "changes": "The Senate adopted a substitute amendment on the floor in December 2026, replacing the version approved in committee in July 2026.",
+  "effect": "Colleges in federal student aid programs, including community colleges.",
+  "nextStep": "The House must take it up and pass it before the 119th Congress ends on Jan. 3, 2027; otherwise it expires.",
   "nextDate": ""
  }
 ]

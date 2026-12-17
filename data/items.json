@@ -1,5 +1,139 @@
 [
  {
+  "id": "ihe-20261217-college-transparency-act-passes-senate",
+  "headline": "College Transparency Act Passes the Senate",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-17",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
+  "summary": "Inside Higher Ed reports that the Senate passed the bipartisan College Transparency Act, which would overturn the ban on federal student-level databases and require colleges to release more information on costs and student outcomes. The House voted to advance the proposal in 2022, but it did not become law. Its path in the House this year is uncertain: a longtime opponent, Rep. Virginia Foxx, remains influential for the two weeks left in this Congress.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [
+   "S. 2511"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "ccdaily-20261216-workforce-pell-promise-good-jobs",
+  "headline": "Workforce Pell: Delivering on the promise of good jobs",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-16",
+  "url": "https://www.ccdaily.com/2026/12/workforce-pell-delivering-on-the-promise-of-good-jobs/",
+  "summary": "A House subcommittee heard testimony Dec. 16 on the first months of Workforce Pell, which since July 1 has let students use Pell Grants for short-term job training. The Education Department has approved programs in 10 states. North Carolina's community colleges lead with 65 programs in the pipeline and 17 federally approved, while a witness said only 6 of Virginia's 175 short-term programs now qualify. Programs must reach 70 percent completion and job placement rates, plus earnings standards, and generally run 150 to 600 clock hours; witnesses said the length rules can shut out accelerated and evening programs.",
+  "itemType": "news report",
+  "topics": [
+   "fed-2"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261216-s2511-passed-senate",
+  "headline": "S. 2511: Passed Senate with an amendment by unanimous consent",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-16",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2511",
+  "summary": "The Senate passed the College Transparency Act by unanimous consent on Dec. 16 and sent it to the House, where it is being held at the desk. The bill would lift the ban on a federal student-level data system and have colleges in federal aid programs report enrollment, transfer and completion data for a public website on costs and outcomes. The House must pass it by Jan. 3, when this Congress ends, or it expires.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [
+   "S. 2511"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "morton-20261216-board-tax-levy",
+  "headline": "Regular Board Meeting, December 16, 2026 (board materials: 2026 tax levy)",
+  "outlet": "Morton College",
+  "pubDate": "2026-12-16",
+  "url": "https://www.morton.edu/s/December2026_Board-Materials_Regular-Meeting-sebc.pdf",
+  "summary": "The Morton College board was scheduled to vote Dec. 16 on its 2026 property tax levy. Minutes of the Nov. 18 meeting, included in the materials, put the estimated levy at $12,755,600, up $535,431 or 4.38 percent from last year's extended levy of $12,220,169. The agenda also includes a rooftop heating and cooling replacement agreement and a full-time chemistry faculty hire effective Jan. 14. The materials list proposals, not results, and the portion read does not restate the final levy amount.",
+  "itemType": "official statement",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Morton College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261215-hr11270-cloture-motion-filed",
+  "headline": "H.R. 11270: Senate took up the bill; cloture motion filed on the measure",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-15",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Senate agreed by voice vote on Dec. 15 to take up the five-year Farm Bill, and a motion to end debate on the bill was filed the same day. The House-passed text includes a new $20 million competitive grant program for community college agriculture and natural resources training. A final Senate vote could come by Friday, Dec. 18; if senators change the text, the bill must return to the House.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "nasfaa-20261215-ed-updates-pslf-counters",
+  "headline": "ED Updates PSLF Payment Counters Citing Biden Era ‘Errors’",
+  "outlet": "NASFAA",
+  "pubDate": "2026-12-15",
+  "url": "https://www.nasfaa.org/news-item/40401/ED_Updates_PSLF_Payment_Counters_Citing_Biden_Era_Errors",
+  "summary": "The Education Department released corrected Public Service Loan Forgiveness payment counts on Dec. 14 after finding errors in how loan servicers calculated and reported qualifying payments. It expects most borrowers to see no change and most adjusted counts to rise, though a small number may fall if a payment is ruled ineligible. Borrowers, who can include employees of public colleges, can check their counts under My Loans on StudentAid.gov, and those affected are to be notified.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 3
+ },
+ {
+  "id": "oakton-20261215-board-data-science-programs",
+  "headline": "Regular Meeting, December 15, 2026 (board book: new Data Science programs, purchases, grants)",
+  "outlet": "Oakton College",
+  "pubDate": "2026-12-15",
+  "url": "https://www.oakton.edu/_pdfs/board-books/2026/december-2026-board-book.pdf",
+  "summary": "The Oakton College board was asked on Dec. 15 to approve two new programs: a 40-credit Data Science certificate and a 61-credit associate degree that builds on it. The board book also lists $1,446,836 in purchases, led by $436,250 for Ventra passes and $346,500 for laptops, and reports $900,436 in grants, mostly state and federal adult education money. It previews a January discussion of an interim chief people officer and an executive search firm. The book lists proposals, not votes; minutes are not yet posted.",
+  "itemType": "official statement",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Oakton College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
   "id": "blockclub-20261215-washington-park-health-campus-zoning",
   "headline": "Lakeview High-Rise, Washington Park Health Campus OK'd By Zoning Committee",
   "outlet": "Block Club Chicago",
@@ -780,6 +914,24 @@
   "paywall": false,
   "dateCaptured": "2026-12-09",
   "tier": 2
+ },
+ {
+  "id": "tci-20261207-lawmakers-press-mcmahon-pslf-buyback",
+  "headline": "41 Lawmakers Press McMahon On PSLF Buyback Backlog As Waits Reach Two Years",
+  "outlet": "The College Investor",
+  "pubDate": "2026-12-07",
+  "url": "https://thecollegeinvestor.com/93815/pslf-buyback-letter-mcmahon/",
+  "summary": "Forty-one House Democrats wrote to Education Secretary Linda McMahon on Dec. 4 about delays in the Public Service Loan Forgiveness buyback program, which lets borrowers pay for past months that did not count toward forgiveness. The letter cites about 90,000 pending requests; the article puts average processing at 20 to 24 months, against an original estimate of 60 to 90 days. The lawmakers asked for written answers by Dec. 24, including when the backlog will clear.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 3
  },
  {
   "id": "nextgov-20261204-house-frontier-ai-safety-proposal",
