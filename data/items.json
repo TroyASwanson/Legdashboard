@@ -1,5 +1,63 @@
 [
  {
+  "id": "ppcland-20261218-national-ai-law-2027",
+  "headline": "Guthrie and Pallone want a national AI law in 2027, not a new committee",
+  "outlet": "PPC Land",
+  "pubDate": "2026-12-18",
+  "url": "https://ppc.land/guthrie-and-pallone-want-a-national-ai-law-in-2027-not-a-new-committee/",
+  "summary": "The current and incoming chairs of the House Energy and Commerce Committee said Dec. 14 that they want national AI legislation in 2027 and that Congress does not need a separate AI committee. The incoming chair announced Dec. 16 that leaders of the largest AI companies will be called to a hearing in early 2027; no date is set. Neither statement says whether a federal law would override state AI laws. The new Congress convenes Jan. 3.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 3
+ },
+ {
+  "id": "congress-20261217-hr11270-senate-cloture-92-7",
+  "headline": "H.R. 11270: Senate invoked cloture on the bill, 92-7",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-17",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Senate voted 92-7 on Dec. 17 to end debate on the five-year Farm Bill, the last procedural vote before final passage. The House-passed text includes a new $20 million competitive grant program for community college agriculture and natural resources training. News reports expected the final vote late Dec. 17 or on Dec. 18; its result had not been found when this was written. The vote count comes from news reports, not the official status file.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 1
+ },
+ {
+  "id": "lds-20261217-three-bills-ai-emergency-brake",
+  "headline": "Sen. Kelly Introduces Three Bills With AI Emergency Brake",
+  "outlet": "Let's Data Science",
+  "pubDate": "2026-12-17",
+  "url": "https://letsdatascience.com/news/sen-kelly-introduces-three-bills-with-ai-emergency-brake-ec675980",
+  "summary": "Three Senate AI bills were introduced Dec. 16. One directs two federal agencies to build a common framework for testing dangerous AI capabilities. Another places federal examiners inside the companies building the most advanced models, with power to pause training or internal use in an urgent national security threat. The third requires a safety review before AI is used in defense missions. The report gives no bill numbers or committee assignments and does not mention workers or colleges.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 3
+ },
+ {
   "id": "ihe-20261217-college-transparency-act-passes-senate",
   "headline": "College Transparency Act Passes the Senate",
   "outlet": "Inside Higher Ed",
@@ -18,6 +76,64 @@
   "paywall": false,
   "dateCaptured": "2026-12-17",
   "tier": 1
+ },
+ {
+  "id": "blockclub-20261216-city-council-washington-park-health-campus",
+  "headline": "City Council Approves Washington Park Health Campus Backed By UChicago, City Colleges",
+  "outlet": "Block Club Chicago",
+  "pubDate": "2026-12-16",
+  "url": "https://blockclubchicago.org/2026/12/16/city-council-approves-washington-park-health-campus-backed-by-uchicago-city-colleges/",
+  "summary": "The Chicago City Council approved the health, education and science campus planned by the University of Chicago and City Colleges at 370 E. Garfield Blvd., across from Washington Park. It will include a South Side campus for Malcolm X College. The first phase, which includes a parking garage and pedestrian plaza, is expected to cost up to $300 million, and construction will run in phases over several years, starting with UChicago Medicine pathology labs. The article itself could not be opened; this summary relies on the version City Colleges posted.",
+  "itemType": "news report",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Malcolm X College",
+   "City Colleges of Chicago"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261216-hr11474-referred-energy-commerce",
+  "headline": "H.R. 11474: Referred to the House Committee on Energy and Commerce",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-16",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+  "summary": "A new House bill filed Dec. 16 would set requirements for AI-generated content and create a federal Commission on Artificial Intelligence Transparency. It was sent to the House Energy and Commerce Committee the same day. The bill text was not yet available to this scan, and the bill expires if it is not enacted before the 119th Congress ends on Jan. 3, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "H.R. 11474"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 1
+ },
+ {
+  "id": "rollcall-20261216-democrats-ai-bill-of-rights-framework",
+  "headline": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework",
+  "outlet": "Roll Call",
+  "pubDate": "2026-12-16",
+  "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+  "summary": "House Democrats, who take the majority in January, released a 10-point AI framework on Dec. 16. It is not a bill. It calls for mandatory review of the most advanced AI models before release, notice when AI shapes decisions on jobs, education, housing, credit or health care, and a right to ask for a human decision-maker. It also proposes using AI token fees to lower payroll taxes and support Social Security. A House vote on the framework as a resolution is planned for early 2027, with legislation to follow.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5",
+   "fed-6"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 3
  },
  {
   "id": "ccdaily-20261216-workforce-pell-promise-good-jobs",
@@ -74,6 +190,26 @@
   "paywall": false,
   "dateCaptured": "2026-12-17",
   "tier": 1
+ },
+ {
+  "id": "shawlocal-20261215-new-illinois-laws-2027",
+  "headline": "New Illinois laws coming in 2027",
+  "outlet": "Shaw Local",
+  "pubDate": "2026-12-15",
+  "url": "https://www.shawlocal.com/news/2026/12/15/new-illinois-laws-coming-in-2027/",
+  "summary": "A roundup of new Illinois laws includes two on artificial intelligence. The Artificial Intelligence Safety Measures Act, signed in July, requires the developers of major AI models to publish how they assess catastrophic risks and to report incidents to the state. Senate Bill 2909 bars using AI to evaluate teachers professionally, while allowing it for administrative tasks. Another law, SB 2771, requires public colleges and universities to post the 988 suicide prevention line in prominent places.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 3
  },
  {
   "id": "congress-20261215-hr11270-cloture-motion-filed",
