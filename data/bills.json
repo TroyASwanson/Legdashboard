@@ -724,20 +724,20 @@
   "level": "Federal",
   "session": "119th Congress",
   "title": "Farm, Food, and National Security Act of 2026 (Farm Bill)",
-  "status": "On the Senate floor, awaiting final passage",
-  "lastAction": "Senate invoked cloture on the bill, 92-7",
-  "lastActionDate": "2026-12-17",
+  "status": "Passed both chambers; awaiting the president",
+  "lastAction": "Passed Senate, 88-9; goes to the president",
+  "lastActionDate": "2026-12-18",
   "committee": "",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
   "topics": [
    "fed-4"
   ],
   "isNew": true,
-  "step": 5,
-  "summary": "A five-year reauthorization of federal farm, food and rural programs. The negotiated text includes a new $20 million competitive grant program for community colleges and career and technical schools to build agriculture and natural resources training, covering equipment, faculty development and work-based learning.",
+  "step": 6,
+  "summary": "A five-year reauthorization of federal farm, food and rural programs. It includes a new competitive grant program, set at $20 million a year, for community colleges and career and technical schools to build agriculture and natural resources training, covering equipment, faculty development and work-based learning.",
   "changes": "",
   "effect": "Community colleges could compete for the new grants; the program is not specific to Illinois.",
-  "nextStep": "A final Senate passage vote, expected by Dec. 18. If the Senate passes it unchanged, it goes to the president; if amended, it returns to the House.",
+  "nextStep": "The president's signature. If it becomes law, Congress would still have to fund the college grant program each year.",
   "nextDate": ""
  },
  {
@@ -801,6 +801,27 @@
   "changes": "",
   "effect": "",
   "nextStep": "A hearing or markup in the House Energy and Commerce Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "H.R. 11498",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Annual student survey on discrimination at colleges (Higher Education Act amendment)",
+  "status": "In House Education and Workforce Committee",
+  "lastAction": "Referred to the House Committee on Education and Workforce",
+  "lastActionDate": "2026-12-16",
+  "committee": "House Education and Workforce",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11498",
+  "topics": [
+   "fed-7"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would require colleges that take part in federal student aid programs to survey students every year about their experiences with discrimination at the college. The requirement would be added to the Higher Education Act of 1965.",
+  "changes": "",
+  "effect": "Colleges that take part in federal student aid (Title IV) programs, not specific to Illinois.",
+  "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  }
 ]

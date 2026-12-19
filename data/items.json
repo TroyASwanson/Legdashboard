@@ -1,5 +1,67 @@
 [
  {
+  "id": "ccdaily-20261218-farm-bill-20m-grant-program",
+  "headline": "Washington Watch: Congress passes Farm Bill with $20M grant program for community colleges",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-18",
+  "url": "https://www.ccdaily.com/2026/12/washington-watch-congress-passes-farm-bill-with-20m-grant-program-for-community-colleges/",
+  "summary": "Congress has passed a Farm Bill that includes a new competitive grant program for community colleges, set at $20 million a year. Colleges could use the grants for agriculture and natural resources programs, including equipment, faculty development, and apprenticeships or other work-based learning. The bill awaits the president's signature, and Congress would still have to fund the program each year through appropriations. The article is by the American Association of Community Colleges, which supported the program.",
+  "itemType": "news report",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-19",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261218-hr11270-passed-senate-88-9",
+  "headline": "H.R. 11270: Passed Senate, 88-9; goes to the president",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-18",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Senate gave final approval to the five-year Farm Bill on Dec. 18, 88-9. The House passed it Dec. 11, 376-43, so it now goes to the president for a signature. It creates a competitive grant program, set at $20 million a year, for community college agriculture and natural resources training. The vote is taken from news reports; the official status file was not checked.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-19",
+  "tier": 1
+ },
+ {
+  "id": "law360-20261218-illinois-rules-ai-notification-mandate",
+  "headline": "Ill. Proposes Rules For AI Bias Law's Notification Mandate",
+  "outlet": "Law360",
+  "pubDate": "2026-12-18",
+  "url": "https://www.law360.com/articles/2569186/ill-proposes-rules-for-ai-bias-law-s-notification-mandate",
+  "summary": "The Illinois Department of Human Rights published proposed rules on how employers must tell workers when artificial intelligence is used in hiring, firing and other employment decisions. The department first proposed notice rules in May and postponed them in June. Only the opening of the article was readable, so the details and the public comment deadline are not confirmed here.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": true,
+  "dateCaptured": "2026-12-19",
+  "tier": 3
+ },
+ {
   "id": "ppcland-20261218-national-ai-law-2027",
   "headline": "Guthrie and Pallone want a national AI law in 2027, not a new committee",
   "outlet": "PPC Land",
@@ -15,6 +77,24 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-18",
+  "tier": 3
+ },
+ {
+  "id": "wand-20261217-illinois-ai-regulations-take-effect-jan-1",
+  "headline": "Illinois' nation-leading AI regulations take effect Jan. 1",
+  "outlet": "WAND",
+  "pubDate": "2026-12-17",
+  "url": "https://www.wandtv.com/2026/12/18/illinois-nation-leading-ai-regulations-take-effect-jan-1/",
+  "summary": "Two Illinois laws on artificial intelligence take effect Jan. 1, 2027. Public Act 104-0538 requires large AI developers to report each year on how they manage catastrophic risks, undergo independent audits, and report critical safety incidents within 72 hours, or 24 hours if there is imminent danger. It also protects employees who raise safety concerns. Public Act 104-0565 bars school administrators from using AI tools to write teacher evaluations.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-19",
   "tier": 3
  },
  {
@@ -75,6 +155,28 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261216-hr11498-referred-education-workforce",
+  "headline": "H.R. 11498: Referred to the House Committee on Education and Workforce",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-16",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11498",
+  "summary": "A new House bill introduced Dec. 16 would require colleges in federal student aid programs to survey students every year about their experiences with discrimination on campus. It was sent to the House Education and Workforce Committee the same day. It expires if it is not passed before this Congress ends Jan. 3, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [
+   "H.R. 11498"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-19",
   "tier": 1
  },
  {
@@ -588,6 +690,24 @@
   "paywall": false,
   "dateCaptured": "2026-12-15",
   "tier": 3
+ },
+ {
+  "id": "ihe-20261211-connecticut-rep-lead-house-education",
+  "headline": "Connecticut Rep Tapped to Lead House Education Committee",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-11",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
+  "summary": "House Democrats chose Rep. Jahana Hayes of Connecticut to chair the House education committee when their party takes control of the House in January. She won the full caucus vote 149-111 over Rep. Suzanne Bonamici of Oregon. Rep. Bobby Scott of Virginia, the party's leader on the committee since 2015, dropped out after finishing third in a steering committee vote. The committee handles federal college and student aid legislation.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-19",
+  "tier": 1
  },
  {
   "id": "aacc-20261211-washington-watch-weekly",
