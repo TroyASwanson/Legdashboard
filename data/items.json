@@ -1,5 +1,24 @@
 [
  {
+  "id": "forbes-20261218-revamp-student-loan-rules",
+  "headline": "Education Department Announces Major Revamp Of Student Loan Rules",
+  "outlet": "Forbes",
+  "pubDate": "2026-12-18",
+  "url": "https://forbes.com/sites/adamminsky/2026/12/18/education-department-announces-major-revamp-of-student-loan-rules",
+  "summary": "The article looks at what the Education Department's new rulemaking committee, called REFORM, could mean for student loan borrowers, with a focus on rules for loan discharges. The specific changes are not yet defined. The department is taking nominations for the panel, which is to meet in February and March 2027; draft rules and a public comment period would follow. The article says any changes likely would not take effect for at least a year.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1",
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-20",
+  "tier": 3
+ },
+ {
   "id": "ccdaily-20261218-farm-bill-20m-grant-program",
   "headline": "Washington Watch: Congress passes Farm Bill with $20M grant program for community colleges",
   "outlet": "Community College Daily",
@@ -80,6 +99,44 @@
   "tier": 3
  },
  {
+  "id": "ilga-20261217-hb2565-added-co-sponsor",
+  "headline": "HB2565: Added Co-Sponsor",
+  "outlet": "Illinois General Assembly",
+  "pubDate": "2026-12-17",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=2565&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "summary": "HB2565's bill history records a new House co-sponsor on Dec. 17, 2026. The bill, which would limit to two weeks the time that workers idled by a labor dispute are barred from unemployment benefits, remains on the House 2nd Reading calendar. It expires if it does not pass both chambers before the 104th General Assembly ends on Jan. 13, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "il-9"
+  ],
+  "bills": [
+   "HB2565"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-20",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261217-evaluating-workforce-pell-first-months",
+  "headline": "Evaluating Workforce Pell's First Months",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-17",
+  "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+  "summary": "A House higher education subcommittee held a hearing Dec. 16 on Workforce Pell, which extends Pell Grants to job training programs of 8 to 14 weeks. Ten states have approved programs so far; the article names Iowa, Indiana and North Carolina and does not mention Illinois. Programs must show completion and job placement rates of at least 70 percent and have operated for a year, and witnesses said data systems and short lead time have slowed approvals. The Education Department projects about 184,000 recipients in 2027-28 and a net cost of $3.2 billion over ten years.",
+  "itemType": "news report",
+  "topics": [
+   "fed-2"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-20",
+  "tier": 1
+ },
+ {
   "id": "wand-20261217-illinois-ai-regulations-take-effect-jan-1",
   "headline": "Illinois' nation-leading AI regulations take effect Jan. 1",
   "outlet": "WAND",
@@ -156,6 +213,25 @@
   "paywall": false,
   "dateCaptured": "2026-12-17",
   "tier": 1
+ },
+ {
+  "id": "newamerica-20261216-testimony-workforce-pell",
+  "headline": "Testimony: Workforce Pell Implementation",
+  "outlet": "New America",
+  "pubDate": "2026-12-16",
+  "url": "https://www.newamerica.org/insights/testimony-workforce-pell-implementation/",
+  "summary": "Iris Palmer, who directs community college work at the policy group New America, testified Dec. 16 before the House subcommittee on higher education and workforce development. She said Workforce Pell is rolling out at about the expected pace and recommended that Congress keep its quality requirements. Her other recommendations include continuing the federal community college training grants with a Workforce Pell focus, linking state education and employment data, supporting tribal colleges and restarting a federal employment data exchange.",
+  "itemType": "opinion or editorial",
+  "topics": [
+   "fed-2",
+   "fed-4"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-20",
+  "tier": 3
  },
  {
   "id": "congress-20261216-hr11498-referred-education-workforce",
