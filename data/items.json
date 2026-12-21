@@ -1,5 +1,61 @@
 [
  {
+  "id": "mvcc-20261221-board-page-lists-new-trustee",
+  "headline": "Board of Trustees page now lists Michael C. Quick as a trustee",
+  "outlet": "Moraine Valley Community College",
+  "pubDate": "2026-12-21",
+  "url": "https://www.morainevalley.edu/about/board-of-trustees/",
+  "summary": "Moraine Valley's board page lists Michael C. Quick of Tinley Park as a trustee starting in 2026 and shows no vacant seat. He was one of two people named as possible appointees on the agenda for the board's Dec. 15 special meeting, called to fill the seat left by Patricia Joan Murphy's resignation. The page does not give the date or vote of the appointment. The page is undated; the date shown here is the day this scan read it. The 2027 schedule lists the next board meeting on Feb. 2.",
+  "itemType": "webpage update",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Moraine Valley Community College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
+  "id": "cni-20261221-ai-regulations-new-2027-laws",
+  "headline": "AI regulations, consumer measures among new 2027 laws",
+  "outlet": "Capitol News Illinois",
+  "pubDate": "2026-12-21",
+  "url": "https://capitolnewsillinois.com/news/ai-regulations-consumer-measures-among-new-2027-laws/",
+  "summary": "Two Illinois AI laws take effect Jan. 1, 2027. Senate Bill 315 requires developers of the largest AI models, those with more than $500 million in yearly revenue, to publish safety reports, undergo outside audits and report dangerous incidents within 72 hours, or 24 hours if there is imminent risk of death or serious injury. Senate Bill 2909 bars school administrators from using AI to evaluate teachers. The story also covers House Bill 4420, which protects the editorial independence of public radio and TV stations tied to Illinois colleges and universities.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261218-hr11270-presented-to-president",
+  "headline": "H.R. 11270: Presented to the president",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-18",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Farm Bill was presented to the president on Dec. 18, 2026, the same day the U.S. Senate passed it 88-9 without changes. The president has 10 days, not counting Sundays, to sign or veto it. The bill includes a new competitive grant program for community colleges, set at $20 million a year, which Congress would still have to fund.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
   "id": "forbes-20261218-revamp-student-loan-rules",
   "headline": "Education Department Announces Major Revamp Of Student Loan Rules",
   "outlet": "Forbes",
@@ -578,6 +634,45 @@
   "tier": 3
  },
  {
+  "id": "nextgov-20261214-tech-bills-data-center-liability",
+  "headline": "Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more",
+  "outlet": "Nextgov/FCW",
+  "pubDate": "2026-12-14",
+  "url": "https://www.nextgov.com/policy/2026/12/tech-bills-week-1-year-suspension-data-center-construction-holding-ai-developers-liable-nonuser-harm-and-more/417788/",
+  "summary": "A roundup of AI bills filed in Congress the week of Dec. 7. A U.S. Senate bill would pause AI data center construction for a year unless projects meet five conditions, including paying their own utility costs and holding public hearings. The CLAIM Act, filed in both chambers, would let people sue AI developers over harm to nonusers without overriding state law. Others would set up a three-year pilot for sharing threat information with AI developers and require open-source AI platforms to keep registration records on users.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "S. 5889",
+   "S. 5886"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 3
+ },
+ {
+  "id": "pymnts-20261214-pause-frontier-ai-models-bill",
+  "headline": "Senate Bill Would Give Washington Power to Pause Frontier AI Models",
+  "outlet": "PYMNTS",
+  "pubDate": "2026-12-14",
+  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/",
+  "summary": "The Frontier Model Visibility Act, a bipartisan bill introduced in the U.S. Senate on Dec. 14, would require the largest AI developers to brief the Commerce Department at least every quarter and report serious threats within 72 hours. Commerce could order a temporary halt when an action creates a national security risk. It would cover developers with at least $500 million in yearly revenue or $1 billion in yearly spending on frontier models, and it leaves out open-weight models. The report gives no bill number or committee.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 3
+ },
+ {
   "id": "ace-20261214-congress-averts-shutdown-higher-ed-priorities",
   "headline": "Congress Averts Shutdown, Faces Decisions on Other Higher Education Priorities",
   "outlet": "American Council on Education",
@@ -1091,6 +1186,46 @@
   "paywall": false,
   "dateCaptured": "2026-12-15",
   "tier": 3
+ },
+ {
+  "id": "congress-20261209-s5889-referred-commerce",
+  "headline": "S. 5889: Read twice and referred to the Committee on Commerce, Science, and Transportation",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-09",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
+  "summary": "The Moratorium on AI Data Centers Act was introduced in the U.S. Senate on Dec. 9, 2026 and sent to the Senate Commerce, Science, and Transportation Committee. It would pause the building or upgrading of AI data centers for one year. It expires unless it passes both chambers before the 119th Congress ends on Jan. 3, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "S. 5889"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261209-s5886-referred-judiciary",
+  "headline": "S. 5886: Read twice and referred to the Committee on the Judiciary",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-09",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
+  "summary": "The CLAIM Act was introduced in the U.S. Senate on Dec. 9, 2026 and sent to the Senate Judiciary Committee. It would make the developers of AI models liable when an AI system injures someone who was not using it, and it would leave state laws in place. A companion bill was introduced in the U.S. House. Both expire when the 119th Congress ends on Jan. 3, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "S. 5886"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
  },
  {
   "id": "ccdaily-20261209-farm-bill-community-college-grant",

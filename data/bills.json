@@ -691,7 +691,7 @@
    "il-11"
   ],
   "isNew": false,
-  "step": 1,
+  "step": 2,
   "summary": "Creates the Fossil Fuel Divestment Act. It bars the General Assembly, State Employees, State Universities, Downstate Teachers and Judges retirement systems and the Illinois State Board of Investment from making new direct investments in fossil fuel companies, and requires existing holdings to be sold off over time, consistent with fiduciary duties. The systems would report on their holdings each year.",
   "changes": "A House committee amendment filed in March 2026 would replace the bill's text and set a five-year deadline to divest; it was referred to the Rules Committee.",
   "effect": "State Universities Retirement System (SURS) members and retirees at all 14 colleges.",
@@ -724,8 +724,8 @@
   "level": "Federal",
   "session": "119th Congress",
   "title": "Farm, Food, and National Security Act of 2026 (Farm Bill)",
-  "status": "Passed both chambers; awaiting the president",
-  "lastAction": "Passed Senate, 88-9; goes to the president",
+  "status": "Passed both chambers; with the president since Dec. 18",
+  "lastAction": "Presented to the president (passed Senate 88-9 the same day)",
   "lastActionDate": "2026-12-18",
   "committee": "",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
@@ -737,7 +737,7 @@
   "summary": "A five-year reauthorization of federal farm, food and rural programs. It includes a new competitive grant program, set at $20 million a year, for community colleges and career and technical schools to build agriculture and natural resources training, covering equipment, faculty development and work-based learning.",
   "changes": "",
   "effect": "Community colleges could compete for the new grants; the program is not specific to Illinois.",
-  "nextStep": "The president's signature. If it becomes law, Congress would still have to fund the college grant program each year.",
+  "nextStep": "The president has 10 days, not counting Sundays, from Dec. 18 to sign or veto the bill. If it becomes law, Congress would still have to fund the college grant program each year.",
   "nextDate": ""
  },
  {
@@ -822,6 +822,48 @@
   "changes": "",
   "effect": "Colleges that take part in federal student aid (Title IV) programs, not specific to Illinois.",
   "nextStep": "A hearing or markup in the House Education and Workforce Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "S. 5889",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "Moratorium on AI Data Centers Act",
+  "status": "In Senate Commerce Committee",
+  "lastAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation",
+  "lastActionDate": "2026-12-09",
+  "committee": "Senate Commerce, Science, and Transportation",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
+  "topics": [
+   "fed-5"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would stop the construction or upgrading of artificial intelligence data centers for one year. According to news coverage, a project could go ahead if it meets five conditions, including paying its own utility costs and holding public hearings.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the Senate Commerce, Science, and Transportation Committee. The 119th Congress ends Jan. 3, 2027.",
+  "nextDate": ""
+ },
+ {
+  "number": "S. 5886",
+  "level": "Federal",
+  "session": "119th Congress",
+  "title": "CLAIM Act (liability of AI developers)",
+  "status": "In Senate Judiciary Committee",
+  "lastAction": "Read twice and referred to the Committee on the Judiciary",
+  "lastActionDate": "2026-12-09",
+  "committee": "Senate Judiciary",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
+  "topics": [
+   "fed-5"
+  ],
+  "isNew": true,
+  "step": 2,
+  "summary": "Would make developers of AI models liable for foreseeable injuries to people who were not using the system, when the same conduct by a person would be negligence, an intentional tort or a crime. It would not override state law and would expire five years after enactment. A companion bill was introduced in the U.S. House.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "A hearing or markup in the Senate Judiciary Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
  }
 ]
