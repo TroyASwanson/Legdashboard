@@ -865,5 +865,26 @@
   "effect": "",
   "nextStep": "A hearing or markup in the Senate Judiciary Committee. The 119th Congress ends Jan. 3, 2027.",
   "nextDate": ""
+ },
+ {
+  "number": "HB4304",
+  "level": "Illinois",
+  "session": "104th General Assembly",
+  "title": "Higher Education Student Support and Academic Freedom Act",
+  "status": "Public Act 104-0768; takes effect Jan. 1, 2027",
+  "lastAction": "Public Act . . . . . . . . . 104-0768",
+  "lastActionDate": "2026-08-07",
+  "committee": "",
+  "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=4304&GAID=18&DocTypeID=HB&GA=104&SessionID=114",
+  "topics": [
+   "il-3"
+  ],
+  "isNew": false,
+  "step": 7,
+  "summary": "Creates the Higher Education Student Support and Academic Freedom Act, which sets goals for Illinois public colleges and universities. They include protecting free speech, assembly and academic freedom, handling discrimination and harassment complaints, providing disability accommodations, and publishing clear course, credit, tuition and fee information.",
+  "changes": "",
+  "effect": "",
+  "nextStep": "None; it is law (Public Act 104-0768) and takes effect Jan. 1, 2027.",
+  "nextDate": ""
  }
 ]

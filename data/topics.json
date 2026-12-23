@@ -57,7 +57,8 @@
   "description": "Academic freedom language in Illinois statute.",
   "colleges": "All 14 colleges",
   "bills": [
-   "SB2202"
+   "SB2202",
+   "HB4304"
   ],
   "billNote": ""
  },
