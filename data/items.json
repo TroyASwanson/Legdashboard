@@ -1,5 +1,27 @@
 [
  {
+  "id": "congress-20261223-hr11270-signed-by-president",
+  "headline": "H.R. 11270: Signed by the president",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-23",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The president signed the Farm Bill (H.R. 11270) into law on Dec. 23, 2026, after the U.S. Senate passed it 88-9 on Dec. 18. The five-year law includes a new competitive grant program for community colleges and career and technical schools, set at $20 million a year, which Congress would still have to fund. A public law number had not been assigned at scan time.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-24",
+  "tier": 1
+ },
+ {
   "id": "mvcc-20261221-board-page-lists-new-trustee",
   "headline": "Board of Trustees page now lists Michael C. Quick as a trustee",
   "outlet": "Moraine Valley Community College",
