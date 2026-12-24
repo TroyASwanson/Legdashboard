@@ -283,7 +283,10 @@ var STEP_GENERIC=["Introduced","First-chamber committee","First-chamber floor","
 function firstChamber(b){var n=String(b.number||"").toUpperCase().replace(/[^A-Z]/g,"");return n.charAt(0)==="S"?"Senate":"House";}
 function stepNames(b){var f=firstChamber(b),o=f==="House"?"Senate":"House";return ["Introduced",f+" committee",f+" floor",o+" committee",o+" floor",b.level==="Federal"?"President":"Governor","Law"];}
 function stepOf(b){var s=+b.step||0;if(s>=1&&s<=7)return s;var old=+b.stage||0;return [0,1,2,4,6,6,7][old]||0;}
-function stepNow(b,s){if(s===7)return "Became law";if(s===1)return "Introduced; not yet in a committee";var n=stepNames(b)[s-1];if(s===6)return b.level==="Federal"?"With the president":"With the governor";return (s===2||s===4?"In ":"Awaiting ")+n+(s===3||s===5?" vote":"");}
+/* A bill sent back to (or still held in) House Rules or Senate Assignments after step 1 is waiting there,
+   not in a committee or on the floor. `committee` says so; the bar still shows the furthest step reached. */
+function heldIn(b,s){if(b.level!=="Illinois"||s<2||s>5)return "";var m=/^\s*(House Rules|Senate Assignments)\b/i.exec(b.committee||"");return m?(m[1].toLowerCase()==="house rules"?"House Rules":"Senate Assignments"):"";}
+function stepNow(b,s){var held=heldIn(b,s);if(held)return "Waiting in "+held;if(s===7)return "Became law";if(s===1)return "Introduced; not yet in a committee";var n=stepNames(b)[s-1];if(s===6)return b.level==="Federal"?"With the president":"With the governor";return (s===2||s===4?"In ":"Awaiting ")+n+(s===3||s===5?" vote":"");}
 function sessionIdOf(b){for(var i=0;i<D.sessions.length;i++){var s=D.sessions[i];for(var j=0;j<(s.parts||[]).length;j++)if(s.parts[j].session===b.session)return s.id;}return "other";}
 function sessionsSorted(){return D.sessions.slice().sort(function(a,b){return a.id<b.id?1:-1;});}
 /* The current session is the newest one listed in sessions.json, even before any of its bills are filed.
@@ -300,7 +303,7 @@ function progress(b,compact){
   var st=stepOf(b);if(!st)return "";
   var names=stepNames(b),bar="",lab="";
   for(var i=1;i<=7;i++){var c=(i<st||st===7)?"done":(i===st?"cur":"");bar+='<span class="'+c+'"></span>';lab+='<span class="'+(i===st?"cur":"")+'">'+esc(names[i-1])+'</span>';}
-  return '<div class="prog'+(compact?" compact":"")+'"><div class="prog-now">'+esc(stepNow(b,st))+' <span>· step '+st+' of 7</span></div><div class="prog-bar" role="img" aria-label="'+esc(stepNow(b,st))+', step '+st+' of 7">'+bar+'</div><div class="prog-labels" aria-hidden="true">'+lab+'</div></div>';
+  return '<div class="prog'+(compact?" compact":"")+'"><div class="prog-now">'+esc(stepNow(b,st))+' <span>· '+(heldIn(b,st)?'reached ':'')+'step '+st+' of 7</span></div><div class="prog-bar" role="img" aria-label="'+esc(stepNow(b,st))+', '+(heldIn(b,st)?'reached ':'')+'step '+st+' of 7">'+bar+'</div><div class="prog-labels" aria-hidden="true">'+lab+'</div></div>';
 }
 function nextText(b){
   if(!b.nextStep)return "";
@@ -531,11 +534,13 @@ function placeholderCard(p,t,part){
     '<div class="prog"><div class="prog-now">Not yet introduced <span>· step 0 of 7</span></div><div class="prog-bar" role="img" aria-label="Not yet introduced">'+bar+'</div><div class="prog-labels" aria-hidden="true">'+lab+'</div></div>'+
     '<dl class="bc-dl">'+dl+'</dl></article>';
 }
+/* A bill fills its topic's priority slot unless the scan marked it `priority: false` (same subject, not our bill). */
+function isPriorityBill(b,topicId){return b.priority!==false&&(b.topics||[]).indexOf(topicId)>-1;}
 function prioritySection(pr,list,focus,part){
   var used={},waiting=0,body="";
   pr.items.forEach(function(p,i){
     var t=topic(p.topic);
-    var bl=list.filter(function(b){return (b.topics||[]).indexOf(p.topic)>-1;});
+    var bl=list.filter(function(b){return isPriorityBill(b,p.topic);});
     bl.forEach(function(b){used[b.number]=1;});
     if(!bl.length)waiting++;
     body+='<li class="prio"><div class="prio-h"><span class="rank">'+(i+1)+'</span><h3>'+esc(p.name)+'</h3>'+(bl.length?'<span class="wkpill">Filed</span>':'')+'</div><div class="bgrid">'+(bl.length?bl.map(function(b){return billCard(b,focus);}).join(""):placeholderCard(p,t,part))+'</div></li>';
@@ -571,7 +576,7 @@ function viewBills(focus){
   var inSess=D.bills.filter(function(b){return b.level==="Illinois"&&sessionIdOf(b)===billSession;});
   var wk=inSess.filter(function(b){return ageDays(b.lastActionDate)<=7;}).length;
   app.innerHTML='<div class="topic-head"><h1>Bills</h1><p>Illinois bills the dashboard tracks, with a plain-language summary, where each stands, and what comes next. Status comes from Illinois General Assembly records; each bill number opens the official bill page.</p></div>'+
-    '<div class="sessbar"><label for="b-sess">Session <select id="b-sess">'+opts+'</select></label><div class="weekly"><span class="dot" aria-hidden="true"></span><span><b>'+plural(wk,"bill")+' with action this week</b> <span class="meta">of '+inSess.length+' tracked this session'+(function(){var p=prioritiesFor(billSession,"Illinois");if(!p)return "";var w=p.items.filter(function(x){return !inSess.some(function(b){return (b.topics||[]).indexOf(x.topic)>-1;});}).length;return w?' · '+w+' of '+p.items.length+' priorities awaiting a bill number':'';})()+'</span></span></div></div>'+
+    '<div class="sessbar"><label for="b-sess">Session <select id="b-sess">'+opts+'</select></label><div class="weekly"><span class="dot" aria-hidden="true"></span><span><b>'+plural(wk,"bill")+' with action this week</b> <span class="meta">of '+inSess.length+' tracked this session'+(function(){var p=prioritiesFor(billSession,"Illinois");if(!p)return "";var w=p.items.filter(function(x){return !inSess.some(function(b){return isPriorityBill(b,x.topic);});}).length;return w?' · '+w+' of '+p.items.length+' priorities awaiting a bill number':'';})()+'</span></span></div></div>'+
     section("Illinois","Illinois");
   document.getElementById("b-sess").addEventListener("change",function(e){billSession=e.target.value;if(location.hash!=="#/bills")location.hash="#/bills";else{viewBills("");}});
   if(focus){var r=document.getElementById("bill-"+focus);if(r){setTimeout(function(){r.scrollIntoView({block:"start"});r.focus({preventScroll:true});},0);}}
