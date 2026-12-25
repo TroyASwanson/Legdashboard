@@ -22,22 +22,24 @@
   "tier": 1
  },
  {
-  "id": "mvcc-20261221-board-page-lists-new-trustee",
-  "headline": "Board of Trustees page now lists Michael C. Quick as a trustee",
-  "outlet": "Moraine Valley Community College",
-  "pubDate": "2026-12-21",
-  "url": "https://www.morainevalley.edu/about/board-of-trustees/",
-  "summary": "Moraine Valley's board page lists Michael C. Quick of Tinley Park as a trustee starting in 2026 and shows no vacant seat. He was one of two people named as possible appointees on the agenda for the board's Dec. 15 special meeting, called to fill the seat left by Patricia Joan Murphy's resignation. The page does not give the date or vote of the appointment. The page is undated; the date shown here is the day this scan read it. The 2027 schedule lists the next board meeting on Feb. 2.",
-  "itemType": "webpage update",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Moraine Valley Community College"
+  "id": "npr-20261223-new-congress-education",
+  "headline": "Trump upended education in America. What can a new Congress do about it?",
+  "outlet": "NPR (via KJZZ)",
+  "pubDate": "2026-12-23",
+  "url": "https://kjzz.org/politics/2026-12-23/trump-upended-education-in-america-what-can-a-new-congress-do-about-it",
+  "summary": "An NPR analysis looks at what the new Congress that convenes in January 2027 could do about the administration's education changes. Only Congress can close the U.S. Department of Education, it notes, and lawmakers could use spending bills or stand-alone bills to block the transfer of its programs to other agencies, though a presidential veto would be a major obstacle. On higher education it covers the accreditation rule overhaul, the maximum Pell Grant (flat at $7,395 since 2023) and a projected Pell shortfall, the new Workforce Pell program, and student loan changes that replaced the SAVE plan with the Repayment Assistance Plan and capped some borrowing. It does not specifically address community colleges.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7",
+   "fed-2",
+   "fed-1"
   ],
+  "bills": [],
+  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-21",
-  "tier": 1
+  "dateCaptured": "2026-12-25",
+  "tier": 3
  },
  {
   "id": "cni-20261221-ai-regulations-new-2027-laws",
@@ -58,43 +60,22 @@
   "tier": 1
  },
  {
-  "id": "congress-20261218-hr11270-presented-to-president",
-  "headline": "H.R. 11270: Presented to the president",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-12-18",
-  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-  "summary": "The Farm Bill was presented to the president on Dec. 18, 2026, the same day the U.S. Senate passed it 88-9 without changes. The president has 10 days, not counting Sundays, to sign or veto it. The bill includes a new competitive grant program for community colleges, set at $20 million a year, which Congress would still have to fund.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-4"
+  "id": "mvcc-20261221-board-page-lists-new-trustee",
+  "headline": "Board of Trustees page now lists Michael C. Quick as a trustee",
+  "outlet": "Moraine Valley Community College",
+  "pubDate": "2026-12-21",
+  "url": "https://www.morainevalley.edu/about/board-of-trustees/",
+  "summary": "Moraine Valley's board page lists Michael C. Quick of Tinley Park as a trustee starting in 2026 and shows no vacant seat. He was one of two people named as possible appointees on the agenda for the board's Dec. 15 special meeting, called to fill the seat left by Patricia Joan Murphy's resignation. The page does not give the date or vote of the appointment. The page is undated; the date shown here is the day this scan read it. The 2027 schedule lists the next board meeting on Feb. 2.",
+  "itemType": "webpage update",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Moraine Valley Community College"
   ],
-  "bills": [
-   "H.R. 11270"
-  ],
-  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-21",
   "tier": 1
- },
- {
-  "id": "forbes-20261218-revamp-student-loan-rules",
-  "headline": "Education Department Announces Major Revamp Of Student Loan Rules",
-  "outlet": "Forbes",
-  "pubDate": "2026-12-18",
-  "url": "https://forbes.com/sites/adamminsky/2026/12/18/education-department-announces-major-revamp-of-student-loan-rules",
-  "summary": "The article looks at what the Education Department's new rulemaking committee, called REFORM, could mean for student loan borrowers, with a focus on rules for loan discharges. The specific changes are not yet defined. The department is taking nominations for the panel, which is to meet in February and March 2027; draft rules and a public comment period would follow. The article says any changes likely would not take effect for at least a year.",
-  "itemType": "news report",
-  "topics": [
-   "fed-1",
-   "fed-7"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-20",
-  "tier": 3
  },
  {
   "id": "ccdaily-20261218-farm-bill-20m-grant-program",
@@ -141,6 +122,63 @@
   "tier": 1
  },
  {
+  "id": "congress-20261218-hr11270-presented-to-president",
+  "headline": "H.R. 11270: Presented to the president",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-18",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Farm Bill was presented to the president on Dec. 18, 2026, the same day the U.S. Senate passed it 88-9 without changes. The president has 10 days, not counting Sundays, to sign or veto it. The bill includes a new competitive grant program for community colleges, set at $20 million a year, which Congress would still have to fund.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
+  "id": "ey-20261218-ai-data-center-tax-proposals",
+  "headline": "AI data center tax proposals released ahead of expected 2027 focus",
+  "outlet": "EY Tax News",
+  "pubDate": "2026-12-18",
+  "url": "https://taxnews.ey.com/news/2026-2706-ai-data-center-tax-proposals-released-ahead-of-expected-2027-focus",
+  "summary": "EY's tax news service rounds up proposals in Congress to tax AI companies or data centers, which it expects to be a major issue in the 120th Congress in 2027. They include the Tax AI Data Centers Act (S. 5962 and H.R. 11462), introduced Dec. 15, which would tax electricity use by large AI data centers at 10 to 20 cents per kilowatt-hour; a U.S. Senate discussion draft for an excise tax on data center operators' receipts; and the U.S. House Democrats' AI framework, which mentions token fees on AI to help lower payroll taxes. It also lists Republican bills to end tax breaks for data centers and a U.S. Senate bill to add 26 weeks of benefits for unemployed workers in full-time retraining.",
+  "itemType": "news report",
+  "topics": [
+   "fed-6"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-25",
+  "tier": 3
+ },
+ {
+  "id": "forbes-20261218-revamp-student-loan-rules",
+  "headline": "Education Department Announces Major Revamp Of Student Loan Rules",
+  "outlet": "Forbes",
+  "pubDate": "2026-12-18",
+  "url": "https://forbes.com/sites/adamminsky/2026/12/18/education-department-announces-major-revamp-of-student-loan-rules",
+  "summary": "The article looks at what the Education Department's new rulemaking committee, called REFORM, could mean for student loan borrowers, with a focus on rules for loan discharges. The specific changes are not yet defined. The department is taking nominations for the panel, which is to meet in February and March 2027; draft rules and a public comment period would follow. The article says any changes likely would not take effect for at least a year.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1",
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-20",
+  "tier": 3
+ },
+ {
   "id": "law360-20261218-illinois-rules-ai-notification-mandate",
   "headline": "Ill. Proposes Rules For AI Bias Law's Notification Mandate",
   "outlet": "Law360",
@@ -177,6 +215,28 @@
   "tier": 3
  },
  {
+  "id": "congress-20261217-hr11270-senate-cloture-92-7",
+  "headline": "H.R. 11270: Senate invoked cloture on the bill, 92-7",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-17",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Senate voted 92-7 on Dec. 17 to end debate on the five-year Farm Bill, the last procedural vote before final passage. The House-passed text includes a new $20 million competitive grant program for community college agriculture and natural resources training. News reports expected the final vote late Dec. 17 or on Dec. 18; its result had not been found when this was written. The vote count comes from news reports, not the official status file.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 1
+ },
+ {
   "id": "hechinger-20261217-student-loan-system-getting-worse",
   "headline": "The Trump administration promised to fix the student loan system. Borrowers say it’s getting worse",
   "outlet": "The Hechinger Report",
@@ -192,6 +252,44 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-23",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261217-college-transparency-act-passes-senate",
+  "headline": "College Transparency Act Passes the Senate",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-17",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
+  "summary": "Inside Higher Ed reports that the Senate passed the bipartisan College Transparency Act, which would overturn the ban on federal student-level databases and require colleges to release more information on costs and student outcomes. The House voted to advance the proposal in 2022, but it did not become law. Its path in the House this year is uncertain: a longtime opponent, Rep. Virginia Foxx, remains influential for the two weeks left in this Congress.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [
+   "S. 2511"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261217-evaluating-workforce-pell-first-months",
+  "headline": "Evaluating Workforce Pell's First Months",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-17",
+  "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
+  "summary": "A House higher education subcommittee held a hearing Dec. 16 on Workforce Pell, which extends Pell Grants to job training programs of 8 to 14 weeks. Ten states have approved programs so far; the article names Iowa, Indiana and North Carolina and does not mention Illinois. Programs must show completion and job placement rates of at least 70 percent and have operated for a year, and witnesses said data systems and short lead time have slowed approvals. The Education Department projects about 184,000 recipients in 2027-28 and a net cost of $3.2 billion over ten years.",
+  "itemType": "news report",
+  "topics": [
+   "fed-2"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-20",
   "tier": 1
  },
  {
@@ -215,22 +313,22 @@
   "tier": 1
  },
  {
-  "id": "ihe-20261217-evaluating-workforce-pell-first-months",
-  "headline": "Evaluating Workforce Pell's First Months",
-  "outlet": "Inside Higher Ed",
+  "id": "lds-20261217-three-bills-ai-emergency-brake",
+  "headline": "Sen. Kelly Introduces Three Bills With AI Emergency Brake",
+  "outlet": "Let's Data Science",
   "pubDate": "2026-12-17",
-  "url": "https://www.insidehighered.com/news/tech-innovation/alternative-credentials/2026/12/17/evaluating-workforce-pells-first-months",
-  "summary": "A House higher education subcommittee held a hearing Dec. 16 on Workforce Pell, which extends Pell Grants to job training programs of 8 to 14 weeks. Ten states have approved programs so far; the article names Iowa, Indiana and North Carolina and does not mention Illinois. Programs must show completion and job placement rates of at least 70 percent and have operated for a year, and witnesses said data systems and short lead time have slowed approvals. The Education Department projects about 184,000 recipients in 2027-28 and a net cost of $3.2 billion over ten years.",
+  "url": "https://letsdatascience.com/news/sen-kelly-introduces-three-bills-with-ai-emergency-brake-ec675980",
+  "summary": "Three Senate AI bills were introduced Dec. 16. One directs two federal agencies to build a common framework for testing dangerous AI capabilities. Another places federal examiners inside the companies building the most advanced models, with power to pause training or internal use in an urgent national security threat. The third requires a safety review before AI is used in defense missions. The report gives no bill numbers or committee assignments and does not mention workers or colleges.",
   "itemType": "news report",
   "topics": [
-   "fed-2"
+   "fed-5"
   ],
   "bills": [],
   "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-20",
-  "tier": 1
+  "dateCaptured": "2026-12-18",
+  "tier": 3
  },
  {
   "id": "wand-20261217-illinois-ai-regulations-take-effect-jan-1",
@@ -251,107 +349,6 @@
   "tier": 3
  },
  {
-  "id": "congress-20261217-hr11270-senate-cloture-92-7",
-  "headline": "H.R. 11270: Senate invoked cloture on the bill, 92-7",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-12-17",
-  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-  "summary": "The Senate voted 92-7 on Dec. 17 to end debate on the five-year Farm Bill, the last procedural vote before final passage. The House-passed text includes a new $20 million competitive grant program for community college agriculture and natural resources training. News reports expected the final vote late Dec. 17 or on Dec. 18; its result had not been found when this was written. The vote count comes from news reports, not the official status file.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-4"
-  ],
-  "bills": [
-   "H.R. 11270"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-18",
-  "tier": 1
- },
- {
-  "id": "lds-20261217-three-bills-ai-emergency-brake",
-  "headline": "Sen. Kelly Introduces Three Bills With AI Emergency Brake",
-  "outlet": "Let's Data Science",
-  "pubDate": "2026-12-17",
-  "url": "https://letsdatascience.com/news/sen-kelly-introduces-three-bills-with-ai-emergency-brake-ec675980",
-  "summary": "Three Senate AI bills were introduced Dec. 16. One directs two federal agencies to build a common framework for testing dangerous AI capabilities. Another places federal examiners inside the companies building the most advanced models, with power to pause training or internal use in an urgent national security threat. The third requires a safety review before AI is used in defense missions. The report gives no bill numbers or committee assignments and does not mention workers or colleges.",
-  "itemType": "news report",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-18",
-  "tier": 3
- },
- {
-  "id": "ihe-20261217-college-transparency-act-passes-senate",
-  "headline": "College Transparency Act Passes the Senate",
-  "outlet": "Inside Higher Ed",
-  "pubDate": "2026-12-17",
-  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/17/college-transparency-act-passes-senate",
-  "summary": "Inside Higher Ed reports that the Senate passed the bipartisan College Transparency Act, which would overturn the ban on federal student-level databases and require colleges to release more information on costs and student outcomes. The House voted to advance the proposal in 2022, but it did not become law. Its path in the House this year is uncertain: a longtime opponent, Rep. Virginia Foxx, remains influential for the two weeks left in this Congress.",
-  "itemType": "news report",
-  "topics": [
-   "fed-7"
-  ],
-  "bills": [
-   "S. 2511"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-17",
-  "tier": 1
- },
- {
-  "id": "newamerica-20261216-testimony-workforce-pell",
-  "headline": "Testimony: Workforce Pell Implementation",
-  "outlet": "New America",
-  "pubDate": "2026-12-16",
-  "url": "https://www.newamerica.org/insights/testimony-workforce-pell-implementation/",
-  "summary": "Iris Palmer, who directs community college work at the policy group New America, testified Dec. 16 before the House subcommittee on higher education and workforce development. She said Workforce Pell is rolling out at about the expected pace and recommended that Congress keep its quality requirements. Her other recommendations include continuing the federal community college training grants with a Workforce Pell focus, linking state education and employment data, supporting tribal colleges and restarting a federal employment data exchange.",
-  "itemType": "opinion or editorial",
-  "topics": [
-   "fed-2",
-   "fed-4"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-20",
-  "tier": 3
- },
- {
-  "id": "congress-20261216-hr11498-referred-education-workforce",
-  "headline": "H.R. 11498: Referred to the House Committee on Education and Workforce",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-12-16",
-  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11498",
-  "summary": "A new House bill introduced Dec. 16 would require colleges in federal student aid programs to survey students every year about their experiences with discrimination on campus. It was sent to the House Education and Workforce Committee the same day. It expires if it is not passed before this Congress ends Jan. 3, 2027.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-7"
-  ],
-  "bills": [
-   "H.R. 11498"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-19",
-  "tier": 1
- },
- {
   "id": "blockclub-20261216-city-council-washington-park-health-campus",
   "headline": "City Council Approves Washington Park Health Campus Backed By UChicago, City Colleges",
   "outlet": "Block Club Chicago",
@@ -368,6 +365,24 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-18",
+  "tier": 1
+ },
+ {
+  "id": "ccdaily-20261216-workforce-pell-promise-good-jobs",
+  "headline": "Workforce Pell: Delivering on the promise of good jobs",
+  "outlet": "Community College Daily",
+  "pubDate": "2026-12-16",
+  "url": "https://www.ccdaily.com/2026/12/workforce-pell-delivering-on-the-promise-of-good-jobs/",
+  "summary": "A House subcommittee heard testimony Dec. 16 on the first months of Workforce Pell, which since July 1 has let students use Pell Grants for short-term job training. The Education Department has approved programs in 10 states. North Carolina's community colleges lead with 65 programs in the pipeline and 17 federally approved, while a witness said only 6 of Virginia's 175 short-term programs now qualify. Programs must reach 70 percent completion and job placement rates, plus earnings standards, and generally run 150 to 600 clock hours; witnesses said the length rules can shut out accelerated and evening programs.",
+  "itemType": "news report",
+  "topics": [
+   "fed-2"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
   "tier": 1
  },
  {
@@ -391,40 +406,25 @@
   "tier": 1
  },
  {
-  "id": "rollcall-20261216-democrats-ai-bill-of-rights-framework",
-  "headline": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework",
-  "outlet": "Roll Call",
+  "id": "congress-20261216-hr11498-referred-education-workforce",
+  "headline": "H.R. 11498: Referred to the House Committee on Education and Workforce",
+  "outlet": "Congress (govinfo)",
   "pubDate": "2026-12-16",
-  "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
-  "summary": "House Democrats, who take the majority in January, released a 10-point AI framework on Dec. 16. It is not a bill. It calls for mandatory review of the most advanced AI models before release, notice when AI shapes decisions on jobs, education, housing, credit or health care, and a right to ask for a human decision-maker. It also proposes using AI token fees to lower payroll taxes and support Social Security. A House vote on the framework as a resolution is planned for early 2027, with legislation to follow.",
-  "itemType": "news report",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11498",
+  "summary": "A new House bill introduced Dec. 16 would require colleges in federal student aid programs to survey students every year about their experiences with discrimination on campus. It was sent to the House Education and Workforce Committee the same day. It expires if it is not passed before this Congress ends Jan. 3, 2027.",
+  "itemType": "official statement",
   "topics": [
-   "fed-5",
-   "fed-6"
+   "fed-7"
   ],
-  "bills": [],
-  "colleges": [],
+  "bills": [
+   "H.R. 11498"
+  ],
+  "colleges": [
+   "statewide"
+  ],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-18",
-  "tier": 3
- },
- {
-  "id": "ccdaily-20261216-workforce-pell-promise-good-jobs",
-  "headline": "Workforce Pell: Delivering on the promise of good jobs",
-  "outlet": "Community College Daily",
-  "pubDate": "2026-12-16",
-  "url": "https://www.ccdaily.com/2026/12/workforce-pell-delivering-on-the-promise-of-good-jobs/",
-  "summary": "A House subcommittee heard testimony Dec. 16 on the first months of Workforce Pell, which since July 1 has let students use Pell Grants for short-term job training. The Education Department has approved programs in 10 states. North Carolina's community colleges lead with 65 programs in the pipeline and 17 federally approved, while a witness said only 6 of Virginia's 175 short-term programs now qualify. Programs must reach 70 percent completion and job placement rates, plus earnings standards, and generally run 150 to 600 clock hours; witnesses said the length rules can shut out accelerated and evening programs.",
-  "itemType": "news report",
-  "topics": [
-   "fed-2"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-17",
+  "dateCaptured": "2026-12-19",
   "tier": 1
  },
  {
@@ -466,82 +466,42 @@
   "tier": 1
  },
  {
-  "id": "shawlocal-20261215-new-illinois-laws-2027",
-  "headline": "New Illinois laws coming in 2027",
-  "outlet": "Shaw Local",
-  "pubDate": "2026-12-15",
-  "url": "https://www.shawlocal.com/news/2026/12/15/new-illinois-laws-coming-in-2027/",
-  "summary": "A roundup of new Illinois laws includes two on artificial intelligence. The Artificial Intelligence Safety Measures Act, signed in July, requires the developers of major AI models to publish how they assess catastrophic risks and to report incidents to the state. Senate Bill 2909 bars using AI to evaluate teachers professionally, while allowing it for administrative tasks. Another law, SB 2771, requires public colleges and universities to post the 988 suicide prevention line in prominent places.",
-  "itemType": "news report",
+  "id": "newamerica-20261216-testimony-workforce-pell",
+  "headline": "Testimony: Workforce Pell Implementation",
+  "outlet": "New America",
+  "pubDate": "2026-12-16",
+  "url": "https://www.newamerica.org/insights/testimony-workforce-pell-implementation/",
+  "summary": "Iris Palmer, who directs community college work at the policy group New America, testified Dec. 16 before the House subcommittee on higher education and workforce development. She said Workforce Pell is rolling out at about the expected pace and recommended that Congress keep its quality requirements. Her other recommendations include continuing the federal community college training grants with a Workforce Pell focus, linking state education and employment data, supporting tribal colleges and restarting a federal employment data exchange.",
+  "itemType": "opinion or editorial",
   "topics": [
-   "il-4"
-  ],
-  "bills": [],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-18",
-  "tier": 3
- },
- {
-  "id": "congress-20261215-hr11270-cloture-motion-filed",
-  "headline": "H.R. 11270: Senate took up the bill; cloture motion filed on the measure",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-12-15",
-  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
-  "summary": "The Senate agreed by voice vote on Dec. 15 to take up the five-year Farm Bill, and a motion to end debate on the bill was filed the same day. The House-passed text includes a new $20 million competitive grant program for community college agriculture and natural resources training. A final Senate vote could come by Friday, Dec. 18; if senators change the text, the bill must return to the House.",
-  "itemType": "official statement",
-  "topics": [
+   "fed-2",
    "fed-4"
-  ],
-  "bills": [
-   "H.R. 11270"
-  ],
-  "colleges": [
-   "statewide"
-  ],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-17",
-  "tier": 1
- },
- {
-  "id": "nasfaa-20261215-ed-updates-pslf-counters",
-  "headline": "ED Updates PSLF Payment Counters Citing Biden Era ‘Errors’",
-  "outlet": "NASFAA",
-  "pubDate": "2026-12-15",
-  "url": "https://www.nasfaa.org/news-item/40401/ED_Updates_PSLF_Payment_Counters_Citing_Biden_Era_Errors",
-  "summary": "The Education Department released corrected Public Service Loan Forgiveness payment counts on Dec. 14 after finding errors in how loan servicers calculated and reported qualifying payments. It expects most borrowers to see no change and most adjusted counts to rise, though a small number may fall if a payment is ruled ineligible. Borrowers, who can include employees of public colleges, can check their counts under My Loans on StudentAid.gov, and those affected are to be notified.",
-  "itemType": "news report",
-  "topics": [
-   "fed-1"
   ],
   "bills": [],
   "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-17",
+  "dateCaptured": "2026-12-20",
   "tier": 3
  },
  {
-  "id": "oakton-20261215-board-data-science-programs",
-  "headline": "Regular Meeting, December 15, 2026 (board book: new Data Science programs, purchases, grants)",
-  "outlet": "Oakton College",
-  "pubDate": "2026-12-15",
-  "url": "https://www.oakton.edu/_pdfs/board-books/2026/december-2026-board-book.pdf",
-  "summary": "The Oakton College board was asked on Dec. 15 to approve two new programs: a 40-credit Data Science certificate and a 61-credit associate degree that builds on it. The board book also lists $1,446,836 in purchases, led by $436,250 for Ventra passes and $346,500 for laptops, and reports $900,436 in grants, mostly state and federal adult education money. It previews a January discussion of an interim chief people officer and an executive search firm. The book lists proposals, not votes; minutes are not yet posted.",
-  "itemType": "official statement",
-  "topics": [],
-  "bills": [],
-  "colleges": [
-   "Oakton College"
+  "id": "rollcall-20261216-democrats-ai-bill-of-rights-framework",
+  "headline": "Jeffries unveils Democrats’ AI ‘bill of rights’ framework",
+  "outlet": "Roll Call",
+  "pubDate": "2026-12-16",
+  "url": "https://www.rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework",
+  "summary": "House Democrats, who take the majority in January, released a 10-point AI framework on Dec. 16. It is not a bill. It calls for mandatory review of the most advanced AI models before release, notice when AI shapes decisions on jobs, education, housing, credit or health care, and a right to ask for a human decision-maker. It also proposes using AI token fees to lower payroll taxes and support Social Security. A House vote on the framework as a resolution is planned for early 2027, with legislation to follow.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5",
+   "fed-6"
   ],
+  "bills": [],
+  "colleges": [],
   "mentionsLocal1600": false,
   "paywall": false,
-  "dateCaptured": "2026-12-17",
-  "tier": 1
+  "dateCaptured": "2026-12-18",
+  "tier": 3
  },
  {
   "id": "blockclub-20261215-washington-park-health-campus-zoning",
@@ -579,6 +539,28 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-16",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261215-hr11270-cloture-motion-filed",
+  "headline": "H.R. 11270: Senate took up the bill; cloture motion filed on the measure",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-15",
+  "url": "https://www.congress.gov/bill/119th-congress/house-bill/11270",
+  "summary": "The Senate agreed by voice vote on Dec. 15 to take up the five-year Farm Bill, and a motion to end debate on the bill was filed the same day. The House-passed text includes a new $20 million competitive grant program for community college agriculture and natural resources training. A final Senate vote could come by Friday, Dec. 18; if senators change the text, the bill must return to the House.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-4"
+  ],
+  "bills": [
+   "H.R. 11270"
+  ],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
   "tier": 1
  },
  {
@@ -656,6 +638,62 @@
   "tier": 1
  },
  {
+  "id": "nasfaa-20261215-ed-updates-pslf-counters",
+  "headline": "ED Updates PSLF Payment Counters Citing Biden Era ‘Errors’",
+  "outlet": "NASFAA",
+  "pubDate": "2026-12-15",
+  "url": "https://www.nasfaa.org/news-item/40401/ED_Updates_PSLF_Payment_Counters_Citing_Biden_Era_Errors",
+  "summary": "The Education Department released corrected Public Service Loan Forgiveness payment counts on Dec. 14 after finding errors in how loan servicers calculated and reported qualifying payments. It expects most borrowers to see no change and most adjusted counts to rise, though a small number may fall if a payment is ruled ineligible. Borrowers, who can include employees of public colleges, can check their counts under My Loans on StudentAid.gov, and those affected are to be notified.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 3
+ },
+ {
+  "id": "oakton-20261215-board-data-science-programs",
+  "headline": "Regular Meeting, December 15, 2026 (board book: new Data Science programs, purchases, grants)",
+  "outlet": "Oakton College",
+  "pubDate": "2026-12-15",
+  "url": "https://www.oakton.edu/_pdfs/board-books/2026/december-2026-board-book.pdf",
+  "summary": "The Oakton College board was asked on Dec. 15 to approve two new programs: a 40-credit Data Science certificate and a 61-credit associate degree that builds on it. The board book also lists $1,446,836 in purchases, led by $436,250 for Ventra passes and $346,500 for laptops, and reports $900,436 in grants, mostly state and federal adult education money. It previews a January discussion of an interim chief people officer and an executive search firm. The book lists proposals, not votes; minutes are not yet posted.",
+  "itemType": "official statement",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Oakton College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-17",
+  "tier": 1
+ },
+ {
+  "id": "shawlocal-20261215-new-illinois-laws-2027",
+  "headline": "New Illinois laws coming in 2027",
+  "outlet": "Shaw Local",
+  "pubDate": "2026-12-15",
+  "url": "https://www.shawlocal.com/news/2026/12/15/new-illinois-laws-coming-in-2027/",
+  "summary": "A roundup of new Illinois laws includes two on artificial intelligence. The Artificial Intelligence Safety Measures Act, signed in July, requires the developers of major AI models to publish how they assess catastrophic risks and to report incidents to the state. Senate Bill 2909 bars using AI to evaluate teachers professionally, while allowing it for administrative tasks. Another law, SB 2771, requires public colleges and universities to post the 988 suicide prevention line in prominent places.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [
+   "statewide"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-18",
+  "tier": 3
+ },
+ {
   "id": "thehill-20261215-senate-democrats-tax-ai-data-centers",
   "headline": "Senate Democrats unveil bill to tax AI data centers",
   "outlet": "The Hill (via Yahoo News)",
@@ -671,45 +709,6 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-16",
-  "tier": 3
- },
- {
-  "id": "nextgov-20261214-tech-bills-data-center-liability",
-  "headline": "Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more",
-  "outlet": "Nextgov/FCW",
-  "pubDate": "2026-12-14",
-  "url": "https://www.nextgov.com/policy/2026/12/tech-bills-week-1-year-suspension-data-center-construction-holding-ai-developers-liable-nonuser-harm-and-more/417788/",
-  "summary": "A roundup of AI bills filed in Congress the week of Dec. 7. A U.S. Senate bill would pause AI data center construction for a year unless projects meet five conditions, including paying their own utility costs and holding public hearings. The CLAIM Act, filed in both chambers, would let people sue AI developers over harm to nonusers without overriding state law. Others would set up a three-year pilot for sharing threat information with AI developers and require open-source AI platforms to keep registration records on users.",
-  "itemType": "news report",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [
-   "S. 5889",
-   "S. 5886"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-21",
-  "tier": 3
- },
- {
-  "id": "pymnts-20261214-pause-frontier-ai-models-bill",
-  "headline": "Senate Bill Would Give Washington Power to Pause Frontier AI Models",
-  "outlet": "PYMNTS",
-  "pubDate": "2026-12-14",
-  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/",
-  "summary": "The Frontier Model Visibility Act, a bipartisan bill introduced in the U.S. Senate on Dec. 14, would require the largest AI developers to brief the Commerce Department at least every quarter and report serious threats within 72 hours. Commerce could order a temporary halt when an action creates a national security risk. It would cover developers with at least $500 million in yearly revenue or $1 billion in yearly spending on frontier models, and it leaves out open-weight models. The report gives no bill number or committee.",
-  "itemType": "news report",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-21",
   "tier": 3
  },
  {
@@ -849,6 +848,45 @@
   "tier": 1
  },
  {
+  "id": "nextgov-20261214-tech-bills-data-center-liability",
+  "headline": "Tech bills of the week: 1-year suspension of data center construction; Holding AI developers liable for nonuser harm; and more",
+  "outlet": "Nextgov/FCW",
+  "pubDate": "2026-12-14",
+  "url": "https://www.nextgov.com/policy/2026/12/tech-bills-week-1-year-suspension-data-center-construction-holding-ai-developers-liable-nonuser-harm-and-more/417788/",
+  "summary": "A roundup of AI bills filed in Congress the week of Dec. 7. A U.S. Senate bill would pause AI data center construction for a year unless projects meet five conditions, including paying their own utility costs and holding public hearings. The CLAIM Act, filed in both chambers, would let people sue AI developers over harm to nonusers without overriding state law. Others would set up a three-year pilot for sharing threat information with AI developers and require open-source AI platforms to keep registration records on users.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "S. 5889",
+   "S. 5886"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 3
+ },
+ {
+  "id": "pymnts-20261214-pause-frontier-ai-models-bill",
+  "headline": "Senate Bill Would Give Washington Power to Pause Frontier AI Models",
+  "outlet": "PYMNTS",
+  "pubDate": "2026-12-14",
+  "url": "https://www.pymnts.com/news/artificial-intelligence/2026/senate-bill-would-give-washington-power-to-pause-frontier-ai-models/",
+  "summary": "The Frontier Model Visibility Act, a bipartisan bill introduced in the U.S. Senate on Dec. 14, would require the largest AI developers to brief the Commerce Department at least every quarter and report serious threats within 72 hours. Commerce could order a temporary halt when an action creates a national security risk. It would cover developers with at least $500 million in yearly revenue or $1 billion in yearly spending on frontier models, and it leaves out open-weight models. The report gives no bill number or committee.",
+  "itemType": "news report",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 3
+ },
+ {
   "id": "shawlocal-20261214-triton-trustee-resigns-plea",
   "headline": "Triton College trustee, Rosemont mayor's brother, resigns following cocaine plea in McHenry County",
   "outlet": "Shaw Local (Northwest Herald)",
@@ -901,24 +939,6 @@
   "paywall": false,
   "dateCaptured": "2026-12-15",
   "tier": 3
- },
- {
-  "id": "ihe-20261211-connecticut-rep-lead-house-education",
-  "headline": "Connecticut Rep Tapped to Lead House Education Committee",
-  "outlet": "Inside Higher Ed",
-  "pubDate": "2026-12-11",
-  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
-  "summary": "House Democrats chose Rep. Jahana Hayes of Connecticut to chair the House education committee when their party takes control of the House in January. She won the full caucus vote 149-111 over Rep. Suzanne Bonamici of Oregon. Rep. Bobby Scott of Virginia, the party's leader on the committee since 2015, dropped out after finishing third in a steering committee vote. The committee handles federal college and student aid legislation.",
-  "itemType": "news report",
-  "topics": [
-   "fed-7"
-  ],
-  "bills": [],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-19",
-  "tier": 1
  },
  {
   "id": "aacc-20261211-washington-watch-weekly",
@@ -987,6 +1007,24 @@
   "paywall": true,
   "dateCaptured": "2026-12-14",
   "tier": 3
+ },
+ {
+  "id": "ihe-20261211-connecticut-rep-lead-house-education",
+  "headline": "Connecticut Rep Tapped to Lead House Education Committee",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-11",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/11/longtime-house-education-committee-leader-ousted",
+  "summary": "House Democrats chose Rep. Jahana Hayes of Connecticut to chair the House education committee when their party takes control of the House in January. She won the full caucus vote 149-111 over Rep. Suzanne Bonamici of Oregon. Rep. Bobby Scott of Virginia, the party's leader on the committee since 2015, dropped out after finishing third in a steering committee vote. The committee handles federal college and student aid legislation.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-19",
+  "tier": 1
  },
  {
   "id": "ilga-20261211-sb4248-added-co-sponsor",
@@ -1228,46 +1266,6 @@
   "tier": 3
  },
  {
-  "id": "congress-20261209-s5889-referred-commerce",
-  "headline": "S. 5889: Read twice and referred to the Committee on Commerce, Science, and Transportation",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-12-09",
-  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
-  "summary": "The Moratorium on AI Data Centers Act was introduced in the U.S. Senate on Dec. 9, 2026 and sent to the Senate Commerce, Science, and Transportation Committee. It would pause the building or upgrading of AI data centers for one year. It expires unless it passes both chambers before the 119th Congress ends on Jan. 3, 2027.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [
-   "S. 5889"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-21",
-  "tier": 1
- },
- {
-  "id": "congress-20261209-s5886-referred-judiciary",
-  "headline": "S. 5886: Read twice and referred to the Committee on the Judiciary",
-  "outlet": "Congress (govinfo)",
-  "pubDate": "2026-12-09",
-  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
-  "summary": "The CLAIM Act was introduced in the U.S. Senate on Dec. 9, 2026 and sent to the Senate Judiciary Committee. It would make the developers of AI models liable when an AI system injures someone who was not using it, and it would leave state laws in place. A companion bill was introduced in the U.S. House. Both expire when the 119th Congress ends on Jan. 3, 2027.",
-  "itemType": "official statement",
-  "topics": [
-   "fed-5"
-  ],
-  "bills": [
-   "S. 5886"
-  ],
-  "colleges": [],
-  "mentionsLocal1600": false,
-  "paywall": false,
-  "dateCaptured": "2026-12-21",
-  "tier": 1
- },
- {
   "id": "ccdaily-20261209-farm-bill-community-college-grant",
   "headline": "Washington Watch: Hope for a new Farm Bill grant program",
   "outlet": "Community College Daily",
@@ -1306,6 +1304,46 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-13",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261209-s5886-referred-judiciary",
+  "headline": "S. 5886: Read twice and referred to the Committee on the Judiciary",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-09",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5886",
+  "summary": "The CLAIM Act was introduced in the U.S. Senate on Dec. 9, 2026 and sent to the Senate Judiciary Committee. It would make the developers of AI models liable when an AI system injures someone who was not using it, and it would leave state laws in place. A companion bill was introduced in the U.S. House. Both expire when the 119th Congress ends on Jan. 3, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "S. 5886"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
+  "id": "congress-20261209-s5889-referred-commerce",
+  "headline": "S. 5889: Read twice and referred to the Committee on Commerce, Science, and Transportation",
+  "outlet": "Congress (govinfo)",
+  "pubDate": "2026-12-09",
+  "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
+  "summary": "The Moratorium on AI Data Centers Act was introduced in the U.S. Senate on Dec. 9, 2026 and sent to the Senate Commerce, Science, and Transportation Committee. It would pause the building or upgrading of AI data centers for one year. It expires unless it passes both chambers before the 119th Congress ends on Jan. 3, 2027.",
+  "itemType": "official statement",
+  "topics": [
+   "fed-5"
+  ],
+  "bills": [
+   "S. 5889"
+  ],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-21",
   "tier": 1
  },
  {
@@ -2354,6 +2392,24 @@
   "paywall": false,
   "dateCaptured": "2026-11-22",
   "tier": 2
+ },
+ {
+  "id": "oakton-20261117-board-2026-tax-levy",
+  "headline": "The 826th Meeting of the Board of Trustees, November 17, 2026 (board book: 2026 tax levy)",
+  "outlet": "Oakton College",
+  "pubDate": "2026-11-17",
+  "url": "https://www.oakton.edu/_pdfs/board-books/2026/november-2026-board-book.pdf",
+  "summary": "The Oakton College board was asked on Nov. 17 to adopt its final 2026 property tax levy of about $72.1 million, a 4.99 percent increase over the extended 2025 levy, as estimated at the Oct. 13 meeting. Most of it is for educational purposes ($63.0 million), with $9.0 million for operations and maintenance. A companion resolution directs the Cook County Clerk to take any tax-cap (PTELL) reductions from the educational levy only. The board book lists proposals, not the vote result.",
+  "itemType": "official statement",
+  "topics": [],
+  "bills": [],
+  "colleges": [
+   "Oakton College"
+  ],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-25",
+  "tier": 1
  },
  {
   "id": "cni-20261116-surplus-deficit-outlook",
