@@ -1,5 +1,24 @@
 [
  {
+  "id": "nprillinois-20261224-congress-higher-ed-student-loans",
+  "headline": "What Congress can do about changes to higher education and student loans under Trump",
+  "outlet": "NPR Illinois (NPR)",
+  "pubDate": "2026-12-24",
+  "url": "https://www.nprillinois.org/2026-12-24/what-congress-can-do-about-changes-to-higher-education-and-student-loans-under-trump",
+  "summary": "An NPR All Things Considered segment, posted by NPR Illinois, looks at what Congress could do in 2027 about the administration's higher education changes. It covers new graduate loan limits under the 2025 One Big Beautiful Bill Act (mostly $20,500 a year, with about $50,000 allowed for some professional programs), the freezing or cancellation of at least $11 billion in college research grants in 2025, a new accreditation rule, and an 18% drop in new international enrollment. Options discussed include widening the higher loan cap, writing grant rules into law and using the Congressional Review Act against the accreditation rule, though new bills could face a presidential veto. It does not address community colleges or Illinois.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1",
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-28",
+  "tier": 3
+ },
+ {
   "id": "congress-20261223-hr11270-signed-by-president",
   "headline": "H.R. 11270: Signed by the president",
   "outlet": "Congress (govinfo)",
