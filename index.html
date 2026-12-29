@@ -29,34 +29,50 @@ a:hover{color:var(--accent)}
 .notice .wrap{padding-top:10px;padding-bottom:10px}
 @media (min-width:700px){.notice .wrap{text-align:center}}
 
-/* header: brand + search, then the main menu and a smaller secondary row */
+/* header: brand and search, then one menu row; everything secondary sits under More */
 header.mast{background:var(--surface);border-bottom:3px solid var(--accent)}
-.mast-top{padding-top:14px;padding-bottom:10px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-.brand img{width:56px;height:56px;flex:none;display:block}
-@media (min-width:700px){.brand img{width:78px;height:78px}}
-.brand small{display:block;font-size:13px;font-weight:600;color:var(--muted);letter-spacing:.02em}
-.brand strong{display:block;font-size:26px;line-height:1.1;font-weight:800;letter-spacing:-.01em}
-@media (min-width:700px){.brand strong{font-size:34px}.brand small{font-size:14px}}
-form.hsearch{display:flex;width:100%;max-width:380px}
-@media (max-width:699px){form.hsearch{max-width:none}}
+.mast-in{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"brand search" "nav tools";align-items:center}
+.brand{grid-area:brand;display:flex;align-items:center;gap:12px;text-decoration:none;padding:14px 0 10px;min-width:0}
+.brand img{width:78px;height:78px;flex:none;display:block}
+.brand small{display:block;font-size:14px;font-weight:600;color:var(--muted);letter-spacing:.02em}
+.brand strong{display:block;font-size:34px;line-height:1.1;font-weight:800;letter-spacing:-.01em}
+form.hsearch{grid-area:search;display:flex;width:380px;max-width:36vw}
 form.hsearch input{flex:1;min-width:0;min-height:44px;font:16px var(--font);padding:0 12px;border:1.5px solid var(--ink);border-right:0;border-radius:8px 0 0 8px;background:var(--surface);color:var(--ink)}
 form.hsearch button{min-height:44px;font:700 15px var(--font);padding:0 14px;border:1.5px solid var(--ink);border-radius:0 8px 8px 0;background:var(--ink);color:#fff;cursor:pointer}
 form.hsearch button:hover{background:var(--accent);border-color:var(--accent)}
-.navrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;border-top:1px solid var(--rule)}
-nav.primary{display:flex;gap:0 26px;flex:1 1 auto}
+.search-toggle{display:none}
+nav.primary{grid-area:nav;display:flex;gap:0 26px;border-top:1px solid var(--rule)}
 nav.primary a{min-height:48px;display:inline-flex;align-items:center;font-weight:800;font-size:17px;text-decoration:none;box-shadow:inset 0 -4px 0 transparent;white-space:nowrap}
 nav.primary a[aria-current="page"]{box-shadow:inset 0 -4px 0 var(--accent);color:var(--ink)}
 nav.primary a:hover{box-shadow:inset 0 -4px 0 var(--chip)}
 nav.primary a[aria-current="page"]:hover{box-shadow:inset 0 -4px 0 var(--accent)}
-@media (max-width:699px){nav.primary{justify-content:space-between;width:100%;gap:0 10px}nav.primary a{font-size:15px}}
-nav.secondary{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font-size:14px}
-nav.secondary a{min-height:40px;display:inline-flex;align-items:center;font-weight:600;color:var(--muted);text-decoration:none}
-nav.secondary a:hover{color:var(--accent)}
-nav.secondary a[aria-current="page"]{color:var(--accent)}
-nav.secondary a.ext span{margin-left:3px;font-size:12px}
+.tools{grid-area:tools;position:relative;display:flex;align-items:center;justify-content:flex-end;gap:18px;min-height:48px;border-top:1px solid var(--rule);align-self:stretch}
+.more-btn{min-height:44px;padding:0;font:700 15px var(--font);color:var(--ink);background:none;border:0;cursor:pointer}
+.more-btn:hover,.more-btn.here{color:var(--accent)}
+.more-btn .chev{display:inline-block;transition:transform .15s}
+.more-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.more-menu{position:absolute;right:0;top:100%;z-index:20;min-width:230px;background:var(--surface);border:1.5px solid var(--ink);border-radius:10px;padding:6px 0;box-shadow:0 8px 24px rgba(23,23,26,.16)}
+.more-menu a{display:flex;align-items:center;gap:6px;min-height:44px;padding:0 16px;font-weight:600;font-size:16px;text-decoration:none}
+.more-menu a:hover{background:var(--ground)}
+.more-menu a[aria-current="page"]{color:var(--accent)}
 .updated{font-size:13px;color:var(--muted)}
-@media (max-width:699px){nav.secondary{border-top:1px solid var(--rule);width:100%;gap:0 16px}}
+.phone-only{display:none}
+@media (max-width:899px){.updated{display:none}form.hsearch{width:300px}}
+@media (max-width:699px){
+  .wide-only{display:none}.phone-only{display:inline}
+  .notice{font-size:13px}.notice .wrap{padding-top:6px;padding-bottom:6px}
+  .mast-in{grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"brand find tools" "search search search" "nav nav nav"}
+  .brand{gap:9px;padding:8px 0}
+  .brand img{width:42px;height:42px}
+  .brand small{font-size:12px;line-height:1.3}.brand strong{font-size:19px}
+  .search-toggle{grid-area:find;display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;color:var(--ink);background:none;border:0;cursor:pointer}
+  .tools{border-top:0;min-height:44px;align-self:center;padding-left:6px}
+  form.hsearch{width:auto;max-width:none;padding-bottom:10px}
+  form.hsearch:not(.open){display:none}
+  nav.primary{justify-content:space-between;gap:0 8px}
+  nav.primary a{font-size:15px;min-height:44px}
+}
+@media (max-width:359px){nav.primary a{font-size:13.5px}.brand img{display:none}}
 
 main#app{padding-top:18px;padding-bottom:32px}
 @media (min-width:700px){main#app{padding-top:26px;padding-bottom:40px}}
@@ -82,6 +98,10 @@ a.bill:hover{border-color:var(--accent);color:var(--accent)}
 .bill.none{background:var(--ground);border-color:var(--ground);color:var(--muted)}
 .latest{list-style:none;margin:0;padding:10px 0 0;border-top:1px solid var(--rule);display:flex;flex-direction:column;gap:10px}
 .latest a{font-weight:600;line-height:1.35}
+.stand-line{margin:0;font-size:15px}
+.standing{background:var(--surface);border:1.5px solid var(--ink);border-radius:12px;padding:16px 18px;margin-bottom:20px}
+.standing p{margin:6px 0 0;max-width:75ch}
+.fed-bills{margin-top:28px}
 .countline{font-size:14px;color:var(--muted);margin:0}
 .countline a{font-weight:600;color:var(--ink)}
 .countline.empty-line{border-top:1px solid var(--rule);padding-top:10px}
@@ -127,8 +147,15 @@ form.filters input[type=checkbox]{width:20px;height:20px;accent-color:var(--acce
 @media (min-width:700px){.item{padding:18px 20px}}
 .item-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 .item-top .date{margin-left:auto;font-size:14px;color:var(--muted)}
-.item h3{margin:0;font-size:18px;line-height:1.3}
-@media (min-width:700px){.item h3{font-size:19px}}
+.item h4{margin:0;font-size:18px;line-height:1.3}
+@media (min-width:700px){.item h4{font-size:19px}}
+.item .sum:not(.open){display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.sum-btn{align-self:flex-start}
+.newpill.in-item{margin-left:0}
+.week-h{font-size:15px;font-weight:800;margin:14px 0 0}
+.week-h:first-child{margin-top:0}
+.show-more{align-self:center;min-height:44px;padding:0 20px;font:700 15px var(--font);color:var(--ink);background:var(--surface);border:1.5px solid var(--ink);border-radius:8px;cursor:pointer}
+.show-more:hover{border-color:var(--accent);color:var(--accent)}
 .item .outlet{font-size:14px;font-weight:600;color:#3E3A38}
 .item p{margin:0;max-width:68ch}
 .kind{font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:4px;border:1.5px solid var(--ink)}
@@ -189,8 +216,9 @@ footer .foot-links a:hover{color:var(--ink)}
 .bc-dl dd.next{font-weight:600}
 @media (max-width:420px){.bc-dl{grid-template-columns:1fr;gap:2px}.bc-dl dd{margin-bottom:6px}}
 .sessbar{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;margin-bottom:8px}
-.sessbar label{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
-.sessbar select{min-height:44px;font:16px var(--font);padding:0 10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--surface);color:var(--ink)}
+.sessbar label{min-width:0;max-width:100%;display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.sessbar select{min-width:0;flex:0 1 auto;max-width:100%;min-height:44px;font:16px var(--font);padding:0 10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--surface);color:var(--ink)}
+@media (max-width:699px){.sessbar label{width:100%;flex-direction:column;align-items:stretch;gap:4px}}
 .stagecounts{font-size:14px;color:var(--muted);margin:0 0 12px}
 .prio-intro{font-size:15px;margin:0 0 8px;max-width:70ch}
 .prio-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:24px 16px;align-items:start}
@@ -207,34 +235,36 @@ footer .foot-links a:hover{color:var(--ink)}
 </style>
 </head>
 <body>
-<section class="notice" aria-label="Notice"><div class="wrap">This dashboard is the result of an automated search. Sources are not approved or endorsed by CCCTU Local 1600.</div></section>
+<section class="notice" aria-label="Notice"><div class="wrap"><span class="wide-only">This dashboard is the result of an automated search. Sources are not approved or endorsed by CCCTU Local 1600.</span><span class="phone-only">Automated search. Not endorsed by CCCTU Local 1600.</span></div></section>
 <header class="mast">
-  <div class="wrap mast-top">
+  <div class="wrap mast-in">
     <a class="brand" href="#/">
       <img src="assets/ccctu-seal.png" alt="Cook County College Teachers Union, AFT Local 1600, AFL-CIO seal" width="78" height="78">
-      <span><small>Cook County College Teachers Union · AFT-IFT Local 1600</small><strong>Legislative Dashboard</strong></span>
+      <span><small><span class="wide-only">Cook County College Teachers Union · AFT-IFT Local 1600</span><span class="phone-only">CCCTU · AFT-IFT Local 1600</span></small><strong>Legislative Dashboard</strong></span>
     </a>
+    <button type="button" class="search-toggle" id="search-toggle" aria-expanded="false" aria-controls="hsearch"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="M15.5 15.5 21 21"></path></svg><span class="sr-only">Search</span></button>
     <form class="hsearch" id="hsearch" role="search">
       <label class="sr-only" for="hq">Search the dashboard</label>
       <input id="hq" type="search" placeholder="Search bills, headlines, colleges" autocomplete="off" enterkeyhint="search">
       <button type="submit">Search</button>
     </form>
-  </div>
-  <div class="wrap navrow">
     <nav class="primary" aria-label="Sections">
       <a href="#/illinois" data-nav="illinois">Illinois</a>
+      <a href="#/bills" data-nav="bills"><span class="wide-only">Illinois bills</span><span class="phone-only">Bills</span></a>
       <a href="#/federal" data-nav="federal">Federal</a>
       <a href="#/colleges" data-nav="colleges">Colleges</a>
       <a href="#/local1600" data-nav="local">Local 1600</a>
-      <a href="#/bills" data-nav="bills">Bills</a>
     </nav>
-    <nav class="secondary" aria-label="More pages">
-      <a href="#/sources" data-nav="sources">All sources</a>
-      <a href="#/archive" data-nav="archive">Archive</a>
-      <a href="#/about" data-nav="about">About</a>
-      <a class="ext" href="https://troyaswanson.github.io/LegEventLandingPage/" rel="noopener">Political action events<span aria-hidden="true">↗</span></a>
+    <div class="tools">
       <span class="updated" id="updated">Loading…</span>
-    </nav>
+      <button type="button" class="more-btn" id="more-btn" aria-expanded="false" aria-controls="more-menu">More <span class="chev" aria-hidden="true">▾</span></button>
+      <nav class="more-menu" id="more-menu" aria-label="More pages" hidden>
+        <a href="#/sources" data-nav="sources">All sources</a>
+        <a href="#/archive" data-nav="archive">Archive</a>
+        <a href="#/about" data-nav="about">About</a>
+        <a href="https://troyaswanson.github.io/LegEventLandingPage/" rel="noopener">Political action events <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </div>
 </header>
 
@@ -252,7 +282,7 @@ footer .foot-links a:hover{color:var(--ink)}
 var COLLEGES=["City Colleges of Chicago","Harold Washington College","Harper College","Harry S Truman College","Kennedy-King College","Malcolm X College","Moraine Valley Community College","Morton College","Oakton College","Olive-Harvey College","Prairie State College","Richard J. Daley College","South Suburban College","Triton College","Wilbur Wright College"];
 var TYPES=[["news report","News report","news"],["opinion or editorial","Opinion","opinion"],["press release","Press release","press"],["official statement","Official statement","official"],["government report","Government report","report"],["podcast episode","Podcast","podcast"],["new webpage","New webpage","web"],["webpage update","Webpage update","web"]];
 var TYPEMAP={};TYPES.forEach(function(t){TYPEMAP[t[0]]={label:t[1],cls:t[2]};});
-var D={topics:[],bills:[],items:[],meta:{},colleges:[],sessions:[],priorities:[]};
+var D={topics:[],bills:[],items:[],meta:{},colleges:[],sessions:[],priorities:[],standing:[]};
 var app=document.getElementById("app");
 
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
@@ -263,8 +293,9 @@ var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"
 function fmtDay(s,withYear){var d=parseDay(s);if(!d)return "";var now=new Date();var y=withYear||d.getFullYear()!==now.getFullYear();return MON[d.getMonth()]+" "+d.getDate()+(y?", "+d.getFullYear():"");}
 function fmtStamp(s){var t=Date.parse(s);if(isNaN(t))return "";var d=new Date(t);var h=d.getHours(),m=d.getMinutes();var ap=h<12?"a.m.":"p.m.";h=h%12||12;return MON[d.getMonth()]+" "+d.getDate()+", "+d.getFullYear()+", "+h+":"+(m<10?"0":"")+m+" "+ap;}
 function liveDays(){return D.meta.liveDays||28;}
-function isLive(it){return ageDays(it.pubDate)<liveDays();}
-function isNewWeek(it){return ageDays(it.pubDate)<=7;}
+/* "New" goes by the day the scan found an item, so a story found late still counts. A new item is always shown as live. */
+function isNewWeek(it){return ageDays(it.dateCaptured||it.pubDate)<=7;}
+function isLive(it){return ageDays(it.pubDate)<liveDays()||isNewWeek(it);}
 function byDate(a,b){return (parseDay(b.pubDate)||0)-(parseDay(a.pubDate)||0)||((a.tier||3)-(b.tier||3));}
 function plural(n,w){return n+" "+w+(n===1?"":"s");}
 function topic(id){for(var i=0;i<D.topics.length;i++)if(D.topics[i].id===id)return D.topics[i];return null;}
@@ -333,14 +364,46 @@ function itemCard(it,showTopics){
   if(showTopics!==false)(it.topics||[]).forEach(function(id){var t=topic(id);if(t)tags.push('<a class="tag" href="#/topic/'+esc(id)+'">'+esc(t.name)+'</a>');});
   (it.colleges||[]).forEach(function(c){var col=collegeByName(c);tags.push(col?'<a class="tag" href="#/college/'+esc(col.id)+'">'+esc(c)+'</a>':'<span class="tag">'+esc(c==="statewide"?"Statewide":c)+'</span>');});
   return '<article class="item"><div class="item-top">'+kindTag(it.itemType)+
+    (isNewWeek(it)?'<span class="newpill in-item">New</span>':'')+
     (it.paywall?'<span class="flag">'+LOCK+'Paywall</span>':'')+
     (it.mentionsLocal1600?'<span class="flag local">Mentions Local 1600</span>':'')+
     '<span class="date">'+esc(fmtDay(it.pubDate,true))+'</span></div>'+
-    '<h3><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a></h3>'+
+    '<h4><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a></h4>'+
     '<span class="outlet">'+esc(it.outlet)+'</span>'+
-    '<p>'+esc(it.summary)+'</p>'+
+    '<p class="sum">'+esc(it.summary)+'</p><button type="button" class="linkbtn sum-btn" aria-expanded="false" hidden>Show more<span class="sr-only"> about '+esc(it.headline)+'</span></button>'+
     (tags.length?'<div class="chips">'+tags.join("")+'</div>':'')+'</article>';
 }
+
+/* ---------- story lists: grouped by week, 20 at a time, two-line summaries ---------- */
+var PAGE=20;
+function weekStart(s){var d=parseDay(s);if(!d)return null;d=new Date(d.getFullYear(),d.getMonth(),d.getDate());d.setDate(d.getDate()-d.getDay());return d;}
+function weekLabel(d){
+  if(!d)return "Undated";
+  var now=new Date();now=new Date(now.getFullYear(),now.getMonth(),now.getDate()-now.getDay());
+  var n=Math.round((now-d)/6048e5);
+  if(n<=0)return "Published this week";if(n===1)return "Published last week";
+  return "Published the week of "+MON[d.getMonth()]+" "+d.getDate()+(d.getFullYear()!==now.getFullYear()?", "+d.getFullYear():"");
+}
+function groupedItems(list,showTopics){
+  var last=null,h="";
+  list.forEach(function(it){var l=weekLabel(weekStart(it.pubDate));if(l!==last){h+='<h3 class="week-h">'+esc(l)+'</h3>';last=l;}h+=itemCard(it,showTopics);});
+  return h;
+}
+/* The "Show more" button appears only where the summary is longer than two lines. */
+function fitSummaries(){
+  document.querySelectorAll(".item .sum").forEach(function(p){
+    var b=p.nextElementSibling;if(!b||b.getAttribute("aria-expanded")==="true")return;
+    b.hidden=p.scrollHeight<=p.clientHeight+2;
+  });
+}
+document.addEventListener("click",function(e){
+  var b=e.target.closest&&e.target.closest(".sum-btn");if(!b)return;
+  var open=b.getAttribute("aria-expanded")!=="true";
+  b.setAttribute("aria-expanded",open?"true":"false");b.previousElementSibling.classList.toggle("open",open);
+  b.firstChild.nodeValue=open?"Show less":"Show more";
+});
+var fitT;window.addEventListener("resize",function(){clearTimeout(fitT);fitT=setTimeout(fitSummaries,120);});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitSummaries);
 
 /* ---------- filters (shared by every list page) ---------- */
 var F={type:"",college:"",range:"live",local:false,q:"",topic:""};
@@ -353,7 +416,7 @@ function filterForm(opts){
   if(opts.topic){h+='<label for="f-topic">Topic<select id="f-topic"><option value="">All topics</option>';D.topics.forEach(function(t){h+='<option value="'+esc(t.id)+'"'+(F.topic===t.id?" selected":"")+'>'+(t.level==="Illinois"?"Illinois ":"Federal ")+t.rank+': '+esc(t.name)+'</option>';});h+='</select></label>';}
   h+='<label for="f-type">Source type<select id="f-type"><option value="">All types</option>';TYPES.forEach(function(t){h+='<option value="'+esc(t[0])+'"'+(F.type===t[0]?" selected":"")+'>'+esc(t[1])+'</option>';});h+='</select></label>';
   if(opts.college!==false){h+='<label for="f-college">College<select id="f-college"><option value="">All colleges</option><option value="statewide"'+(F.college==="statewide"?" selected":"")+'>Statewide</option>';COLLEGES.forEach(function(c){h+='<option'+(F.college===c?" selected":"")+'>'+esc(c)+'</option>';});h+='</select></label>';}
-  if(opts.range)h+='<label for="f-range">Date range<select id="f-range"><option value="live"'+(F.range==="live"?" selected":"")+'>Last 4 weeks</option><option value="week"'+(F.range==="week"?" selected":"")+'>Last 7 days</option><option value="all"'+(F.range==="all"?" selected":"")+'>All dates (include archive)</option></select></label>';
+  if(opts.range)h+='<label for="f-range">Date range<select id="f-range"><option value="live"'+(F.range==="live"?" selected":"")+'>Last 4 weeks</option><option value="week"'+(F.range==="week"?" selected":"")+'>Found in the last 7 days</option><option value="all"'+(F.range==="all"?" selected":"")+'>All dates (include archive)</option></select></label>';
   if(opts.local!==false)h+='<label class="check" for="f-local"><input id="f-local" type="checkbox"'+(F.local?" checked":"")+'> Mentions Local 1600</label>';
   return h+'</form>';
 }
@@ -398,10 +461,10 @@ function feedShell(sideHtml,label){
     '<span class="countwrap"><span id="count" role="status" aria-live="polite" aria-atomic="true"></span><button type="button" class="linkbtn" id="range-switch" hidden></button></span></div>'+
     '<div id="list" style="display:flex;flex-direction:column;gap:12px"></div></section></div>';
 }
-var WINDOW={live:"last 4 weeks",week:"last 7 days",all:"all dates"};
+var WINDOW={live:"last 4 weeks",week:"found in the last 7 days",all:"all dates"};
 function bindFeed(getBase,o){
   o=o||{};
-  var mode=o.mode;
+  var mode=o.mode,shown=PAGE;
   var sw=document.getElementById("range-switch");
   function render(){
     var base=getBase();
@@ -420,16 +483,32 @@ function bindFeed(getBase,o){
     }else sw.hidden=true;
     var msg;
     if(!base.length)msg=o.emptyMsg||"Nothing found yet.";
-    else if(!list.length&&older>0)msg="Nothing in the "+WINDOW[F.range]+". Use “See "+older+" older” above to show earlier items.";
+    else if(!list.length&&older>0)msg="Nothing "+(F.range==="week"?"":"in the ")+WINDOW[F.range]+". Use “See "+older+" older” above to show earlier items.";
     else msg="No sources match these filters.";
-    document.getElementById("list").innerHTML=list.length?list.map(function(it){return itemCard(it,o.showTopics!==false);}).join(""):'<div class="empty">'+esc(msg)+'</div>';
-    updateToggle();
+    var box=document.getElementById("list"),left=list.length-shown;
+    box.innerHTML=list.length?groupedItems(list.slice(0,shown),o.showTopics!==false)+(left>0?'<button type="button" class="show-more" id="show-more">Show '+Math.min(left,PAGE)+' more ('+left+' left)</button>':''):'<div class="empty">'+esc(msg)+'</div>';
+    var mb=document.getElementById("show-more");
+    if(mb)mb.addEventListener("click",function(){var from=shown,open=[];shown+=PAGE;
+      box.querySelectorAll(".sum-btn").forEach(function(b,i){if(b.getAttribute("aria-expanded")==="true")open.push(i);});
+      render();
+      var btns=box.querySelectorAll(".sum-btn");open.forEach(function(i){btns[i].click();});
+      var next=box.querySelectorAll(".item h4 a")[from];if(next)next.focus({preventScroll:true});});
+    fitSummaries();updateToggle();
   }
-  sw.addEventListener("click",function(){F.range=sw.dataset.to;var r=document.getElementById("f-range");if(r)r.value=F.range;render();});
-  bindFilters(render);render();
+  function rerender(){shown=PAGE;render();}
+  sw.addEventListener("click",function(){F.range=sw.dataset.to;var r=document.getElementById("f-range");if(r)r.value=F.range;rerender();});
+  bindFilters(rerender);render();
 }
 
 /* ---------- Illinois / Federal ---------- */
+/* "Where things stand" lines come from data/standing.json. A topic without one simply shows no line. */
+function standingFor(id){for(var i=0;i<D.standing.length;i++)if(D.standing[i].topic===id&&D.standing[i].text)return D.standing[i];return null;}
+function standingBox(id){
+  var st=standingFor(id);if(!st)return "";
+  var src=(st.sources||[]).map(function(x){for(var i=0;i<D.items.length;i++)if(D.items[i].id===x)return D.items[i];return null;}).filter(Boolean);
+  return '<section class="standing" aria-labelledby="st-h"><h2 id="st-h" class="eyebrow">Where things stand · '+esc(fmtDay(st.asOf,true))+'</h2><p>'+esc(st.text)+'</p>'+
+    (src.length?'<p class="meta">Based on: '+src.map(function(it){return '<a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.outlet)+', '+esc(fmtDay(it.pubDate))+'</a>';}).join("; ")+'</p>':'')+'</section>';
+}
 function viewHome(level){
   var list=D.topics.filter(function(t){return t.level===level;}).sort(function(a,b){return a.rank-b.rank;});
   var weekItems=D.items.filter(function(it){return isNewWeek(it)&&(it.topics||[]).some(function(id){var t=topic(id);return t&&t.level===level;});});
@@ -440,13 +519,13 @@ function viewHome(level){
     var all=itemsFor(t.id);
     var its=all.filter(isLive).sort(byDate);
     var older=all.length-its.length;
-    var nw=its.filter(isNewWeek).length;
+    var nw=all.filter(isNewWeek).length;
     var chips=billsForTopic(t).filter(function(b){return b.level==="Federal"||inCurrentSession(b);}).map(function(b){return '<a class="bill'+(b.isNew?' new':'')+'" href="'+billHref(b)+'">'+(b.isNew?'New: ':'')+esc(b.number)+'</a>';});
     if(!hasCurrentBill(t)){var cp=currentPart(t.level);chips.push('<span class="bill none">Not yet filed in the '+esc(cp.session)+'</span>');}
     if(t.billNote)chips.push('<span class="bill expected">'+esc(t.billNote)+'</span>');
     var countTxt=(its.length?plural(its.length,"item")+", last 4 weeks":"No sources in the last 4 weeks")+(older?' · <a href="#/topic/'+esc(t.id)+'/all">see '+older+' older</a>':'');
     h+='<article class="card"><div class="card-head"><span class="rank">'+t.rank+'</span><div style="flex:1;display:flex;flex-direction:column;gap:4px"><h2><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a></h2><span class="meta">'+esc(t.colleges)+'</span></div>'+(nw?'<span class="newpill">'+nw+' new</span>':'')+'</div>'+
-      (chips.length?'<div class="chips">'+chips.join("")+'</div>':'')+
+      (t.level==="Federal"?(standingFor(t.id)?'<p class="stand-line"><b>Where things stand:</b> '+esc(standingFor(t.id).text)+'</p>':''):(chips.length?'<div class="chips">'+chips.join("")+'</div>':''))+
       (its.length?'<ul class="latest">'+its.slice(0,2).map(function(it){return '<li><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}).join("")+'</ul><p class="countline">'+countTxt+'</p>':'<p class="countline empty-line">'+countTxt+'</p>')+
       '<a class="more" href="#/topic/'+esc(t.id)+'">Open topic<span class="sr-only">: '+esc(t.name)+'</span><span aria-hidden="true">→</span></a></article>';
   });
@@ -460,8 +539,9 @@ function viewTopic(id){
   var allBills=billsForTopic(t);
   var bills=t.level==="Federal"?allBills:allBills.filter(inCurrentSession);
   var olderBills=allBills.length-bills.length;
-  var side='<section aria-labelledby="bills-h" style="display:flex;flex-direction:column;gap:10px"><h2 id="bills-h" class="eyebrow">Bills</h2>';
-  if(t.level==="Federal"&&!bills.length)side+='<div class="note-box">No bills from the current Congress are listed for this topic yet. News and reports on the topic are in the source list.</div>';
+  var fed=t.level==="Federal";
+  var side='<section aria-labelledby="bills-h" style="display:flex;flex-direction:column;gap:10px"><h2 id="bills-h" class="eyebrow">Bills</h2>'+(fed&&bills.length?'<div class="bgrid">':'');
+  if(t.level==="Federal"&&!bills.length)side+='<div class="note-box">No bills from the current Congress are listed for this topic yet.</div>';
   bills.forEach(function(b){
     var cls=/enacted/i.test(b.status)?" enacted":(b.isNew?" new":"");
     side+='<article class="billcard"><div class="top"><a class="num" href="'+billHref(b)+'">'+esc(b.number)+'</a><span class="status'+cls+'">'+esc(b.isNew?"New · "+b.status:b.status)+'</span></div>'+
@@ -471,15 +551,17 @@ function viewTopic(id){
       (b.level==="Federal"&&b.summary?'<span class="meta">'+esc(b.summary)+'</span>':'')+
       '<span style="display:flex;flex-wrap:wrap;gap:4px 16px">'+(b.level==="Federal"?'':'<a href="'+billHref(b)+'" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Summary and details</a>')+'<a href="'+esc(safeUrl(b.url))+'" rel="noopener" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Official bill page</a></span></article>';
   });
+  if(fed&&bills.length)side+='</div>';
   if(olderBills)side+='<div class="note-box">'+plural(olderBills,"bill")+' from earlier sessions: see the <a href="#/bills">Bills</a> page.</div>';
-  if(!hasCurrentBill(t)){var cp=currentPart(t.level),pr=priorityOf(t.id);side+='<div class="note-box">'+(pr?'2027 priority '+pr.n+': <b>'+esc(pr.item.name)+'</b>. '+esc(pr.item.summary)+' ':'')+'No bill has been filed yet in the '+esc(cp.session)+'; it will appear here once it is introduced. <a href="#/bills">See all 2027 priorities</a>.</div>';}
+  if(!fed&&!hasCurrentBill(t)){var cp=currentPart(t.level),pr=priorityOf(t.id);side+='<div class="note-box">'+(pr?'2027 priority '+pr.n+': <b>'+esc(pr.item.name)+'</b>. '+esc(pr.item.summary)+' ':'')+'No bill has been filed yet in the '+esc(cp.session)+'; it will appear here once it is introduced. <a href="#/bills">See all 2027 priorities</a>.</div>';}
   if(t.billNote)side+='<div class="note-box">'+esc(t.billNote)+'.</div>';
   side+='</section>';
+  var billsBelow="";if(fed){billsBelow='<div class="fed-bills">'+side+'</div>';side="";}
   var base=itemsFor(id);
   if(base.length)side+=filterForm({range:true,defaultRange:"live"});else curOpts={};
   app.innerHTML='<a class="back" href="#/'+(t.level==="Illinois"?"illinois":"federal")+'"><span aria-hidden="true">←</span>'+esc(t.level)+' topics</a>'+
-    '<div class="topic-head"><p class="eyebrow">'+esc(t.level)+' · Priority '+t.rank+'</p><h1>'+esc(t.name)+'</h1><p>'+esc(t.description)+'</p><span class="meta">Colleges affected: '+esc(t.colleges)+'</span></div>'+
-    feedShell(side,"Sources · newest first");
+    '<div class="topic-head"><p class="eyebrow">'+esc(t.level)+' · Priority '+t.rank+'</p><h1>'+esc(t.name)+'</h1><p>'+esc(t.description)+'</p><span class="meta">Colleges affected: '+esc(t.colleges)+'</span></div>'+(fed?standingBox(id):'')+
+    feedShell(side,"Sources · newest first")+billsBelow;
   bindFeed(function(){return itemsFor(id);},{showTopics:false,emptyMsg:"No sources found for this topic yet. The daily scan checks every morning."});
   return null;
 }
@@ -648,7 +730,7 @@ function viewAbout(){
   '<p>This dashboard is the result of an automated search. Sources are not approved or endorsed by CCCTU Local 1600.</p>'+
   '<h2>What it is</h2><p>An automated list of information sources on Local 1600’s legislative topics: news, podcasts, government reports, press releases and changes to key webpages. Topics are listed in the Legislative Chair’s priority order, split into Illinois and federal, and every item is linked to the topic it concerns. The <a href="#/bills">Bills</a> page lists every tracked bill with its latest official action.</p>'+
   '<h2>What it is not</h2><ul><li>Not a position statement. It catalogs sources and does not publish Local 1600’s positions.</li><li>Not a call to action. There are no action alerts or contact forms.</li><li>Not reviewed item by item. A scan runs every morning at about 8:30 a.m. Central and publishes what it finds automatically.</li><li>Not a news archive. Each item is a headline, outlet, date, link and a short original summary. Article text is never reproduced.</li></ul>'+
-  '<h2>How items are chosen</h2><p>The daily scan checks news outlets, government agencies and officials first, then union and partner organizations, then broader keyword searches. An item is published only if it substantively concerns a tracked topic, bill or named act, a college, or Local 1600. Topic pages show the last four weeks by default; use “See older” or the <a href="#/archive">Archive</a> for earlier items.</p>'+
+  '<h2>How items are chosen</h2><p>The daily scan checks news outlets, government agencies and officials first, then union and partner organizations, then broader keyword searches. An item is published only if it substantively concerns a tracked topic, bill or named act, a college, or Local 1600. An item counts as new for seven days after the scan finds it, even if it was published earlier. Topic pages show the last four weeks by default; use “See older” or the <a href="#/archive">Archive</a> for earlier items.</p>'+
   '<h2>Colleges and Local 1600</h2><p>The <a href="#/colleges">Colleges</a> section has a page for each of the fourteen colleges and one for the City Colleges of Chicago system as a whole. The scan searches each college by its official name (for example, William Rainey Harper College) and its common name. It keeps board actions, budgets and tax levies, contracts and labor relations, leadership changes, program cuts or expansions, enrollment and campus safety. It leaves out sports, obituaries and routine campus events. The <a href="#/local1600">Local 1600</a> section lists sources that name the Cook County College Teachers Union or Local 1600. These pages show all dates by default, since college news moves more slowly.</p>'+
   '<h2>Sources checked</h2><p>Statehouse, Chicago, suburban and regional news (including Capitol News Illinois, WBEZ, WTTW, the Chicago Sun-Times, Chalkbeat Chicago, the Daily Herald, Journal &amp; Topics and local Patch editions); higher-education outlets; Illinois and federal agencies and officials; union and partner organizations; Illinois and Chicago podcasts; and official bill status records. Chicago TV newsrooms and community papers are searched for college news. Coverage includes all seven City Colleges and the seven suburban colleges.</p>'+
   '<h2>Source labels</h2><p>Each item shows its kind first: news report, opinion, press release, official statement, government report, podcast, or webpage. Readers should judge a source by its kind.</p>'+
@@ -656,18 +738,27 @@ function viewAbout(){
 }
 
 /* ---------- routing ---------- */
-function setNav(key){document.querySelectorAll("header nav a[data-nav]").forEach(function(a){if(a.getAttribute("data-nav")===key)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});}
+function setNav(key){document.querySelectorAll("header nav a[data-nav]").forEach(function(a){if(a.getAttribute("data-nav")===key)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});document.getElementById("more-btn").classList.toggle("here",["sources","archive","about"].indexOf(key)>-1);}
 var lastLevel="Illinois";
-/* college and Local 1600 pages default to all dates; topic pages and All sources default to the last four weeks */
+/* Filters start fresh on every page. College and Local 1600 pages default to all dates; topic pages and All sources default to the last four weeks */
 var section="";
-function setSection(s){if(s===section)return;section=s;F.range=(s==="topics")?"live":"all";}
-var hq=document.getElementById("hq");
+function setSection(s){section=s;F.type="";F.college="";F.local=false;F.q="";F.topic="";F.range=(s==="topics")?"live":"all";}
+var hq=document.getElementById("hq"),hform=document.getElementById("hsearch"),stg=document.getElementById("search-toggle");
+function openSearch(open){hform.classList.toggle("open",open);stg.setAttribute("aria-expanded",open?"true":"false");}
+stg.addEventListener("click",function(){var o=stg.getAttribute("aria-expanded")!=="true";openSearch(o);if(o)hq.focus();});
+var mbtn=document.getElementById("more-btn"),mmenu=document.getElementById("more-menu");
+function openMore(open){mmenu.hidden=!open;mbtn.setAttribute("aria-expanded",open?"true":"false");}
+mbtn.addEventListener("click",function(){openMore(mmenu.hidden);});
+document.addEventListener("click",function(e){if(!mmenu.hidden&&(mmenu.contains(e.target)||!mbtn.contains(e.target)))openMore(false);});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&!mmenu.hidden){openMore(false);mbtn.focus();}});
+document.querySelector(".tools").addEventListener("focusout",function(e){if(e.relatedTarget&&!this.contains(e.relatedTarget))openMore(false);});
 document.getElementById("hsearch").addEventListener("submit",function(e){e.preventDefault();var q=hq.value.trim();if(!q){hq.focus();return;}location.hash="#/search/"+encodeURIComponent(q);});
 function route(){
   var h=(location.hash||"#/").replace(/^#\/?/,"");var parts=h.split("/");
   var out=null,p0=parts[0];
   setSection((p0==="colleges"||p0==="college"||p0==="local1600")?"colleges":"topics");
   if(p0!=="search")hq.value="";
+  openSearch(p0==="search");openMore(false);
   if(p0==="topic"&&parts[1]){var t=topic(parts[1]);if(t)lastLevel=t.level;if(parts[2]==="all")F.range="all";setNav(lastLevel==="Federal"?"federal":"illinois");out=viewTopic(parts[1]);document.title=(t?t.name+" · ":"")+"Legislative Dashboard · CCCTU Local 1600";}
   else if(p0==="colleges"){setNav("colleges");out=viewColleges();document.title="Colleges · Legislative Dashboard";}
   else if(p0==="college"&&parts[1]){setNav("colleges");var c=college(parts[1]);out=viewCollege(parts[1]);document.title=(c?c.name+" · ":"")+"Legislative Dashboard · CCCTU Local 1600";}
@@ -685,8 +776,8 @@ function route(){
 }
 
 function load(name){return fetch("data/"+name+".json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error(name);return r.json();});}
-Promise.all([load("topics"),load("bills"),load("items"),load("meta"),load("colleges").catch(function(){return [];}),load("sessions").catch(function(){return [];}),load("priorities").catch(function(){return [];})]).then(function(r){
-  D.topics=r[0];D.bills=r[1];D.items=r[2].filter(function(it){return !it.hidden;});D.meta=r[3]||{};D.colleges=r[4]||[];D.sessions=r[5]||[];D.priorities=r[6]||[];
+Promise.all([load("topics"),load("bills"),load("items"),load("meta"),load("colleges").catch(function(){return [];}),load("sessions").catch(function(){return [];}),load("priorities").catch(function(){return [];}),load("standing").catch(function(){return [];})]).then(function(r){
+  D.topics=r[0];D.bills=r[1];D.items=r[2].filter(function(it){return !it.hidden;});D.meta=r[3]||{};D.colleges=r[4]||[];D.sessions=r[5]||[];D.priorities=r[6]||[];D.standing=r[7]||[];
   var stamp=D.meta.lastUpdated?fmtStamp(D.meta.lastUpdated):"";
   document.getElementById("updated").textContent=stamp?"Updated "+stamp:"";
   document.getElementById("foot-updated").textContent=stamp?"Last updated "+stamp:"";
