@@ -268,13 +268,25 @@ function isNewWeek(it){return ageDays(it.pubDate)<=7;}
 function byDate(a,b){return (parseDay(b.pubDate)||0)-(parseDay(a.pubDate)||0)||((a.tier||3)-(b.tier||3));}
 function plural(n,w){return n+" "+w+(n===1?"":"s");}
 function topic(id){for(var i=0;i<D.topics.length;i++)if(D.topics[i].id===id)return D.topics[i];return null;}
-function bill(num){for(var i=0;i<D.bills.length;i++)if(D.bills[i].number===num)return D.bills[i];return null;}
+/* Illinois bill numbers restart every General Assembly, so a number alone can name two bills.
+   bill(num) returns the one from the newest session; bill(num, sessionId) returns that session's bill. */
+function bill(num,sessId){
+  var hits=D.bills.filter(function(b){return b.number===num&&(!sessId||sessionIdOf(b)===sessId);});
+  hits.sort(function(a,b){var x=sessionIdOf(a),y=sessionIdOf(b);return x===y?0:(x<y?1:-1);});
+  return hits[0]||null;
+}
+/* A topic's bills come from each bill's own `topics`; the topic's `bills` list only sets their order. */
+function billsForTopic(t){
+  var order=t.bills||[];
+  function pos(b){var i=order.indexOf(b.number);return i<0?order.length:i;}
+  return D.bills.filter(function(b){return (b.topics||[]).indexOf(t.id)>-1&&!pastFederal(b);}).sort(function(a,b){return pos(a)-pos(b);});
+}
 function collegeByName(n){for(var i=0;i<D.colleges.length;i++)if(D.colleges[i].name===n)return D.colleges[i];return null;}
 function college(id){for(var i=0;i<D.colleges.length;i++)if(D.colleges[i].id===id)return D.colleges[i];return null;}
 function itemsForCollege(c){return D.items.filter(function(it){return (it.colleges||[]).indexOf(c.name)>-1;});}
 function itemsLocal(){return D.items.filter(function(it){return !!it.mentionsLocal1600;});}
 function itemsFor(id){return D.items.filter(function(it){return (it.topics||[]).indexOf(id)>-1;});}
-function billHref(num){var b=bill(num);if(b&&b.level==="Federal")return esc(safeUrl(b.url));return "#/bills/"+encodeURIComponent(num);}
+function billHref(b){if(b.level==="Federal")return esc(safeUrl(b.url));return "#/bills/"+encodeURIComponent(b.number)+"/"+encodeURIComponent(sessionIdOf(b));}
 /* sessions and progress */
 /* Progress: 7 steps. `step` is where the bill is now (the step it is in or waiting on):
    1 Introduced, 2 first-chamber committee, 3 first-chamber floor, 4 second-chamber committee,
@@ -294,9 +306,11 @@ function sessionsSorted(){return D.sessions.slice().sort(function(a,b){return a.
 function currentSessionId(){var ss=sessionsSorted();return ss.length?ss[0].id:"other";}
 function partOfBill(b){for(var i=0;i<D.sessions.length;i++){var ps=D.sessions[i].parts||[];for(var j=0;j<ps.length;j++)if(ps[j].session===b.session)return ps[j];}return null;}
 function sessionStillOpen(b){var p=partOfBill(b);return !!p&&(!p.ends||ageDays(p.ends)<=0);}
+/* Federal pages lead with topics. When a Congress ends, its bill numbers drop off the site; new ones show as the scan adds them. */
+function pastFederal(b){var p=partOfBill(b);return b.level==="Federal"&&!!p&&!!p.ends&&ageDays(p.ends)>0;}
 function inCurrentSession(b){return !D.sessions.length||sessionIdOf(b)===currentSessionId()||sessionStillOpen(b);}
 function currentPart(level){var ss=sessionsSorted();if(!ss.length)return null;var ps=ss[0].parts||[];for(var j=0;j<ps.length;j++)if(ps[j].level===level)return ps[j];return null;}
-function hasCurrentBill(t){var cp=currentPart(t.level);if(!cp)return true;return (t.bills||[]).some(function(n){var b=bill(n);return b&&b.session===cp.session;});}
+function hasCurrentBill(t){var cp=currentPart(t.level);if(!cp)return true;return billsForTopic(t).some(function(b){return b.session===cp.session;});}
 function prioritiesFor(sessId,level){for(var i=0;i<D.priorities.length;i++){var p=D.priorities[i];if(p.session===sessId&&p.level===level)return p;}return null;}
 function priorityOf(topicId){var p=prioritiesFor(currentSessionId(),"Illinois");if(!p)return null;for(var i=0;i<p.items.length;i++)if(p.items[i].topic===topicId)return {n:i+1,item:p.items[i],set:p};return null;}
 function progress(b,compact){
@@ -427,12 +441,12 @@ function viewHome(level){
     var its=all.filter(isLive).sort(byDate);
     var older=all.length-its.length;
     var nw=its.filter(isNewWeek).length;
-    var chips=(t.bills||[]).filter(function(n){var b=bill(n);return !b||inCurrentSession(b);}).map(function(n){var b=bill(n);return '<a class="bill'+(b&&b.isNew?' new':'')+'" href="'+billHref(n)+'">'+(b&&b.isNew?'New: ':'')+esc(n)+'</a>';});
+    var chips=billsForTopic(t).filter(function(b){return b.level==="Federal"||inCurrentSession(b);}).map(function(b){return '<a class="bill'+(b.isNew?' new':'')+'" href="'+billHref(b)+'">'+(b.isNew?'New: ':'')+esc(b.number)+'</a>';});
     if(!hasCurrentBill(t)){var cp=currentPart(t.level);chips.push('<span class="bill none">Not yet filed in the '+esc(cp.session)+'</span>');}
     if(t.billNote)chips.push('<span class="bill expected">'+esc(t.billNote)+'</span>');
     var countTxt=(its.length?plural(its.length,"item")+", last 4 weeks":"No sources in the last 4 weeks")+(older?' · <a href="#/topic/'+esc(t.id)+'/all">see '+older+' older</a>':'');
     h+='<article class="card"><div class="card-head"><span class="rank">'+t.rank+'</span><div style="flex:1;display:flex;flex-direction:column;gap:4px"><h2><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a></h2><span class="meta">'+esc(t.colleges)+'</span></div>'+(nw?'<span class="newpill">'+nw+' new</span>':'')+'</div>'+
-      '<div class="chips">'+chips.join("")+'</div>'+
+      (chips.length?'<div class="chips">'+chips.join("")+'</div>':'')+
       (its.length?'<ul class="latest">'+its.slice(0,2).map(function(it){return '<li><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}).join("")+'</ul><p class="countline">'+countTxt+'</p>':'<p class="countline empty-line">'+countTxt+'</p>')+
       '<a class="more" href="#/topic/'+esc(t.id)+'">Open topic<span class="sr-only">: '+esc(t.name)+'</span><span aria-hidden="true">→</span></a></article>';
   });
@@ -443,18 +457,19 @@ function viewTopic(id){
   var t=topic(id);
   if(!t)return '<div class="empty">That topic was not found. <a href="#/">Back to all topics</a>.</div>';
   F.topic="";
-  var allBills=(t.bills||[]).map(bill).filter(Boolean);
+  var allBills=billsForTopic(t);
   var bills=t.level==="Federal"?allBills:allBills.filter(inCurrentSession);
   var olderBills=allBills.length-bills.length;
   var side='<section aria-labelledby="bills-h" style="display:flex;flex-direction:column;gap:10px"><h2 id="bills-h" class="eyebrow">Bills</h2>';
+  if(t.level==="Federal"&&!bills.length)side+='<div class="note-box">No bills from the current Congress are listed for this topic yet. News and reports on the topic are in the source list.</div>';
   bills.forEach(function(b){
     var cls=/enacted/i.test(b.status)?" enacted":(b.isNew?" new":"");
-    side+='<article class="billcard"><div class="top"><a class="num" href="'+billHref(b.number)+'">'+esc(b.number)+'</a><span class="status'+cls+'">'+esc(b.isNew?"New · "+b.status:b.status)+'</span></div>'+
+    side+='<article class="billcard"><div class="top"><a class="num" href="'+billHref(b)+'">'+esc(b.number)+'</a><span class="status'+cls+'">'+esc(b.isNew?"New · "+b.status:b.status)+'</span></div>'+
       '<span style="font-weight:600">'+esc(b.title)+'</span>'+progress(b,true)+
       '<span class="meta">Last action'+(b.lastActionDate?' ('+esc(fmtDay(b.lastActionDate,true))+')':'')+': '+esc(b.lastAction)+'</span>'+
       (nextText(b)?'<span class="nextline">Next: '+esc(nextText(b))+'</span>':'')+
       (b.level==="Federal"&&b.summary?'<span class="meta">'+esc(b.summary)+'</span>':'')+
-      '<span style="display:flex;flex-wrap:wrap;gap:4px 16px">'+(b.level==="Federal"?'':'<a href="'+billHref(b.number)+'" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Summary and details</a>')+'<a href="'+esc(safeUrl(b.url))+'" rel="noopener" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Official bill page</a></span></article>';
+      '<span style="display:flex;flex-wrap:wrap;gap:4px 16px">'+(b.level==="Federal"?'':'<a href="'+billHref(b)+'" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Summary and details</a>')+'<a href="'+esc(safeUrl(b.url))+'" rel="noopener" style="font-weight:700;min-height:36px;display:inline-flex;align-items:center">Official bill page</a></span></article>';
   });
   if(olderBills)side+='<div class="note-box">'+plural(olderBills,"bill")+' from earlier sessions: see the <a href="#/bills">Bills</a> page.</div>';
   if(!hasCurrentBill(t)){var cp=currentPart(t.level),pr=priorityOf(t.id);side+='<div class="note-box">'+(pr?'2027 priority '+pr.n+': <b>'+esc(pr.item.name)+'</b>. '+esc(pr.item.summary)+' ':'')+'No bill has been filed yet in the '+esc(cp.session)+'; it will appear here once it is introduced. <a href="#/bills">See all 2027 priorities</a>.</div>';}
@@ -486,7 +501,7 @@ function norm(s){return String(s||"").toLowerCase().replace(/[\s.\-]+/g,"");}
 function viewSearch(q){
   var ql=q.toLowerCase(),qn=norm(q);
   F.q="";F.topic="";
-  var billHits=D.bills.filter(function(b){return norm(b.number)===qn||(qn.length>=3&&norm(b.number).indexOf(qn)>-1)||[b.title,b.lastAction,b.status].join(" ").toLowerCase().indexOf(ql)>-1;});
+  var billHits=D.bills.filter(function(b){return !pastFederal(b)&&(norm(b.number)===qn||(qn.length>=3&&norm(b.number).indexOf(qn)>-1)||[b.title,b.lastAction,b.status].join(" ").toLowerCase().indexOf(ql)>-1);});
   function matches(it){
     if((it.bills||[]).some(function(n){return norm(n)===qn;}))return true;
     var topicNames=(it.topics||[]).map(function(id){var t=topic(id);return t?t.name:"";});
@@ -495,7 +510,7 @@ function viewSearch(q){
   var base=D.items.filter(matches);
   var side="";
   if(billHits.length){
-    side+='<section aria-labelledby="bh" style="display:flex;flex-direction:column;gap:10px"><h2 id="bh" class="eyebrow">Matching bills</h2>'+billHits.map(function(b){return '<article class="billcard"><div class="top"><a class="num" href="'+billHref(b.number)+'">'+esc(b.number)+'</a><span class="status">'+esc(b.status)+'</span></div><span style="font-weight:600">'+esc(b.title)+'</span>'+progress(b,true)+'<span class="meta">Last action'+(b.lastActionDate?' ('+esc(fmtDay(b.lastActionDate,true))+')':'')+': '+esc(b.lastAction)+'</span>'+(nextText(b)?'<span class="nextline">Next: '+esc(nextText(b))+'</span>':'')+'<a href="'+billHref(b.number)+'" style="font-weight:700">'+(b.level==="Federal"?'Official bill page':'Summary and details')+'</a></article>';}).join("")+'</section>';
+    side+='<section aria-labelledby="bh" style="display:flex;flex-direction:column;gap:10px"><h2 id="bh" class="eyebrow">Matching bills</h2>'+billHits.map(function(b){return '<article class="billcard"><div class="top"><a class="num" href="'+billHref(b)+'">'+esc(b.number)+'</a><span class="status">'+esc(b.status)+'</span></div><span style="font-weight:600">'+esc(b.title)+'</span>'+progress(b,true)+'<span class="meta">Last action'+(b.lastActionDate?' ('+esc(fmtDay(b.lastActionDate,true))+')':'')+': '+esc(b.lastAction)+'</span>'+(nextText(b)?'<span class="nextline">Next: '+esc(nextText(b))+'</span>':'')+'<a href="'+billHref(b)+'" style="font-weight:700">'+(b.level==="Federal"?'Official bill page':'Summary and details')+'</a></article>';}).join("")+'</section>';
   }
   if(base.length)side+=filterForm({topic:true,range:false});else curOpts={};
   var any=billHits.length||base.length;
@@ -552,9 +567,9 @@ function prioritySection(pr,list,focus,part){
   if(rest.length)h+='<h3 class="group-h">Other tracked bills</h3><div class="bgrid">'+rest.map(function(b){return billCard(b,focus);}).join("")+'</div>';
   return h;
 }
-function viewBills(focus){
+function viewBills(focus,focusSess){
   var ss=sessionsSorted();
-  if(focus){var fb=bill(focus);if(fb&&fb.level==="Illinois")billSession=sessionIdOf(fb);}
+  if(focus){var fb=(focusSess&&bill(focus,focusSess))||bill(focus);if(fb&&fb.level==="Illinois")billSession=sessionIdOf(fb);}
   if(!billSession)billSession=currentSessionId();
   var opts=ss.map(function(s){var names=(s.parts||[]).filter(function(p){return p.level==="Illinois";}).map(function(p){return p.session;}).join(" · ");return '<option value="'+esc(s.id)+'"'+(s.id===billSession?" selected":"")+'>'+esc(s.label)+(names?' ('+esc(names)+')':'')+'</option>';}).join("");
   if(D.bills.some(function(b){return b.level==="Illinois"&&sessionIdOf(b)==="other";}))opts+='<option value="other"'+(billSession==="other"?" selected":"")+'>Other sessions</option>';
@@ -657,7 +672,7 @@ function route(){
   else if(p0==="colleges"){setNav("colleges");out=viewColleges();document.title="Colleges · Legislative Dashboard";}
   else if(p0==="college"&&parts[1]){setNav("colleges");var c=college(parts[1]);out=viewCollege(parts[1]);document.title=(c?c.name+" · ":"")+"Legislative Dashboard · CCCTU Local 1600";}
   else if(p0==="local1600"){setNav("local");out=viewLocal();document.title="Local 1600 · Legislative Dashboard";}
-  else if(p0==="bills"){setNav("bills");out=viewBills(parts[1]?decodeURIComponent(parts[1]):"");document.title="Bills · Legislative Dashboard";}
+  else if(p0==="bills"){setNav("bills");out=viewBills(parts[1]?decodeURIComponent(parts[1]):"",parts[2]?decodeURIComponent(parts[2]):"");document.title="Bills · Legislative Dashboard";}
   else if(p0==="search"){setNav("");var q="";try{q=decodeURIComponent(parts.slice(1).join("/"));}catch(e){q=parts.slice(1).join("/");}hq.value=q;out=q?viewSearch(q):'<div class="empty">Type a search in the box above.</div>';document.title="Search · Legislative Dashboard";}
   else if(p0==="sources"){setNav("sources");out=viewList("sources");document.title="All sources · Legislative Dashboard";}
   else if(p0==="archive"){setNav("archive");out=viewList("archive");document.title="Archive · Legislative Dashboard";}
