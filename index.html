@@ -246,7 +246,13 @@ footer .foot-links a:hover{color:var(--ink)}
 .hs .where{font-weight:700;font-size:14px}
 .hs .pr{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
 .hs .pr .rank{font-size:20px}
-.hs .pr .meta{grid-column:2/-1}
+.hs .pr .two{grid-column:2/-1}
+.hs .box .two{list-style:none;margin:8px 0 0;padding:0;font-size:15px}
+.hs .box .two li{padding:0 0 8px;border:0}
+.hs .box .two li:last-child{padding-bottom:0}
+.hs .box .two a{font-weight:500}
+.hs .box p.two{font-size:14px}
+.hs .box .pr>a,.hs .fed>li>a{font-size:17px;font-weight:700}
 .hs .pair{display:grid;gap:30px 24px}
 @media (min-width:900px){.hs .pair{grid-template-columns:3fr 2fr}}
 .hs .pair>*{min-width:0}
@@ -556,18 +562,23 @@ function stories(n){return n+(n===1?" new story":" new stories");}
 function viewStart(){
   function lvl(it){var ts=(it.topics||[]).map(topic).filter(Boolean);if(ts.some(function(t){return t.level==="Illinois";}))return "Illinois";if(ts.length)return "Federal";return "Colleges";}
   var nw=D.items.filter(isNewWeek),n={Illinois:0,Federal:0,Colleges:0};nw.forEach(function(it){n[lvl(it)]++;});
-  var top=[];["Illinois","Federal","Colleges"].forEach(function(l){top=top.concat(nw.filter(function(it){return lvl(it)===l;}).sort(byDate).slice(0,2));});
-  function row(it,w){return '<li>'+(w?'<span class="where">'+lvl(it)+'</span><br>':'')+'<a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}
+  var top=[];["Illinois","Federal","Colleges"].forEach(function(l){top=top.concat(newest(D.items.filter(function(it){return lvl(it)===l;})));});
+  /* the two newest stories whatever their date; stories found this week carry a New label */
+  function newest(list){return list.slice().sort(function(a,b){return isNewWeek(b)-isNewWeek(a)||byDate(a,b);}).slice(0,2);}
+  function pill(it){return isNewWeek(it)?' <span class="newpill in-item">New</span>':'';}
+  function two(id){var l=itemsFor(id).sort(byDate).slice(0,2);
+    return l.length?'<ul class="two">'+l.map(function(it){return '<li><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+pill(it)+'</div></li>';}).join("")+'</ul>':'<p class="meta two">No stories found yet</p>';}
+  function row(it,w){return '<li>'+(w?'<span class="where">'+lvl(it)+'</span><br>':'')+'<a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+pill(it)+'</div></li>';}
   var ilWk=D.bills.filter(function(b){return b.level==="Illinois"&&ageDays(b.lastActionDate)<=7;});
   var pr=prioritiesFor(currentSessionId(),"Illinois"),cp=currentPart("Illinois");
   var rows=(pr?pr.items:[]).map(function(p,i){
-    var bs=D.bills.filter(function(b){return cp&&b.session===cp.session&&isPriorityBill(b,p.topic);}),wk=itemsFor(p.topic).filter(isNewWeek).length;
-    return '<li class="pr"><span class="rank">'+(i+1)+'</span><a href="#/topic/'+esc(p.topic)+'">'+esc(p.name)+'</a><span class="status">'+(bs.length?esc(bs[0].number+" · "+stepNow(bs[0],stepOf(bs[0]))):'Awaiting bill number')+'</span>'+(wk?'<span class="meta">'+stories(wk)+' this week</span>':'')+'</li>';}).join("");
-  var fed=D.topics.filter(function(t){return t.level==="Federal";}).sort(function(a,b){return a.rank-b.rank;}).map(function(t){var st=standingFor(t.id);return '<li><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a>'+(st?'<div class="meta">'+esc(st.text.split(/\.\s+(?=[A-Z])/)[0].replace(/\.$/,""))+'.</div>':'')+'</li>';}).join("");
-  var col=D.items.filter(function(it){return (it.colleges||[]).some(collegeByName);}).sort(byDate).slice(0,5).map(function(it){return '<li><span class="where">'+esc(it.colleges.filter(collegeByName).join(", "))+'</span><br><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}).join("");
+    var bs=D.bills.filter(function(b){return cp&&b.session===cp.session&&isPriorityBill(b,p.topic);});
+    return '<li class="pr"><span class="rank">'+(i+1)+'</span><a href="#/topic/'+esc(p.topic)+'">'+esc(p.name)+'</a><span class="status">'+(bs.length?esc(bs[0].number+" · "+stepNow(bs[0],stepOf(bs[0]))):'Awaiting bill number')+'</span>'+two(p.topic)+'</li>';}).join("");
+  var fed=D.topics.filter(function(t){return t.level==="Federal";}).sort(function(a,b){return a.rank-b.rank;}).map(function(t){var st=standingFor(t.id);return '<li><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a>'+(st?'<div class="meta">'+esc(st.text.split(/\.\s+(?=[A-Z])/)[0].replace(/\.$/,""))+'.</div>':'')+two(t.id)+'</li>';}).join("");
+  var col=D.items.filter(function(it){return (it.colleges||[]).some(collegeByName);}).sort(byDate).slice(0,5).map(function(it){return '<li><span class="where">'+esc(it.colleges.filter(collegeByName).join(", "))+'</span><br><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+pill(it)+'</div></li>';}).join("");
   return '<div class="hs"><section><h1>What changed this week</h1><p class="sum1"><b>'+stories(nw.length)+'</b> found in the last 7 days: '+n.Illinois+' Illinois, '+n.Federal+' federal, '+n.Colleges+' college. '+(ilWk.length?plural(ilWk.length,"Illinois bill")+' had action: '+ilWk.map(function(b){return '<a href="'+billHref(b)+'">'+esc(b.number)+'</a>';}).join(", ")+'.':'No tracked Illinois bills moved.')+'</p>'+(top.length?'<ul class="box">'+top.map(function(it){return row(it,true);}).join("")+'</ul><p class="sum1"><a href="#/new"><b>See all new stories</b></a></p>':'')+'</section>'+
   '<section><div class="hh"><h2>Local 1600’s 11 priorities for 2027</h2><a href="#/bills">Illinois bills</a></div><ol class="box">'+rows+'</ol></section>'+
-  '<div class="pair"><section><div class="hh"><h2>Federal topics</h2><a href="#/federal">All federal</a></div><ul class="box">'+fed+'</ul></section><section><div class="hh"><h2>College news</h2><a href="#/colleges">All colleges</a></div><ul class="box">'+col+'</ul></section></div></div>';
+  '<div class="pair"><section><div class="hh"><h2>Federal topics</h2><a href="#/federal">All federal</a></div><ul class="box fed">'+fed+'</ul></section><section><div class="hh"><h2>College news</h2><a href="#/colleges">All colleges</a></div><ul class="box">'+col+'</ul></section></div></div>';
 }
 function viewTopic(id){
   var t=topic(id);
