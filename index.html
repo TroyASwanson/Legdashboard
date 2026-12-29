@@ -279,7 +279,7 @@ function bill(num,sessId){
 function billsForTopic(t){
   var order=t.bills||[];
   function pos(b){var i=order.indexOf(b.number);return i<0?order.length:i;}
-  return D.bills.filter(function(b){return (b.topics||[]).indexOf(t.id)>-1;}).sort(function(a,b){return pos(a)-pos(b);});
+  return D.bills.filter(function(b){return (b.topics||[]).indexOf(t.id)>-1&&!pastFederal(b);}).sort(function(a,b){return pos(a)-pos(b);});
 }
 function collegeByName(n){for(var i=0;i<D.colleges.length;i++)if(D.colleges[i].name===n)return D.colleges[i];return null;}
 function college(id){for(var i=0;i<D.colleges.length;i++)if(D.colleges[i].id===id)return D.colleges[i];return null;}
@@ -306,8 +306,8 @@ function sessionsSorted(){return D.sessions.slice().sort(function(a,b){return a.
 function currentSessionId(){var ss=sessionsSorted();return ss.length?ss[0].id:"other";}
 function partOfBill(b){for(var i=0;i<D.sessions.length;i++){var ps=D.sessions[i].parts||[];for(var j=0;j<ps.length;j++)if(ps[j].session===b.session)return ps[j];}return null;}
 function sessionStillOpen(b){var p=partOfBill(b);return !!p&&(!p.ends||ageDays(p.ends)<=0);}
-/* A federal bill expires when its Congress ends, unless it became law. */
-function expiredFederal(b){var p=partOfBill(b);return b.level==="Federal"&&!!p&&!!p.ends&&ageDays(p.ends)>0&&stepOf(b)!==7;}
+/* Federal pages lead with topics. When a Congress ends, its bill numbers drop off the site; new ones show as the scan adds them. */
+function pastFederal(b){var p=partOfBill(b);return b.level==="Federal"&&!!p&&!!p.ends&&ageDays(p.ends)>0;}
 function inCurrentSession(b){return !D.sessions.length||sessionIdOf(b)===currentSessionId()||sessionStillOpen(b);}
 function currentPart(level){var ss=sessionsSorted();if(!ss.length)return null;var ps=ss[0].parts||[];for(var j=0;j<ps.length;j++)if(ps[j].level===level)return ps[j];return null;}
 function hasCurrentBill(t){var cp=currentPart(t.level);if(!cp)return true;return billsForTopic(t).some(function(b){return b.session===cp.session;});}
@@ -441,14 +441,12 @@ function viewHome(level){
     var its=all.filter(isLive).sort(byDate);
     var older=all.length-its.length;
     var nw=its.filter(isNewWeek).length;
-    var tb=billsForTopic(t),expired=tb.filter(expiredFederal).length;
-    var chips=tb.filter(t.level==="Federal"?function(b){return !expiredFederal(b);}:inCurrentSession).map(function(b){return '<a class="bill'+(b.isNew?' new':'')+'" href="'+billHref(b)+'">'+(b.isNew?'New: ':'')+esc(b.number)+'</a>';});
-    if(expired)chips.push('<a class="bill none" href="#/topic/'+esc(t.id)+'">'+plural(expired,"bill")+' expired with the last Congress</a>');
+    var chips=billsForTopic(t).filter(function(b){return b.level==="Federal"||inCurrentSession(b);}).map(function(b){return '<a class="bill'+(b.isNew?' new':'')+'" href="'+billHref(b)+'">'+(b.isNew?'New: ':'')+esc(b.number)+'</a>';});
     if(!hasCurrentBill(t)){var cp=currentPart(t.level);chips.push('<span class="bill none">Not yet filed in the '+esc(cp.session)+'</span>');}
     if(t.billNote)chips.push('<span class="bill expected">'+esc(t.billNote)+'</span>');
     var countTxt=(its.length?plural(its.length,"item")+", last 4 weeks":"No sources in the last 4 weeks")+(older?' · <a href="#/topic/'+esc(t.id)+'/all">see '+older+' older</a>':'');
     h+='<article class="card"><div class="card-head"><span class="rank">'+t.rank+'</span><div style="flex:1;display:flex;flex-direction:column;gap:4px"><h2><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a></h2><span class="meta">'+esc(t.colleges)+'</span></div>'+(nw?'<span class="newpill">'+nw+' new</span>':'')+'</div>'+
-      '<div class="chips">'+chips.join("")+'</div>'+
+      (chips.length?'<div class="chips">'+chips.join("")+'</div>':'')+
       (its.length?'<ul class="latest">'+its.slice(0,2).map(function(it){return '<li><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}).join("")+'</ul><p class="countline">'+countTxt+'</p>':'<p class="countline empty-line">'+countTxt+'</p>')+
       '<a class="more" href="#/topic/'+esc(t.id)+'">Open topic<span class="sr-only">: '+esc(t.name)+'</span><span aria-hidden="true">→</span></a></article>';
   });
@@ -463,6 +461,7 @@ function viewTopic(id){
   var bills=t.level==="Federal"?allBills:allBills.filter(inCurrentSession);
   var olderBills=allBills.length-bills.length;
   var side='<section aria-labelledby="bills-h" style="display:flex;flex-direction:column;gap:10px"><h2 id="bills-h" class="eyebrow">Bills</h2>';
+  if(t.level==="Federal"&&!bills.length)side+='<div class="note-box">No bills from the current Congress are listed for this topic yet. News and reports on the topic are in the source list.</div>';
   bills.forEach(function(b){
     var cls=/enacted/i.test(b.status)?" enacted":(b.isNew?" new":"");
     side+='<article class="billcard"><div class="top"><a class="num" href="'+billHref(b)+'">'+esc(b.number)+'</a><span class="status'+cls+'">'+esc(b.isNew?"New · "+b.status:b.status)+'</span></div>'+
@@ -502,7 +501,7 @@ function norm(s){return String(s||"").toLowerCase().replace(/[\s.\-]+/g,"");}
 function viewSearch(q){
   var ql=q.toLowerCase(),qn=norm(q);
   F.q="";F.topic="";
-  var billHits=D.bills.filter(function(b){return norm(b.number)===qn||(qn.length>=3&&norm(b.number).indexOf(qn)>-1)||[b.title,b.lastAction,b.status].join(" ").toLowerCase().indexOf(ql)>-1;});
+  var billHits=D.bills.filter(function(b){return !pastFederal(b)&&(norm(b.number)===qn||(qn.length>=3&&norm(b.number).indexOf(qn)>-1)||[b.title,b.lastAction,b.status].join(" ").toLowerCase().indexOf(ql)>-1);});
   function matches(it){
     if((it.bills||[]).some(function(n){return norm(n)===qn;}))return true;
     var topicNames=(it.topics||[]).map(function(id){var t=topic(id);return t?t.name:"";});
