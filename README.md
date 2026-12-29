@@ -6,11 +6,12 @@ An automated list of information sources on the legislative topics of the Cook C
 
 ## How it works
 
-- `index.html` is the whole site: the topic pages (Illinois and federal, in priority order), All sources, Archive and About.
+- `index.html` is the whole site: the home page (what changed this week, the 2027 priorities, federal topics, college news), the topic pages (Illinois and federal, in priority order), All sources, Archive and About.
 - `data/` holds the content the page reads:
-  - `topics.json`: the 17 topics in priority order
+  - `topics.json`: the 18 topics in priority order
   - `bills.json`: tracked bills and their latest status
   - `items.json`: source items (headline, outlet, date, link, original 2–3 sentence summary, type, topics, colleges)
+  - `standing.json`: a short "where things stand" line for each federal topic, with its date and the ids of the items it is based on
   - `meta.json`: when the last scan finished
 - A scheduled scan runs every morning at about 8:30 a.m. Central, updates the files in `data/`, and commits them. Each day's changes appear in the commit history.
 - Items older than four weeks move to the Archive page automatically.

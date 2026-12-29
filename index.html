@@ -232,13 +232,32 @@ footer .foot-links a:hover{color:var(--ink)}
 .billcard .nextline{font-size:14px;font-weight:600}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* home page */
+.hs{display:grid;gap:30px}
+.hs h1{margin:0;font-size:30px;line-height:1.1;font-weight:800}
+.hs h2{margin:0;font-size:22px;line-height:1.2}
+.hs .hh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin-bottom:10px}
+.hs .hh a{font-weight:700}
+.hs .box{background:var(--surface);border:1px solid var(--rule);border-radius:12px;margin:0;padding:4px 18px;list-style:none}
+.hs .box li{padding:12px 0;border-top:1px solid var(--rule)}
+.hs .box li:first-child{border-top:0}
+.hs .box a{font-weight:600}
+.hs .sum1{margin:6px 0 12px}
+.hs .where{font-weight:700;font-size:14px}
+.hs .pr{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:2px 12px;align-items:baseline}
+.hs .pr .rank{font-size:20px}
+.hs .pr .meta{grid-column:2/-1}
+.hs .pair{display:grid;gap:30px 24px}
+@media (min-width:900px){.hs .pair{grid-template-columns:3fr 2fr}}
+.hs .pair>*{min-width:0}
+@media (max-width:599px){.hs .pr{grid-template-columns:28px minmax(0,1fr)}.hs .pr .status{grid-column:2;justify-self:start}}
 </style>
 </head>
 <body>
 <section class="notice" aria-label="Notice"><div class="wrap"><span class="wide-only">This dashboard is the result of an automated search. Sources are not approved or endorsed by CCCTU Local 1600.</span><span class="phone-only">Automated search. Not endorsed by CCCTU Local 1600.</span></div></section>
 <header class="mast">
   <div class="wrap mast-in">
-    <a class="brand" href="#/">
+    <a class="brand" href="#/" title="Home page">
       <img src="assets/ccctu-seal.png" alt="Cook County College Teachers Union, AFT Local 1600, AFL-CIO seal" width="78" height="78">
       <span><small><span class="wide-only">Cook County College Teachers Union · AFT-IFT Local 1600</span><span class="phone-only">CCCTU · AFT-IFT Local 1600</span></small><strong>Legislative Dashboard</strong></span>
     </a>
@@ -532,9 +551,27 @@ function viewHome(level){
   return h+'</div>';
 }
 
+/* ---------- Home: what changed, priorities, federal topics, college news ---------- */
+function stories(n){return n+(n===1?" new story":" new stories");}
+function viewStart(){
+  function lvl(it){var ts=(it.topics||[]).map(topic).filter(Boolean);if(ts.some(function(t){return t.level==="Illinois";}))return "Illinois";if(ts.length)return "Federal";return "Colleges";}
+  var nw=D.items.filter(isNewWeek),n={Illinois:0,Federal:0,Colleges:0};nw.forEach(function(it){n[lvl(it)]++;});
+  var top=[];["Illinois","Federal","Colleges"].forEach(function(l){top=top.concat(nw.filter(function(it){return lvl(it)===l;}).sort(byDate).slice(0,2));});
+  function row(it,w){return '<li>'+(w?'<span class="where">'+lvl(it)+'</span><br>':'')+'<a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}
+  var ilWk=D.bills.filter(function(b){return b.level==="Illinois"&&ageDays(b.lastActionDate)<=7;});
+  var pr=prioritiesFor(currentSessionId(),"Illinois"),cp=currentPart("Illinois");
+  var rows=(pr?pr.items:[]).map(function(p,i){
+    var bs=D.bills.filter(function(b){return cp&&b.session===cp.session&&isPriorityBill(b,p.topic);}),wk=itemsFor(p.topic).filter(isNewWeek).length;
+    return '<li class="pr"><span class="rank">'+(i+1)+'</span><a href="#/topic/'+esc(p.topic)+'">'+esc(p.name)+'</a><span class="status">'+(bs.length?esc(bs[0].number+" · "+stepNow(bs[0],stepOf(bs[0]))):'Awaiting bill number')+'</span>'+(wk?'<span class="meta">'+stories(wk)+' this week</span>':'')+'</li>';}).join("");
+  var fed=D.topics.filter(function(t){return t.level==="Federal";}).sort(function(a,b){return a.rank-b.rank;}).map(function(t){var st=standingFor(t.id);return '<li><a href="#/topic/'+esc(t.id)+'">'+esc(t.name)+'</a>'+(st?'<div class="meta">'+esc(st.text.split(/\.\s+(?=[A-Z])/)[0].replace(/\.$/,""))+'.</div>':'')+'</li>';}).join("");
+  var col=D.items.filter(function(it){return (it.colleges||[]).some(collegeByName);}).sort(byDate).slice(0,5).map(function(it){return '<li><span class="where">'+esc(it.colleges.filter(collegeByName).join(", "))+'</span><br><a href="'+esc(safeUrl(it.url))+'" rel="noopener">'+esc(it.headline)+'</a><div class="meta">'+esc(it.outlet)+' · '+esc(fmtDay(it.pubDate))+'</div></li>';}).join("");
+  return '<div class="hs"><section><h1>What changed this week</h1><p class="sum1"><b>'+stories(nw.length)+'</b> found in the last 7 days: '+n.Illinois+' Illinois, '+n.Federal+' federal, '+n.Colleges+' college. '+(ilWk.length?plural(ilWk.length,"Illinois bill")+' had action: '+ilWk.map(function(b){return '<a href="'+billHref(b)+'">'+esc(b.number)+'</a>';}).join(", ")+'.':'No tracked Illinois bills moved.')+'</p>'+(top.length?'<ul class="box">'+top.map(function(it){return row(it,true);}).join("")+'</ul><p class="sum1"><a href="#/new"><b>See all new stories</b></a></p>':'')+'</section>'+
+  '<section><div class="hh"><h2>Local 1600’s 11 priorities for 2027</h2><a href="#/bills">Illinois bills</a></div><ol class="box">'+rows+'</ol></section>'+
+  '<div class="pair"><section><div class="hh"><h2>Federal topics</h2><a href="#/federal">All federal</a></div><ul class="box">'+fed+'</ul></section><section><div class="hh"><h2>College news</h2><a href="#/colleges">All colleges</a></div><ul class="box">'+col+'</ul></section></div></div>';
+}
 function viewTopic(id){
   var t=topic(id);
-  if(!t)return '<div class="empty">That topic was not found. <a href="#/">Back to all topics</a>.</div>';
+  if(!t)return '<div class="empty">That topic was not found. <a href="#/">Back to the home page</a>.</div>';
   F.topic="";
   var allBills=billsForTopic(t);
   var bills=t.level==="Federal"?allBills:allBills.filter(inCurrentSession);
@@ -759,7 +796,9 @@ function route(){
   setSection((p0==="colleges"||p0==="college"||p0==="local1600")?"colleges":"topics");
   if(p0!=="search")hq.value="";
   openSearch(p0==="search");openMore(false);
-  if(p0==="topic"&&parts[1]){var t=topic(parts[1]);if(t)lastLevel=t.level;if(parts[2]==="all")F.range="all";setNav(lastLevel==="Federal"?"federal":"illinois");out=viewTopic(parts[1]);document.title=(t?t.name+" · ":"")+"Legislative Dashboard · CCCTU Local 1600";}
+  if(p0===""){setNav("");out=viewStart();document.title="Legislative Dashboard · CCCTU Local 1600";}
+  else if(p0==="new"){F.range="week";setNav("sources");out=viewList("sources");document.title="New stories · Legislative Dashboard";}
+  else if(p0==="topic"&&parts[1]){var t=topic(parts[1]);if(t)lastLevel=t.level;if(parts[2]==="all")F.range="all";setNav(lastLevel==="Federal"?"federal":"illinois");out=viewTopic(parts[1]);document.title=(t?t.name+" · ":"")+"Legislative Dashboard · CCCTU Local 1600";}
   else if(p0==="colleges"){setNav("colleges");out=viewColleges();document.title="Colleges · Legislative Dashboard";}
   else if(p0==="college"&&parts[1]){setNav("colleges");var c=college(parts[1]);out=viewCollege(parts[1]);document.title=(c?c.name+" · ":"")+"Legislative Dashboard · CCCTU Local 1600";}
   else if(p0==="local1600"){setNav("local");out=viewLocal();document.title="Local 1600 · Legislative Dashboard";}
