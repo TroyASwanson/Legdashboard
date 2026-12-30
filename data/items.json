@@ -19,6 +19,24 @@
   "tier": 3
  },
  {
+  "id": "wttw-20261223-ai-guardrails-new-laws-2027",
+  "headline": "AI Guardrails, E-Bike Restrictions and 'Junk Fee' Bans Among Illinois' New Laws for 2027",
+  "outlet": "WTTW News",
+  "pubDate": "2026-12-23",
+  "url": "https://news.wttw.com/2026/12/23/ai-guardrails-e-bike-restrictions-and-junk-fee-bans-among-illinois-new-laws-2027",
+  "summary": "A roundup of Illinois laws taking effect in 2027 includes two on artificial intelligence. Senate Bill 315, signed in July, requires AI developers to publish transparency reports, assess catastrophic risks and report critical safety incidents. A second law bars school officials from using AI to assign ratings in teacher evaluations and bars teachers from using it to generate evidence of their professional practice. The roundup also covers House Bill 4844, which requires employers with 25 or more employees to pay regular wages during jury duty.",
+  "itemType": "news report",
+  "topics": [
+   "il-4"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-30",
+  "tier": 1
+ },
+ {
   "id": "congress-20261223-hr11270-signed-by-president",
   "headline": "H.R. 11270: Signed by the president",
   "outlet": "Congress (govinfo)",
