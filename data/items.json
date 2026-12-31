@@ -1,5 +1,23 @@
 [
  {
+  "id": "ihe-20261228-ed-restores-law-school-accreditor",
+  "headline": "ED Restores Law School Accreditor’s Recognition—for Now",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-28",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/28/ed-restores-law-school-accreditors-recognition-now",
+  "summary": "The U.S. Education Department temporarily restored federal recognition of the American Bar Association's law school accrediting council, weeks after removing it. Recognition will last while the council appeals the decision. The department had said the council is not independent enough of the bar association and was slow to update its diversity standards. The council's chair says law students and graduates can keep relying on its accreditation during the appeal.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-31",
+  "tier": 1
+ },
+ {
   "id": "nprillinois-20261224-congress-higher-ed-student-loans",
   "headline": "What Congress can do about changes to higher education and student loans under Trump",
   "outlet": "NPR Illinois (NPR)",
@@ -17,6 +35,24 @@
   "paywall": false,
   "dateCaptured": "2026-12-28",
   "tier": 3
+ },
+ {
+  "id": "ihe-20261223-ed-restricts-apa-accreditation-arm",
+  "headline": "ED Restricts APA Accreditation Arm",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-23",
+  "url": "https://www.insidehighered.com/news/governance/accreditation/2026/12/23/ed-restricts-apa-accreditation-arm",
+  "summary": "The U.S. Education Department barred the American Psychological Association's accrediting commission from approving new programs, saying it failed to address antisemitism allegations at programs it accredits. The commission keeps its federal recognition but must survey members quarterly, certify compliance monthly and show full compliance within 12 months. A federal advisory committee had voted 7-4 in September to suspend its recognition. The association condemns antisemitism and disputes that it is widespread in its programs.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-31",
+  "tier": 1
  },
  {
   "id": "wttw-20261223-ai-guardrails-new-laws-2027",
@@ -112,6 +148,60 @@
   "mentionsLocal1600": false,
   "paywall": false,
   "dateCaptured": "2026-12-21",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261220-congress-passes-college-sports-overhaul",
+  "headline": "College Sports Overhaul Passes Congress, Ushering in New Era",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-20",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/20/after-years-lobbying-congress-passes-sports-overhaul",
+  "summary": "The U.S. Senate passed the Protect College Sports Act 71-27, completing congressional action on a national set of rules for college athletics. The bill sets federal standards on athlete pay, eligibility and transfers and gives the NCAA, conferences and colleges some protection from antitrust lawsuits. It also limits international students to 20% of a team's roster starting in 2029. The White House says the president will sign it on Jan. 4, 2027, the Associated Press reported.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-31",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261218-gi-bill-online-for-profit-programs",
+  "headline": "Congress Opens Up GI Bill to Online, For-Profit Technical Programs",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-18",
+  "url": "https://www.insidehighered.com/news/government/student-aid-policy/2026/12/18/congress-opens-gi-bill-online-profit-trade-programs",
+  "summary": "A veterans' benefits package, H.R. 9237, lets GI Bill benefits pay for online trade certificate programs at for-profit schools; until now only accredited public and nonprofit schools qualified. Programs must include regular interaction between students and instructors, and hands-on skills are to be taught in person where practicable. The U.S. House passed the bill 372-51. The president signed it on Dec. 28, Stars and Stripes reported.",
+  "itemType": "news report",
+  "topics": [
+   "fed-7"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-31",
+  "tier": 1
+ },
+ {
+  "id": "ihe-20261218-graduate-borrowing-drops-loan-caps",
+  "headline": "Graduate Student Borrowing Drops After Loan Caps Take Effect",
+  "outlet": "Inside Higher Ed",
+  "pubDate": "2026-12-18",
+  "url": "https://www.insidehighered.com/news/quick-takes/2026/12/18/how-loan-limits-are-affecting-graduate-student-borrowing",
+  "summary": "Graduate students borrowed about 14% less in federal loans from July to September 2026 than a year earlier, after new federal loan caps took effect in July. Borrowing by parents fell 23%, and total federal student borrowing fell about 13%, or roughly $3.6 billion. The figures come from a preliminary Urban Institute analysis, and a full year of data could change the picture.",
+  "itemType": "news report",
+  "topics": [
+   "fed-1"
+  ],
+  "bills": [],
+  "colleges": [],
+  "mentionsLocal1600": false,
+  "paywall": false,
+  "dateCaptured": "2026-12-31",
   "tier": 1
  },
  {
